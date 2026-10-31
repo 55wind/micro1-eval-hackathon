@@ -1,0 +1,9096 @@
+[
+ {
+  "bucket": "baseline",
+  "order": {
+   "id": "ORD-51870",
+   "country": "DE",
+   "tier": "none",
+   "date": "2026-07-23",
+   "lines": [
+    {
+     "sku": "GEN-247",
+     "qty": 1,
+     "unit_cents": 6425
+    },
+    {
+     "sku": "GEN-380",
+     "qty": 1,
+     "unit_cents": 3939
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 10364,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1969,
+   "total": 12333
+  }
+ },
+ {
+  "bucket": "baseline",
+  "order": {
+   "id": "ORD-76806",
+   "country": "AU",
+   "tier": "none",
+   "date": "2026-11-27",
+   "lines": [
+    {
+     "sku": "GEN-987",
+     "qty": 1,
+     "unit_cents": 4332
+    },
+    {
+     "sku": "GEN-603",
+     "qty": 3,
+     "unit_cents": 6395
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 23517,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 2351,
+   "total": 25868
+  }
+ },
+ {
+  "bucket": "baseline",
+  "order": {
+   "id": "ORD-84038",
+   "country": "SE",
+   "tier": "none",
+   "date": "2026-09-10",
+   "lines": [
+    {
+     "sku": "GEN-424",
+     "qty": 3,
+     "unit_cents": 5933
+    },
+    {
+     "sku": "GEN-508",
+     "qty": 1,
+     "unit_cents": 4400
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 22199,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 5549,
+   "total": 27748
+  }
+ },
+ {
+  "bucket": "baseline",
+  "order": {
+   "id": "ORD-59768",
+   "country": "JP",
+   "tier": "none",
+   "date": "2026-12-02",
+   "lines": [
+    {
+     "sku": "GEN-237",
+     "qty": 3,
+     "unit_cents": 1483
+    },
+    {
+     "sku": "GEN-217",
+     "qty": 1,
+     "unit_cents": 8388
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 12837,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1283,
+   "total": 14120
+  }
+ },
+ {
+  "bucket": "baseline",
+  "order": {
+   "id": "ORD-19154",
+   "country": "GB",
+   "tier": "none",
+   "date": "2026-05-09",
+   "lines": [
+    {
+     "sku": "GEN-552",
+     "qty": 3,
+     "unit_cents": 7189
+    },
+    {
+     "sku": "GEN-932",
+     "qty": 2,
+     "unit_cents": 8379
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 38325,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 7665,
+   "total": 45990
+  }
+ },
+ {
+  "bucket": "baseline",
+  "order": {
+   "id": "ORD-82324",
+   "country": "US",
+   "tier": "none",
+   "date": "2026-03-17",
+   "lines": [
+    {
+     "sku": "GEN-678",
+     "qty": 3,
+     "unit_cents": 4435
+    },
+    {
+     "sku": "GEN-668",
+     "qty": 1,
+     "unit_cents": 2603
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 15908,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1153,
+   "total": 17061
+  }
+ },
+ {
+  "bucket": "baseline",
+  "order": {
+   "id": "ORD-60702",
+   "country": "LI",
+   "tier": "none",
+   "date": "2026-07-11",
+   "lines": [
+    {
+     "sku": "GEN-353",
+     "qty": 1,
+     "unit_cents": 7137
+    },
+    {
+     "sku": "GEN-734",
+     "qty": 1,
+     "unit_cents": 4719
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 11856,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 960,
+   "total": 12816
+  }
+ },
+ {
+  "bucket": "baseline",
+  "order": {
+   "id": "ORD-13726",
+   "country": "CA",
+   "tier": "none",
+   "date": "2026-03-07",
+   "lines": [
+    {
+     "sku": "GEN-963",
+     "qty": 1,
+     "unit_cents": 5044
+    },
+    {
+     "sku": "GEN-330",
+     "qty": 3,
+     "unit_cents": 5524
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 21616,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 2810,
+   "total": 24426
+  }
+ },
+ {
+  "bucket": "r000",
+  "order": {
+   "id": "ORD-51504",
+   "country": "BR",
+   "tier": "none",
+   "date": "2026-05-03",
+   "lines": [
+    {
+     "sku": "GEN-248",
+     "qty": 1,
+     "unit_cents": 8690
+    },
+    {
+     "sku": "GEN-142",
+     "qty": 2,
+     "unit_cents": 8618
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 25926,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 150,
+   "tax": 4407,
+   "total": 30483
+  }
+ },
+ {
+  "bucket": "r001",
+  "order": {
+   "id": "ORD-82096",
+   "country": "US",
+   "tier": "none",
+   "date": "2026-11-23",
+   "lines": [
+    {
+     "sku": "GEN-497",
+     "qty": 2,
+     "unit_cents": 862
+    },
+    {
+     "sku": "GEN-567",
+     "qty": 3,
+     "unit_cents": 1595
+    }
+   ],
+   "coupon": "R8QLGC"
+  },
+  "expected": {
+   "subtotal": 6509,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 1000,
+   "tax": 471,
+   "total": 7980
+  }
+ },
+ {
+  "bucket": "r002",
+  "order": {
+   "id": "ORD-26626",
+   "country": "FR",
+   "tier": "none",
+   "date": "2026-11-10",
+   "lines": [
+    {
+     "sku": "GEN-159",
+     "qty": 3,
+     "unit_cents": 3925
+    },
+    {
+     "sku": "GEN-749",
+     "qty": 2,
+     "unit_cents": 5899
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 23573,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 1000,
+   "tax": 4714,
+   "total": 29287
+  }
+ },
+ {
+  "bucket": "r003",
+  "order": {
+   "id": "ORD-86064",
+   "country": "CA",
+   "tier": "none",
+   "date": "2026-08-20",
+   "lines": [
+    {
+     "sku": "GEN-822",
+     "qty": 50,
+     "unit_cents": 6161
+    },
+    {
+     "sku": "GEN-923",
+     "qty": 3,
+     "unit_cents": 6544
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 327682,
+   "discount": 32768,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 38338,
+   "total": 333252
+  }
+ },
+ {
+  "bucket": "r004",
+  "order": {
+   "id": "ORD-993PC",
+   "country": "JP",
+   "tier": "none",
+   "date": "2026-11-26",
+   "lines": [
+    {
+     "sku": "GEN-658",
+     "qty": 1,
+     "unit_cents": 1474
+    },
+    {
+     "sku": "GEN-696",
+     "qty": 1,
+     "unit_cents": 8252
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 9726,
+   "discount": 300,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 942,
+   "total": 10368
+  }
+ },
+ {
+  "bucket": "r005",
+  "order": {
+   "id": "ORD-348FS",
+   "country": "FR",
+   "tier": "none",
+   "date": "2026-12-10",
+   "lines": [
+    {
+     "sku": "GEN-141",
+     "qty": 2,
+     "unit_cents": 8757
+    },
+    {
+     "sku": "GEN-888",
+     "qty": 2,
+     "unit_cents": 5026
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 27566,
+   "discount": 689,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 5375,
+   "total": 32252
+  }
+ },
+ {
+  "bucket": "r006",
+  "order": {
+   "id": "ORD-555NST",
+   "country": "CH",
+   "tier": "none",
+   "date": "2026-11-19",
+   "lines": [
+    {
+     "sku": "GEN-315",
+     "qty": 20,
+     "unit_cents": 3655
+    },
+    {
+     "sku": "GEN-510",
+     "qty": 3,
+     "unit_cents": 3434
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 83402,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 495,
+   "tax": 6755,
+   "total": 90652
+  }
+ },
+ {
+  "bucket": "r007",
+  "order": {
+   "id": "ORD-790PY",
+   "country": "JP",
+   "tier": "none",
+   "date": "2026-09-26",
+   "lines": [
+    {
+     "sku": "GEN-487",
+     "qty": 10,
+     "unit_cents": 2146
+    },
+    {
+     "sku": "GEN-579",
+     "qty": 1,
+     "unit_cents": 995
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 22455,
+   "discount": 561,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 2189,
+   "total": 24083
+  }
+ },
+ {
+  "bucket": "r008",
+  "order": {
+   "id": "ORD-95097",
+   "country": "BR",
+   "tier": "gold",
+   "date": "2026-03-01",
+   "lines": [
+    {
+     "sku": "GEN-754",
+     "qty": 2,
+     "unit_cents": 3673
+    },
+    {
+     "sku": "GEN-503",
+     "qty": 3,
+     "unit_cents": 827
+    }
+   ],
+   "coupon": "NZRYUNV"
+  },
+  "expected": {
+   "subtotal": 9827,
+   "discount": 2500,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1245,
+   "total": 8572
+  }
+ },
+ {
+  "bucket": "r009",
+  "order": {
+   "id": "ORD-78408",
+   "country": "GB",
+   "tier": "gold",
+   "date": "2026-01-04",
+   "lines": [
+    {
+     "sku": "SBB-266",
+     "qty": 1,
+     "unit_cents": 3729
+    },
+    {
+     "sku": "GEN-122",
+     "qty": 1,
+     "unit_cents": 1749
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 5478,
+   "discount": 273,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1041,
+   "total": 6246
+  }
+ },
+ {
+  "bucket": "r010",
+  "order": {
+   "id": "ORD-503CTJ",
+   "country": "DE",
+   "tier": "none",
+   "date": "2026-02-09",
+   "lines": [
+    {
+     "sku": "GEN-799",
+     "qty": 1,
+     "unit_cents": 50000
+    },
+    {
+     "sku": "GEN-912",
+     "qty": 1,
+     "unit_cents": 4856
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 54856,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 13439,
+   "total": 68295
+  }
+ },
+ {
+  "bucket": "r011",
+  "order": {
+   "id": "ORD-79474",
+   "country": "SE",
+   "tier": "none",
+   "date": "2026-12-27",
+   "lines": [
+    {
+     "sku": "GEN-502",
+     "qty": 3,
+     "unit_cents": 4358
+    },
+    {
+     "sku": "GEN-272",
+     "qty": 3,
+     "unit_cents": 6878
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 33708,
+   "discount": 2500,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 7802,
+   "total": 39010
+  }
+ },
+ {
+  "bucket": "r012",
+  "order": {
+   "id": "ORD-277YV",
+   "country": "DE",
+   "tier": "none",
+   "date": "2026-12-10",
+   "lines": [
+    {
+     "sku": "GEN-920",
+     "qty": 2,
+     "unit_cents": 5828
+    },
+    {
+     "sku": "GEN-369",
+     "qty": 2,
+     "unit_cents": 6570
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 24796,
+   "discount": 0,
+   "shipping": 299,
+   "fees": 0,
+   "tax": 4711,
+   "total": 29806
+  }
+ },
+ {
+  "bucket": "r013",
+  "order": {
+   "id": "ORD-23807",
+   "country": "BR",
+   "tier": "none",
+   "date": "2026-02-11",
+   "lines": [
+    {
+     "sku": "GEN-132",
+     "qty": 1,
+     "unit_cents": 4377
+    },
+    {
+     "sku": "GEN-634",
+     "qty": 1,
+     "unit_cents": 3874
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 8251,
+   "discount": 0,
+   "shipping": 1499,
+   "fees": 0,
+   "tax": 1402,
+   "total": 11152
+  }
+ },
+ {
+  "bucket": "r014",
+  "order": {
+   "id": "ORD-38486",
+   "country": "MX",
+   "tier": "none",
+   "date": "2026-02-24",
+   "lines": [
+    {
+     "sku": "LHM-382",
+     "qty": 1,
+     "unit_cents": 5341
+    },
+    {
+     "sku": "GEN-838",
+     "qty": 3,
+     "unit_cents": 3999
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 17338,
+   "discount": 433,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 2704,
+   "total": 19609
+  }
+ },
+ {
+  "bucket": "r015",
+  "order": {
+   "id": "ORD-412HL",
+   "country": "BR",
+   "tier": "none",
+   "date": "2026-07-03",
+   "lines": [
+    {
+     "sku": "GEN-149",
+     "qty": 30,
+     "unit_cents": 1512
+    },
+    {
+     "sku": "GEN-327",
+     "qty": 3,
+     "unit_cents": 2675
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 53385,
+   "discount": 0,
+   "shipping": 1499,
+   "fees": 0,
+   "tax": 9075,
+   "total": 63959
+  }
+ },
+ {
+  "bucket": "r016",
+  "order": {
+   "id": "ORD-51827",
+   "country": "DE",
+   "tier": "none",
+   "date": "2026-11-06",
+   "lines": [
+    {
+     "sku": "GEN-159",
+     "qty": 1,
+     "unit_cents": 2075
+    },
+    {
+     "sku": "GEN-174",
+     "qty": 1,
+     "unit_cents": 2509
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 4584,
+   "discount": 0,
+   "shipping": 799,
+   "fees": 0,
+   "tax": 893,
+   "total": 6276
+  }
+ },
+ {
+  "bucket": "r017",
+  "order": {
+   "id": "ORD-825WP",
+   "country": "BR",
+   "tier": "none",
+   "date": "2026-06-05",
+   "lines": [
+    {
+     "sku": "GEN-235",
+     "qty": 3,
+     "unit_cents": 7344
+    },
+    {
+     "sku": "GEN-741",
+     "qty": 1,
+     "unit_cents": 6531
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 28563,
+   "discount": 0,
+   "shipping": 1499,
+   "fees": 0,
+   "tax": 4855,
+   "total": 34917
+  }
+ },
+ {
+  "bucket": "r018",
+  "order": {
+   "id": "ORD-648GS",
+   "country": "GB",
+   "tier": "none",
+   "date": "2026-11-03",
+   "lines": [
+    {
+     "sku": "GEN-734",
+     "qty": 30,
+     "unit_cents": 3440
+    },
+    {
+     "sku": "GEN-896",
+     "qty": 2,
+     "unit_cents": 5815
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 114830,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 1000,
+   "tax": 22966,
+   "total": 138796
+  }
+ },
+ {
+  "bucket": "r019",
+  "order": {
+   "id": "ORD-623QJH",
+   "country": "FR",
+   "tier": "gold",
+   "date": "2026-09-02",
+   "lines": [
+    {
+     "sku": "GEN-369",
+     "qty": 1,
+     "unit_cents": 2928
+    },
+    {
+     "sku": "GEN-871",
+     "qty": 1,
+     "unit_cents": 1917
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 4845,
+   "discount": 0,
+   "shipping": 1098,
+   "fees": 0,
+   "tax": 969,
+   "total": 6912
+  }
+ },
+ {
+  "bucket": "r020",
+  "order": {
+   "id": "ORD-274LY",
+   "country": "NO",
+   "tier": "none",
+   "date": "2026-12-22",
+   "lines": [
+    {
+     "sku": "GEN-967",
+     "qty": 3,
+     "unit_cents": 2466
+    },
+    {
+     "sku": "GEN-669",
+     "qty": 1,
+     "unit_cents": 3415
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 10813,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 1000,
+   "tax": 2703,
+   "total": 14516
+  }
+ },
+ {
+  "bucket": "r021",
+  "order": {
+   "id": "ORD-48344",
+   "country": "JP",
+   "tier": "none",
+   "date": "2026-02-26",
+   "lines": [
+    {
+     "sku": "GEN-916",
+     "qty": 3,
+     "unit_cents": 6250
+    },
+    {
+     "sku": "GEN-814",
+     "qty": 1,
+     "unit_cents": 3080
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 21830,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 1000,
+   "tax": 2183,
+   "total": 25013
+  }
+ },
+ {
+  "bucket": "r022",
+  "order": {
+   "id": "ORD-82108",
+   "country": "FR",
+   "tier": "none",
+   "date": "2026-05-01",
+   "lines": [
+    {
+     "sku": "GEN-665",
+     "qty": 1,
+     "unit_cents": 3099
+    },
+    {
+     "sku": "GEN-384",
+     "qty": 2,
+     "unit_cents": 7412
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 17923,
+   "discount": 300,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 3524,
+   "total": 21147
+  }
+ },
+ {
+  "bucket": "r023",
+  "order": {
+   "id": "ORD-549NZK",
+   "country": "NL",
+   "tier": "none",
+   "date": "2026-06-15",
+   "lines": [
+    {
+     "sku": "GEN-700",
+     "qty": 1,
+     "unit_cents": 2391
+    },
+    {
+     "sku": "GEN-848",
+     "qty": 2,
+     "unit_cents": 8135
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 18661,
+   "discount": 0,
+   "shipping": 1499,
+   "fees": 0,
+   "tax": 3918,
+   "total": 24078
+  }
+ },
+ {
+  "bucket": "r024",
+  "order": {
+   "id": "ORD-29225",
+   "country": "NO",
+   "tier": "none",
+   "date": "2026-06-29",
+   "lines": [
+    {
+     "sku": "GEN-445",
+     "qty": 30,
+     "unit_cents": 651
+    },
+    {
+     "sku": "GEN-704",
+     "qty": 2,
+     "unit_cents": 8369
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 36268,
+   "discount": 0,
+   "shipping": 199,
+   "fees": 0,
+   "tax": 9067,
+   "total": 45534
+  }
+ },
+ {
+  "bucket": "r025",
+  "order": {
+   "id": "ORD-56896",
+   "country": "LI",
+   "tier": "none",
+   "date": "2026-10-23",
+   "lines": [
+    {
+     "sku": "AWV-389",
+     "qty": 2,
+     "unit_cents": 2658
+    },
+    {
+     "sku": "GEN-151",
+     "qty": 2,
+     "unit_cents": 3602
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 12520,
+   "discount": 313,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 988,
+   "total": 13195
+  }
+ },
+ {
+  "bucket": "r026",
+  "order": {
+   "id": "ORD-84922",
+   "country": "GB",
+   "tier": "none",
+   "date": "2026-05-28",
+   "lines": [
+    {
+     "sku": "GEN-329",
+     "qty": 3,
+     "unit_cents": 7599
+    },
+    {
+     "sku": "GEN-928",
+     "qty": 1,
+     "unit_cents": 3338
+    }
+   ],
+   "coupon": "J2DSPT"
+  },
+  "expected": {
+   "subtotal": 26135,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 5880,
+   "total": 32015
+  }
+ },
+ {
+  "bucket": "r027",
+  "order": {
+   "id": "ORD-85786",
+   "country": "NL",
+   "tier": "none",
+   "date": "2026-03-14",
+   "lines": [
+    {
+     "sku": "GEN-784",
+     "qty": 3,
+     "unit_cents": 7400
+    },
+    {
+     "sku": "GEN-447",
+     "qty": 1,
+     "unit_cents": 2638
+    },
+    {
+     "sku": "GEN-784",
+     "qty": 3,
+     "unit_cents": 7400
+    }
+   ],
+   "coupon": "UMD9X"
+  },
+  "expected": {
+   "subtotal": 47038,
+   "discount": 1000,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 9667,
+   "total": 55705
+  }
+ },
+ {
+  "bucket": "r028",
+  "order": {
+   "id": "ORD-11113",
+   "country": "NL",
+   "tier": "none",
+   "date": "2026-03-22",
+   "lines": [
+    {
+     "sku": "GEN-628",
+     "qty": 2,
+     "unit_cents": 782
+    },
+    {
+     "sku": "GEN-760",
+     "qty": 3,
+     "unit_cents": 7082
+    }
+   ],
+   "coupon": "THS68F9"
+  },
+  "expected": {
+   "subtotal": 22810,
+   "discount": 2500,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 4265,
+   "total": 24575
+  }
+ },
+ {
+  "bucket": "r029",
+  "order": {
+   "id": "ORD-267XPM",
+   "country": "SE",
+   "tier": "platinum",
+   "date": "2026-11-12",
+   "lines": [
+    {
+     "sku": "GEN-774",
+     "qty": 2,
+     "unit_cents": 3601
+    },
+    {
+     "sku": "GEN-528",
+     "qty": 1,
+     "unit_cents": 3339
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 10541,
+   "discount": 500,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 2510,
+   "total": 12551
+  }
+ },
+ {
+  "bucket": "r030",
+  "order": {
+   "id": "ORD-71863",
+   "country": "CH",
+   "tier": "none",
+   "date": "2026-03-27",
+   "lines": [
+    {
+     "sku": "GEN-658",
+     "qty": 3,
+     "unit_cents": 7992
+    },
+    {
+     "sku": "GEN-683",
+     "qty": 3,
+     "unit_cents": 8676
+    }
+   ],
+   "coupon": "ZUDVX"
+  },
+  "expected": {
+   "subtotal": 50004,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 4300,
+   "total": 54304
+  }
+ },
+ {
+  "bucket": "r031",
+  "order": {
+   "id": "ORD-14642",
+   "country": "BR",
+   "tier": "none",
+   "date": "2026-07-23",
+   "lines": [
+    {
+     "sku": "NJZ-501",
+     "qty": 2,
+     "unit_cents": 7013
+    },
+    {
+     "sku": "GEN-577",
+     "qty": 3,
+     "unit_cents": 6689
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 34093,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 150,
+   "tax": 5795,
+   "total": 40038
+  }
+ },
+ {
+  "bucket": "r032",
+  "order": {
+   "id": "ORD-39582",
+   "country": "AU",
+   "tier": "none",
+   "date": "2026-10-18",
+   "lines": [
+    {
+     "sku": "GEN-398",
+     "qty": 1,
+     "unit_cents": 7254
+    }
+   ],
+   "coupon": "2AB9TFZY"
+  },
+  "expected": {
+   "subtotal": 7254,
+   "discount": 181,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 707,
+   "total": 7780
+  }
+ },
+ {
+  "bucket": "r033",
+  "order": {
+   "id": "ORD-820EE",
+   "country": "DE",
+   "tier": "none",
+   "date": "2026-09-27",
+   "lines": [
+    {
+     "sku": "GEN-734",
+     "qty": 1,
+     "unit_cents": 8437
+    },
+    {
+     "sku": "GEN-175",
+     "qty": 1,
+     "unit_cents": 3383
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 11820,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 2541,
+   "total": 14361
+  }
+ },
+ {
+  "bucket": "r034",
+  "order": {
+   "id": "ORD-24678",
+   "country": "MX",
+   "tier": "none",
+   "date": "2026-11-24",
+   "lines": [
+    {
+     "sku": "GEN-336",
+     "qty": 1,
+     "unit_cents": 3072
+    },
+    {
+     "sku": "GEN-895",
+     "qty": 1,
+     "unit_cents": 830
+    }
+   ],
+   "coupon": "DMDBU"
+  },
+  "expected": {
+   "subtotal": 3902,
+   "discount": 0,
+   "shipping": 799,
+   "fees": 1000,
+   "tax": 624,
+   "total": 6325
+  }
+ },
+ {
+  "bucket": "r035",
+  "order": {
+   "id": "ORD-62377",
+   "country": "CA",
+   "tier": "none",
+   "date": "2026-05-10",
+   "lines": [
+    {
+     "sku": "GEN-946",
+     "qty": 1,
+     "unit_cents": 8091
+    },
+    {
+     "sku": "GEN-505",
+     "qty": 2,
+     "unit_cents": 3596
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 15283,
+   "discount": 500,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1921,
+   "total": 16704
+  }
+ },
+ {
+  "bucket": "r038",
+  "order": {
+   "id": "ORD-381KE",
+   "country": "SE",
+   "tier": "silver",
+   "date": "2026-12-22",
+   "lines": [
+    {
+     "sku": "GEN-424",
+     "qty": 2,
+     "unit_cents": 6819
+    },
+    {
+     "sku": "GEN-935",
+     "qty": 3,
+     "unit_cents": 6459
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 33015,
+   "discount": 4952,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 7015,
+   "total": 35078
+  }
+ },
+ {
+  "bucket": "r040",
+  "order": {
+   "id": "ORD-405CRN",
+   "country": "MX",
+   "tier": "none",
+   "date": "2026-04-03",
+   "lines": [
+    {
+     "sku": "GEN-294",
+     "qty": 2,
+     "unit_cents": 3821
+    },
+    {
+     "sku": "GEN-587",
+     "qty": 3,
+     "unit_cents": 6867
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 28243,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 495,
+   "tax": 4518,
+   "total": 33256
+  }
+ },
+ {
+  "bucket": "r041",
+  "order": {
+   "id": "ORD-17906",
+   "country": "NO",
+   "tier": "silver",
+   "date": "2026-01-04",
+   "lines": [
+    {
+     "sku": "JPD-562",
+     "qty": 3,
+     "unit_cents": 5281
+    },
+    {
+     "sku": "GEN-261",
+     "qty": 1,
+     "unit_cents": 7885
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 23728,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 495,
+   "tax": 5932,
+   "total": 30155
+  }
+ },
+ {
+  "bucket": "r042",
+  "order": {
+   "id": "ORD-13820",
+   "country": "NO",
+   "tier": "none",
+   "date": "2026-07-19",
+   "lines": [
+    {
+     "sku": "GEN-636",
+     "qty": 2,
+     "unit_cents": 3301
+    },
+    {
+     "sku": "GEN-185",
+     "qty": 2,
+     "unit_cents": 7031
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 20664,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 495,
+   "tax": 5166,
+   "total": 26325
+  }
+ },
+ {
+  "bucket": "r043",
+  "order": {
+   "id": "ORD-64390",
+   "country": "NO",
+   "tier": "none",
+   "date": "2026-03-17",
+   "lines": [
+    {
+     "sku": "GEN-584",
+     "qty": 1,
+     "unit_cents": 250000
+    },
+    {
+     "sku": "GEN-229",
+     "qty": 2,
+     "unit_cents": 7031
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 264062,
+   "discount": 0,
+   "shipping": 199,
+   "fees": 0,
+   "tax": 66015,
+   "total": 330276
+  }
+ },
+ {
+  "bucket": "r044",
+  "order": {
+   "id": "ORD-72062",
+   "country": "FR",
+   "tier": "none",
+   "date": "2026-02-09",
+   "lines": [
+    {
+     "sku": "HUT-491",
+     "qty": 20,
+     "unit_cents": 7460
+    },
+    {
+     "sku": "GEN-261",
+     "qty": 3,
+     "unit_cents": 6134
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 167602,
+   "discount": 4190,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 32682,
+   "total": 196094
+  }
+ },
+ {
+  "bucket": "r045",
+  "order": {
+   "id": "ORD-80932",
+   "country": "US",
+   "tier": "none",
+   "date": "2026-03-07",
+   "lines": [
+    {
+     "sku": "GEN-670",
+     "qty": 3,
+     "unit_cents": 8407
+    },
+    {
+     "sku": "GEN-961",
+     "qty": 3,
+     "unit_cents": 7041
+    }
+   ],
+   "coupon": "UHHJ3"
+  },
+  "expected": {
+   "subtotal": 46344,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 495,
+   "tax": 3359,
+   "total": 50198
+  }
+ },
+ {
+  "bucket": "r046",
+  "order": {
+   "id": "ORD-32866",
+   "country": "FR",
+   "tier": "none",
+   "date": "2026-10-21",
+   "lines": [
+    {
+     "sku": "GEN-247",
+     "qty": 3,
+     "unit_cents": 3889
+    },
+    {
+     "sku": "GEN-210",
+     "qty": 1,
+     "unit_cents": 7895
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 19562,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 4401,
+   "total": 23963
+  }
+ },
+ {
+  "bucket": "r047",
+  "order": {
+   "id": "ORD-60469",
+   "country": "FR",
+   "tier": "none",
+   "date": "2026-08-13",
+   "lines": [
+    {
+     "sku": "GEN-347",
+     "qty": 10,
+     "unit_cents": 841
+    },
+    {
+     "sku": "GEN-695",
+     "qty": 3,
+     "unit_cents": 1908
+    }
+   ],
+   "coupon": "6DD8T"
+  },
+  "expected": {
+   "subtotal": 14134,
+   "discount": 0,
+   "shipping": 1499,
+   "fees": 0,
+   "tax": 2826,
+   "total": 18459
+  }
+ },
+ {
+  "bucket": "r048",
+  "order": {
+   "id": "ORD-31858",
+   "country": "LI",
+   "tier": "none",
+   "date": "2026-09-08",
+   "lines": [
+    {
+     "sku": "GEN-981",
+     "qty": 1,
+     "unit_cents": 7015
+    },
+    {
+     "sku": "GEN-426",
+     "qty": 3,
+     "unit_cents": 6890
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 27685,
+   "discount": 0,
+   "shipping": 199,
+   "fees": 0,
+   "tax": 2242,
+   "total": 30126
+  }
+ },
+ {
+  "bucket": "r049",
+  "order": {
+   "id": "ORD-753ZJ",
+   "country": "CA",
+   "tier": "none",
+   "date": "2026-07-05",
+   "lines": [
+    {
+     "sku": "GEN-718",
+     "qty": 1,
+     "unit_cents": 4874
+    },
+    {
+     "sku": "GEN-817",
+     "qty": 1,
+     "unit_cents": 5170
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 10044,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1858,
+   "total": 11902
+  }
+ },
+ {
+  "bucket": "r050",
+  "order": {
+   "id": "ORD-57683",
+   "country": "DE",
+   "tier": "none",
+   "date": "2026-08-10",
+   "lines": [
+    {
+     "sku": "ZTL-600",
+     "qty": 1,
+     "unit_cents": 5243
+    },
+    {
+     "sku": "GEN-422",
+     "qty": 3,
+     "unit_cents": 3109
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 14570,
+   "discount": 728,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 2629,
+   "total": 16471
+  }
+ },
+ {
+  "bucket": "r051",
+  "order": {
+   "id": "ORD-20267",
+   "country": "NL",
+   "tier": "none",
+   "date": "2026-01-13",
+   "lines": [
+    {
+     "sku": "GEN-942",
+     "qty": 3,
+     "unit_cents": 8781
+    },
+    {
+     "sku": "GEN-367",
+     "qty": 2,
+     "unit_cents": 8421
+    },
+    {
+     "sku": "GEN-942",
+     "qty": 3,
+     "unit_cents": 8781
+    },
+    {
+     "sku": "GEN-367",
+     "qty": 2,
+     "unit_cents": 8421
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 86370,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 18569,
+   "total": 104939
+  }
+ },
+ {
+  "bucket": "r052",
+  "order": {
+   "id": "ORD-11026",
+   "country": "US",
+   "tier": "none",
+   "date": "2026-06-24",
+   "lines": [
+    {
+     "sku": "GEN-891",
+     "qty": 2,
+     "unit_cents": 6866
+    },
+    {
+     "sku": "GEN-959",
+     "qty": 3,
+     "unit_cents": 2436
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 21040,
+   "discount": 2104,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1372,
+   "total": 20308
+  }
+ },
+ {
+  "bucket": "r053",
+  "order": {
+   "id": "ORD-78050",
+   "country": "NL",
+   "tier": "none",
+   "date": "2026-06-06",
+   "lines": [
+    {
+     "sku": "BJV-113",
+     "qty": 1,
+     "unit_cents": 7022
+    },
+    {
+     "sku": "GEN-948",
+     "qty": 1,
+     "unit_cents": 5408
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 12430,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 495,
+   "tax": 2610,
+   "total": 15535
+  }
+ },
+ {
+  "bucket": "r054",
+  "order": {
+   "id": "ORD-19010",
+   "country": "NZ",
+   "tier": "none",
+   "date": "2026-01-22",
+   "lines": [
+    {
+     "sku": "LYH-247",
+     "qty": 1,
+     "unit_cents": 4673
+    },
+    {
+     "sku": "GEN-605",
+     "qty": 3,
+     "unit_cents": 8157
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 29144,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 495,
+   "tax": 4371,
+   "total": 34010
+  }
+ },
+ {
+  "bucket": "r055",
+  "order": {
+   "id": "ORD-674GYN",
+   "country": "JP",
+   "tier": "gold",
+   "date": "2026-01-17",
+   "lines": [
+    {
+     "sku": "GEN-153",
+     "qty": 1,
+     "unit_cents": 1908
+    },
+    {
+     "sku": "GEN-449",
+     "qty": 2,
+     "unit_cents": 2418
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 6744,
+   "discount": 0,
+   "shipping": 1499,
+   "fees": 0,
+   "tax": 674,
+   "total": 8917
+  }
+ },
+ {
+  "bucket": "r056",
+  "order": {
+   "id": "ORD-933JHC",
+   "country": "KR",
+   "tier": "none",
+   "date": "2026-04-06",
+   "lines": [
+    {
+     "sku": "GEN-922",
+     "qty": 1,
+     "unit_cents": 1451
+    },
+    {
+     "sku": "GEN-561",
+     "qty": 3,
+     "unit_cents": 3009
+    },
+    {
+     "sku": "GEN-922",
+     "qty": 1,
+     "unit_cents": 1451
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 11929,
+   "discount": 2500,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 942,
+   "total": 10371
+  }
+ },
+ {
+  "bucket": "r057",
+  "order": {
+   "id": "ORD-348GJ",
+   "country": "NO",
+   "tier": "none",
+   "date": "2026-01-19",
+   "lines": [
+    {
+     "sku": "GEN-210",
+     "qty": 1,
+     "unit_cents": 3854
+    },
+    {
+     "sku": "GEN-911",
+     "qty": 3,
+     "unit_cents": 7106
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 25172,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 150,
+   "tax": 6293,
+   "total": 31615
+  }
+ },
+ {
+  "bucket": "r058",
+  "order": {
+   "id": "ORD-983QJJ",
+   "country": "MX",
+   "tier": "none",
+   "date": "2026-11-14",
+   "lines": [
+    {
+     "sku": "GEN-618",
+     "qty": 3,
+     "unit_cents": 3619
+    },
+    {
+     "sku": "GEN-847",
+     "qty": 2,
+     "unit_cents": 3155
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 17167,
+   "discount": 0,
+   "shipping": 299,
+   "fees": 0,
+   "tax": 2746,
+   "total": 20212
+  }
+ },
+ {
+  "bucket": "r059",
+  "order": {
+   "id": "ORD-66962",
+   "country": "CH",
+   "tier": "gold",
+   "date": "2026-03-05",
+   "lines": [
+    {
+     "sku": "GEN-762",
+     "qty": 1,
+     "unit_cents": 8068
+    },
+    {
+     "sku": "GEN-599",
+     "qty": 1,
+     "unit_cents": 7375
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 15443,
+   "discount": 2316,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1063,
+   "total": 14190
+  }
+ },
+ {
+  "bucket": "r060",
+  "order": {
+   "id": "ORD-10850",
+   "country": "US",
+   "tier": "none",
+   "date": "2026-10-06",
+   "lines": [
+    {
+     "sku": "GEN-804",
+     "qty": 3,
+     "unit_cents": 6954
+    },
+    {
+     "sku": "GEN-131",
+     "qty": 1,
+     "unit_cents": 4842
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 25704,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 495,
+   "tax": 1863,
+   "total": 28062
+  }
+ },
+ {
+  "bucket": "r061",
+  "order": {
+   "id": "ORD-55161",
+   "country": "US",
+   "tier": "silver",
+   "date": "2026-01-23",
+   "lines": [
+    {
+     "sku": "GBD-556",
+     "qty": 2,
+     "unit_cents": 4371
+    },
+    {
+     "sku": "GEN-230",
+     "qty": 1,
+     "unit_cents": 1790
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 10532,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 150,
+   "tax": 763,
+   "total": 11445
+  }
+ },
+ {
+  "bucket": "r062",
+  "order": {
+   "id": "ORD-35865",
+   "country": "BR",
+   "tier": "none",
+   "date": "2026-10-19",
+   "lines": [
+    {
+     "sku": "GEN-674",
+     "qty": 2,
+     "unit_cents": 2011
+    },
+    {
+     "sku": "GEN-801",
+     "qty": 2,
+     "unit_cents": 4718
+    }
+   ],
+   "coupon": "Y2THV4X5"
+  },
+  "expected": {
+   "subtotal": 13458,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 495,
+   "tax": 2287,
+   "total": 16240
+  }
+ },
+ {
+  "bucket": "r063",
+  "order": {
+   "id": "ORD-32146",
+   "country": "GB",
+   "tier": "none",
+   "date": "2026-02-27",
+   "lines": [
+    {
+     "sku": "WQK-631",
+     "qty": 1,
+     "unit_cents": 7271
+    },
+    {
+     "sku": "GEN-864",
+     "qty": 2,
+     "unit_cents": 1162
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 9595,
+   "discount": 1000,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1719,
+   "total": 10314
+  }
+ },
+ {
+  "bucket": "r064",
+  "order": {
+   "id": "ORD-256XRV",
+   "country": "LI",
+   "tier": "none",
+   "date": "2026-05-05",
+   "lines": [
+    {
+     "sku": "GEN-731",
+     "qty": 1,
+     "unit_cents": 6142
+    },
+    {
+     "sku": "GEN-883",
+     "qty": 1,
+     "unit_cents": 5457
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 11599,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 997,
+   "total": 12596
+  }
+ },
+ {
+  "bucket": "r065",
+  "order": {
+   "id": "ORD-93064",
+   "country": "MX",
+   "tier": "none",
+   "date": "2026-10-19",
+   "lines": [
+    {
+     "sku": "WPG-694",
+     "qty": 2,
+     "unit_cents": 8448
+    },
+    {
+     "sku": "GEN-285",
+     "qty": 1,
+     "unit_cents": 3690
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 20586,
+   "discount": 1000,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 3133,
+   "total": 22719
+  }
+ },
+ {
+  "bucket": "r066",
+  "order": {
+   "id": "ORD-28968",
+   "country": "SE",
+   "tier": "none",
+   "date": "2026-06-22",
+   "lines": [
+    {
+     "sku": "BYK-899",
+     "qty": 1,
+     "unit_cents": 4806
+    },
+    {
+     "sku": "GEN-453",
+     "qty": 2,
+     "unit_cents": 2106
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 9018,
+   "discount": 0,
+   "shipping": 1499,
+   "fees": 0,
+   "tax": 2254,
+   "total": 12771
+  }
+ },
+ {
+  "bucket": "r067",
+  "order": {
+   "id": "ORD-865XWS",
+   "country": "FR",
+   "tier": "none",
+   "date": "2026-03-17",
+   "lines": [
+    {
+     "sku": "GEN-115",
+     "qty": 2,
+     "unit_cents": 20000
+    },
+    {
+     "sku": "GEN-639",
+     "qty": 3,
+     "unit_cents": 5624
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 56872,
+   "discount": 2843,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 10805,
+   "total": 64834
+  }
+ },
+ {
+  "bucket": "r068",
+  "order": {
+   "id": "ORD-816FN",
+   "country": "BR",
+   "tier": "none",
+   "date": "2026-11-05",
+   "lines": [
+    {
+     "sku": "GEN-188",
+     "qty": 1,
+     "unit_cents": 250000
+    },
+    {
+     "sku": "GEN-310",
+     "qty": 2,
+     "unit_cents": 1643
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 253286,
+   "discount": 0,
+   "shipping": 299,
+   "fees": 0,
+   "tax": 43058,
+   "total": 296643
+  }
+ },
+ {
+  "bucket": "r069",
+  "order": {
+   "id": "ORD-96504",
+   "country": "KR",
+   "tier": "none",
+   "date": "2026-07-05",
+   "lines": [
+    {
+     "sku": "GEN-746",
+     "qty": 1,
+     "unit_cents": 250000
+    },
+    {
+     "sku": "GEN-907",
+     "qty": 3,
+     "unit_cents": 3762
+    }
+   ],
+   "coupon": "WWBQS83"
+  },
+  "expected": {
+   "subtotal": 261286,
+   "discount": 13064,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 24822,
+   "total": 273044
+  }
+ },
+ {
+  "bucket": "r070",
+  "order": {
+   "id": "ORD-351JFV",
+   "country": "NO",
+   "tier": "gold",
+   "date": "2026-06-05",
+   "lines": [
+    {
+     "sku": "GEN-488",
+     "qty": 1,
+     "unit_cents": 6537
+    },
+    {
+     "sku": "GEN-466",
+     "qty": 3,
+     "unit_cents": 8218
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 31191,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 9513,
+   "total": 40704
+  }
+ },
+ {
+  "bucket": "r071",
+  "order": {
+   "id": "ORD-423VR",
+   "country": "NZ",
+   "tier": "none",
+   "date": "2026-06-20",
+   "lines": [
+    {
+     "sku": "GEN-142",
+     "qty": 30,
+     "unit_cents": 1515
+    },
+    {
+     "sku": "GEN-827",
+     "qty": 2,
+     "unit_cents": 7143
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 59736,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 150,
+   "tax": 8960,
+   "total": 68846
+  }
+ },
+ {
+  "bucket": "r072",
+  "order": {
+   "id": "ORD-589YK",
+   "country": "KR",
+   "tier": "none",
+   "date": "2026-07-03",
+   "lines": [
+    {
+     "sku": "GEN-335",
+     "qty": 3,
+     "unit_cents": 8459
+    },
+    {
+     "sku": "GEN-385",
+     "qty": 2,
+     "unit_cents": 5844
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 37065,
+   "discount": 2500,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 3456,
+   "total": 38021
+  }
+ },
+ {
+  "bucket": "r073",
+  "order": {
+   "id": "ORD-74621",
+   "country": "US",
+   "tier": "none",
+   "date": "2028-02-29",
+   "lines": [
+    {
+     "sku": "GEN-488",
+     "qty": 1,
+     "unit_cents": 1435
+    },
+    {
+     "sku": "GEN-532",
+     "qty": 1,
+     "unit_cents": 953
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 2388,
+   "discount": 0,
+   "shipping": 998,
+   "fees": 0,
+   "tax": 173,
+   "total": 3559
+  }
+ },
+ {
+  "bucket": "r074",
+  "order": {
+   "id": "ORD-31317",
+   "country": "CH",
+   "tier": "none",
+   "date": "2026-04-03",
+   "lines": [
+    {
+     "sku": "QQJ-114",
+     "qty": 30,
+     "unit_cents": 2027
+    },
+    {
+     "sku": "GEN-384",
+     "qty": 3,
+     "unit_cents": 2267
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 67611,
+   "discount": 2500,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 5273,
+   "total": 70384
+  }
+ },
+ {
+  "bucket": "r075",
+  "order": {
+   "id": "ORD-71764",
+   "country": "GB",
+   "tier": "none",
+   "date": "2026-11-26",
+   "lines": [
+    {
+     "sku": "GEN-206",
+     "qty": 3,
+     "unit_cents": 6926
+    },
+    {
+     "sku": "GEN-203",
+     "qty": 1,
+     "unit_cents": 1794
+    }
+   ],
+   "coupon": "63LATMWR"
+  },
+  "expected": {
+   "subtotal": 22572,
+   "discount": 1000,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 4314,
+   "total": 25886
+  }
+ },
+ {
+  "bucket": "r076",
+  "order": {
+   "id": "ORD-20352",
+   "country": "KR",
+   "tier": "none",
+   "date": "2026-03-24",
+   "lines": [
+    {
+     "sku": "GEN-279",
+     "qty": 1,
+     "unit_cents": 3056
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 3056,
+   "discount": 0,
+   "shipping": 1098,
+   "fees": 0,
+   "tax": 305,
+   "total": 4459
+  }
+ },
+ {
+  "bucket": "r077",
+  "order": {
+   "id": "ORD-272BHK",
+   "country": "JP",
+   "tier": "none",
+   "date": "2026-01-03",
+   "lines": [
+    {
+     "sku": "GEN-689",
+     "qty": 50,
+     "unit_cents": 4689
+    },
+    {
+     "sku": "GEN-427",
+     "qty": 2,
+     "unit_cents": 4046
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 242542,
+   "discount": 1000,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 24154,
+   "total": 265696
+  }
+ },
+ {
+  "bucket": "r078",
+  "order": {
+   "id": "ORD-45968",
+   "country": "SE",
+   "tier": "platinum",
+   "date": "2026-10-02",
+   "lines": [
+    {
+     "sku": "GEN-575",
+     "qty": 3,
+     "unit_cents": 1072
+    },
+    {
+     "sku": "GEN-353",
+     "qty": 1,
+     "unit_cents": 4054
+    }
+   ],
+   "coupon": "5FAK4TH"
+  },
+  "expected": {
+   "subtotal": 7270,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1999,
+   "total": 9269
+  }
+ },
+ {
+  "bucket": "r079",
+  "order": {
+   "id": "ORD-327MKN",
+   "country": "BR",
+   "tier": "none",
+   "date": "2026-03-01",
+   "lines": [
+    {
+     "sku": "GEN-800",
+     "qty": 2,
+     "unit_cents": 6102
+    },
+    {
+     "sku": "GEN-655",
+     "qty": 2,
+     "unit_cents": 3299
+    },
+    {
+     "sku": "GEN-800",
+     "qty": 2,
+     "unit_cents": 6102
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 31006,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 495,
+   "tax": 5271,
+   "total": 36772
+  }
+ },
+ {
+  "bucket": "r080",
+  "order": {
+   "id": "ORD-89480",
+   "country": "BR",
+   "tier": "none",
+   "date": "2026-02-03",
+   "lines": [
+    {
+     "sku": "GEN-771",
+     "qty": 3,
+     "unit_cents": 100000
+    },
+    {
+     "sku": "GEN-620",
+     "qty": 3,
+     "unit_cents": 4735
+    }
+   ],
+   "coupon": "EK2YM"
+  },
+  "expected": {
+   "subtotal": 314205,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 54985,
+   "total": 369190
+  }
+ },
+ {
+  "bucket": "r081",
+  "order": {
+   "id": "ORD-258ANX",
+   "country": "FR",
+   "tier": "none",
+   "date": "2026-08-24",
+   "lines": [
+    {
+     "sku": "GEN-690",
+     "qty": 1,
+     "unit_cents": 7517
+    },
+    {
+     "sku": "GEN-170",
+     "qty": 1,
+     "unit_cents": 4352
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 11869,
+   "discount": 296,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 2314,
+   "total": 13887
+  }
+ },
+ {
+  "bucket": "r082",
+  "order": {
+   "id": "ORD-792PPL",
+   "country": "AU",
+   "tier": "none",
+   "date": "2026-05-12",
+   "lines": [
+    {
+     "sku": "GEN-552",
+     "qty": 1,
+     "unit_cents": 5653
+    },
+    {
+     "sku": "GEN-926",
+     "qty": 3,
+     "unit_cents": 6793
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 26032,
+   "discount": 650,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 2538,
+   "total": 27920
+  }
+ },
+ {
+  "bucket": "r083",
+  "order": {
+   "id": "ORD-99823",
+   "country": "CA",
+   "tier": "none",
+   "date": "2026-05-20",
+   "lines": [
+    {
+     "sku": "GEN-470",
+     "qty": 2,
+     "unit_cents": 6345
+    },
+    {
+     "sku": "GEN-786",
+     "qty": 3,
+     "unit_cents": 8015
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 36735,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 150,
+   "tax": 4775,
+   "total": 41660
+  }
+ },
+ {
+  "bucket": "r084",
+  "order": {
+   "id": "ORD-54739",
+   "country": "CH",
+   "tier": "none",
+   "date": "2026-03-06",
+   "lines": [
+    {
+     "sku": "GEN-654",
+     "qty": 3,
+     "unit_cents": 100000
+    },
+    {
+     "sku": "GEN-941",
+     "qty": 3,
+     "unit_cents": 5748
+    }
+   ],
+   "coupon": "BM2RQHE9"
+  },
+  "expected": {
+   "subtotal": 317244,
+   "discount": 0,
+   "shipping": 299,
+   "fees": 0,
+   "tax": 25696,
+   "total": 343239
+  }
+ },
+ {
+  "bucket": "r085",
+  "order": {
+   "id": "ORD-77988",
+   "country": "NO",
+   "tier": "none",
+   "date": "2026-10-03",
+   "lines": [
+    {
+     "sku": "GEN-299",
+     "qty": 3,
+     "unit_cents": 4384
+    },
+    {
+     "sku": "GEN-753",
+     "qty": 2,
+     "unit_cents": 4290
+    }
+   ],
+   "coupon": "VC3RN9"
+  },
+  "expected": {
+   "subtotal": 21732,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 495,
+   "tax": 5433,
+   "total": 27660
+  }
+ },
+ {
+  "bucket": "r086",
+  "order": {
+   "id": "ORD-55832",
+   "country": "AU",
+   "tier": "none",
+   "date": "2026-03-25",
+   "lines": [
+    {
+     "sku": "GEN-547",
+     "qty": 2,
+     "unit_cents": 8927
+    },
+    {
+     "sku": "GEN-637",
+     "qty": 1,
+     "unit_cents": 6442
+    },
+    {
+     "sku": "GEN-547",
+     "qty": 2,
+     "unit_cents": 8927
+    },
+    {
+     "sku": "GEN-637",
+     "qty": 1,
+     "unit_cents": 6442
+    }
+   ],
+   "coupon": "KSCWHV4K"
+  },
+  "expected": {
+   "subtotal": 48592,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 495,
+   "tax": 4859,
+   "total": 53946
+  }
+ },
+ {
+  "bucket": "r087",
+  "order": {
+   "id": "ORD-27097",
+   "country": "KR",
+   "tier": "none",
+   "date": "2026-05-24",
+   "lines": [
+    {
+     "sku": "GEN-576",
+     "qty": 2,
+     "unit_cents": 7142
+    },
+    {
+     "sku": "GEN-824",
+     "qty": 2,
+     "unit_cents": 1519
+    }
+   ],
+   "coupon": "MY3PRMS"
+  },
+  "expected": {
+   "subtotal": 17322,
+   "discount": 1000,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1632,
+   "total": 17954
+  }
+ },
+ {
+  "bucket": "r088",
+  "order": {
+   "id": "ORD-33909",
+   "country": "KR",
+   "tier": "none",
+   "date": "2026-04-08",
+   "lines": [
+    {
+     "sku": "WQH-111",
+     "qty": 1,
+     "unit_cents": 5612
+    },
+    {
+     "sku": "GEN-912",
+     "qty": 2,
+     "unit_cents": 5771
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 17154,
+   "discount": 0,
+   "shipping": 1499,
+   "fees": 0,
+   "tax": 1715,
+   "total": 20368
+  }
+ },
+ {
+  "bucket": "r089",
+  "order": {
+   "id": "ORD-14126",
+   "country": "NO",
+   "tier": "platinum",
+   "date": "2026-12-18",
+   "lines": [
+    {
+     "sku": "QDD-961",
+     "qty": 1,
+     "unit_cents": 4183
+    },
+    {
+     "sku": "GEN-638",
+     "qty": 2,
+     "unit_cents": 6312
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 16807,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 5126,
+   "total": 21933
+  }
+ },
+ {
+  "bucket": "r090",
+  "order": {
+   "id": "ORD-39513",
+   "country": "LI",
+   "tier": "none",
+   "date": "2026-01-21",
+   "lines": [
+    {
+     "sku": "GQT-343",
+     "qty": 2,
+     "unit_cents": 505
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 1010,
+   "discount": 1000,
+   "shipping": 799,
+   "fees": 0,
+   "tax": 0,
+   "total": 809
+  }
+ },
+ {
+  "bucket": "r091",
+  "order": {
+   "id": "ORD-64562",
+   "country": "NZ",
+   "tier": "none",
+   "date": "2026-03-14",
+   "lines": [
+    {
+     "sku": "GEN-101",
+     "qty": 1,
+     "unit_cents": 7566
+    },
+    {
+     "sku": "GEN-704",
+     "qty": 3,
+     "unit_cents": 2593
+    }
+   ],
+   "coupon": "7HZ2N"
+  },
+  "expected": {
+   "subtotal": 15345,
+   "discount": 0,
+   "shipping": 299,
+   "fees": 0,
+   "tax": 2301,
+   "total": 17945
+  }
+ },
+ {
+  "bucket": "r092",
+  "order": {
+   "id": "ORD-71490",
+   "country": "DE",
+   "tier": "none",
+   "date": "2026-04-02",
+   "lines": [
+    {
+     "sku": "GEN-982",
+     "qty": 3,
+     "unit_cents": 923
+    },
+    {
+     "sku": "GEN-404",
+     "qty": 3,
+     "unit_cents": 6360
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 21849,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 1000,
+   "tax": 4151,
+   "total": 27000
+  }
+ },
+ {
+  "bucket": "r093",
+  "order": {
+   "id": "ORD-49609",
+   "country": "FR",
+   "tier": "none",
+   "date": "2026-09-25",
+   "lines": [
+    {
+     "sku": "XWR-859",
+     "qty": 3,
+     "unit_cents": 8571
+    },
+    {
+     "sku": "GEN-516",
+     "qty": 1,
+     "unit_cents": 8162
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 33875,
+   "discount": 0,
+   "shipping": 299,
+   "fees": 0,
+   "tax": 6775,
+   "total": 40949
+  }
+ },
+ {
+  "bucket": "r094",
+  "order": {
+   "id": "ORD-89135",
+   "country": "NO",
+   "tier": "none",
+   "date": "2026-03-10",
+   "lines": [
+    {
+     "sku": "GSY-860",
+     "qty": 1,
+     "unit_cents": 8233
+    },
+    {
+     "sku": "GEN-388",
+     "qty": 1,
+     "unit_cents": 834
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 9067,
+   "discount": 1000,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 2016,
+   "total": 10083
+  }
+ },
+ {
+  "bucket": "r095",
+  "order": {
+   "id": "ORD-67888",
+   "country": "CH",
+   "tier": "none",
+   "date": "2026-02-25",
+   "lines": [
+    {
+     "sku": "GEN-342",
+     "qty": 20,
+     "unit_cents": 2554
+    },
+    {
+     "sku": "GEN-653",
+     "qty": 3,
+     "unit_cents": 508
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 52604,
+   "discount": 300,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 4236,
+   "total": 56540
+  }
+ },
+ {
+  "bucket": "r096",
+  "order": {
+   "id": "ORD-62449",
+   "country": "DE",
+   "tier": "none",
+   "date": "2026-10-11",
+   "lines": [
+    {
+     "sku": "GEN-454",
+     "qty": 3,
+     "unit_cents": 1908
+    },
+    {
+     "sku": "GEN-209",
+     "qty": 2,
+     "unit_cents": 3782
+    }
+   ],
+   "coupon": "5X547A"
+  },
+  "expected": {
+   "subtotal": 13288,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 2856,
+   "total": 16144
+  }
+ },
+ {
+  "bucket": "r097",
+  "order": {
+   "id": "ORD-15937",
+   "country": "US",
+   "tier": "none",
+   "date": "2026-04-26",
+   "lines": [
+    {
+     "sku": "GEN-544",
+     "qty": 3,
+     "unit_cents": 6920
+    },
+    {
+     "sku": "GEN-367",
+     "qty": 2,
+     "unit_cents": 3712
+    }
+   ],
+   "coupon": "JQU7P"
+  },
+  "expected": {
+   "subtotal": 28184,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 495,
+   "tax": 2043,
+   "total": 30722
+  }
+ },
+ {
+  "bucket": "r098",
+  "order": {
+   "id": "ORD-883VGV",
+   "country": "NO",
+   "tier": "none",
+   "date": "2026-12-17",
+   "lines": [
+    {
+     "sku": "GEN-921",
+     "qty": 1,
+     "unit_cents": 4377
+    },
+    {
+     "sku": "GEN-976",
+     "qty": 1,
+     "unit_cents": 7317
+    },
+    {
+     "sku": "GEN-921",
+     "qty": 1,
+     "unit_cents": 4377
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 16071,
+   "discount": 300,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 3942,
+   "total": 19713
+  }
+ },
+ {
+  "bucket": "r099",
+  "order": {
+   "id": "ORD-98779",
+   "country": "CA",
+   "tier": "none",
+   "date": "2026-01-11",
+   "lines": [
+    {
+     "sku": "GEN-656",
+     "qty": 1,
+     "unit_cents": 2701
+    },
+    {
+     "sku": "GEN-927",
+     "qty": 3,
+     "unit_cents": 6869
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 23308,
+   "discount": 0,
+   "shipping": 199,
+   "fees": 0,
+   "tax": 3030,
+   "total": 26537
+  }
+ },
+ {
+  "bucket": "r100",
+  "order": {
+   "id": "ORD-46749",
+   "country": "AU",
+   "tier": "none",
+   "date": "2026-02-17",
+   "lines": [
+    {
+     "sku": "GEN-298",
+     "qty": 2,
+     "unit_cents": 8059
+    },
+    {
+     "sku": "GEN-979",
+     "qty": 3,
+     "unit_cents": 5595
+    }
+   ],
+   "coupon": "GZMZY25"
+  },
+  "expected": {
+   "subtotal": 32903,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 4112,
+   "total": 37015
+  }
+ },
+ {
+  "bucket": "r101",
+  "order": {
+   "id": "ORD-13975",
+   "country": "SE",
+   "tier": "silver",
+   "date": "2026-12-22",
+   "lines": [
+    {
+     "sku": "XNL-830",
+     "qty": 1,
+     "unit_cents": 1731
+    },
+    {
+     "sku": "GEN-573",
+     "qty": 3,
+     "unit_cents": 4192
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 14307,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 3648,
+   "total": 17955
+  }
+ },
+ {
+  "bucket": "r102",
+  "order": {
+   "id": "ORD-57490",
+   "country": "SE",
+   "tier": "none",
+   "date": "2026-04-12",
+   "lines": [
+    {
+     "sku": "QCZ-724",
+     "qty": 3,
+     "unit_cents": 6684
+    },
+    {
+     "sku": "GEN-570",
+     "qty": 3,
+     "unit_cents": 6484
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 39504,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 10073,
+   "total": 49577
+  }
+ },
+ {
+  "bucket": "r103",
+  "order": {
+   "id": "ORD-302CL",
+   "country": "SE",
+   "tier": "none",
+   "date": "2026-03-17",
+   "lines": [
+    {
+     "sku": "GEN-160",
+     "qty": 2,
+     "unit_cents": 100000
+    },
+    {
+     "sku": "GEN-131",
+     "qty": 2,
+     "unit_cents": 6432
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 212864,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 495,
+   "tax": 53216,
+   "total": 266575
+  }
+ },
+ {
+  "bucket": "r104",
+  "order": {
+   "id": "ORD-93281",
+   "country": "CH",
+   "tier": "none",
+   "date": "2026-12-24",
+   "lines": [
+    {
+     "sku": "GEN-947",
+     "qty": 3,
+     "unit_cents": 8678
+    },
+    {
+     "sku": "GEN-489",
+     "qty": 2,
+     "unit_cents": 1321
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 28676,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 1000,
+   "tax": 2322,
+   "total": 31998
+  }
+ },
+ {
+  "bucket": "r105",
+  "order": {
+   "id": "ORD-696PCB",
+   "country": "FR",
+   "tier": "none",
+   "date": "2026-03-02",
+   "lines": [
+    {
+     "sku": "GEN-165",
+     "qty": 3,
+     "unit_cents": 2104
+    },
+    {
+     "sku": "GEN-496",
+     "qty": 1,
+     "unit_cents": 5889
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 12201,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 3111,
+   "total": 15312
+  }
+ },
+ {
+  "bucket": "r106",
+  "order": {
+   "id": "ORD-484ZDE",
+   "country": "JP",
+   "tier": "gold",
+   "date": "2026-09-23",
+   "lines": [
+    {
+     "sku": "GEN-284",
+     "qty": 3,
+     "unit_cents": 5834
+    },
+    {
+     "sku": "GEN-166",
+     "qty": 1,
+     "unit_cents": 7147
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 24649,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 3820,
+   "total": 28469
+  }
+ },
+ {
+  "bucket": "r107",
+  "order": {
+   "id": "ORD-868WZ",
+   "country": "AU",
+   "tier": "none",
+   "date": "2026-10-14",
+   "lines": [
+    {
+     "sku": "GEN-202",
+     "qty": 3,
+     "unit_cents": 250000
+    },
+    {
+     "sku": "GEN-136",
+     "qty": 2,
+     "unit_cents": 5170
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 760340,
+   "discount": 500,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 75984,
+   "total": 835824
+  }
+ },
+ {
+  "bucket": "r108",
+  "order": {
+   "id": "ORD-40982",
+   "country": "DE",
+   "tier": "none",
+   "date": "2026-02-02",
+   "lines": [
+    {
+     "sku": "GEN-640",
+     "qty": 1,
+     "unit_cents": 5443
+    },
+    {
+     "sku": "GEN-571",
+     "qty": 2,
+     "unit_cents": 876
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 7195,
+   "discount": 1000,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1177,
+   "total": 7372
+  }
+ },
+ {
+  "bucket": "r109",
+  "order": {
+   "id": "ORD-25042",
+   "country": "US",
+   "tier": "none",
+   "date": "2026-09-12",
+   "lines": [
+    {
+     "sku": "GEN-501",
+     "qty": 3,
+     "unit_cents": 8270
+    },
+    {
+     "sku": "GEN-471",
+     "qty": 1,
+     "unit_cents": 1254
+    },
+    {
+     "sku": "GEN-501",
+     "qty": 3,
+     "unit_cents": 8270
+    },
+    {
+     "sku": "GEN-471",
+     "qty": 1,
+     "unit_cents": 1254
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 52128,
+   "discount": 5212,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 3401,
+   "total": 50317
+  }
+ },
+ {
+  "bucket": "r110",
+  "order": {
+   "id": "ORD-234PWR",
+   "country": "DE",
+   "tier": "none",
+   "date": "2026-04-23",
+   "lines": [
+    {
+     "sku": "GEN-370",
+     "qty": 1,
+     "unit_cents": 7056
+    },
+    {
+     "sku": "GEN-227",
+     "qty": 2,
+     "unit_cents": 7060
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 21176,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 5188,
+   "total": 26364
+  }
+ },
+ {
+  "bucket": "r111",
+  "order": {
+   "id": "ORD-580TL",
+   "country": "CA",
+   "tier": "none",
+   "date": "2026-05-04",
+   "lines": [
+    {
+     "sku": "GEN-761",
+     "qty": 3,
+     "unit_cents": 7415
+    },
+    {
+     "sku": "GEN-464",
+     "qty": 2,
+     "unit_cents": 2112
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 26469,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 1000,
+   "tax": 3440,
+   "total": 30909
+  }
+ },
+ {
+  "bucket": "r112",
+  "order": {
+   "id": "ORD-81426",
+   "country": "DE",
+   "tier": "none",
+   "date": "2026-11-27",
+   "lines": [
+    {
+     "sku": "GEN-889",
+     "qty": 2,
+     "unit_cents": 6475
+    },
+    {
+     "sku": "GEN-490",
+     "qty": 1,
+     "unit_cents": 3916
+    }
+   ],
+   "coupon": "W3XJFECU"
+  },
+  "expected": {
+   "subtotal": 16866,
+   "discount": 300,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 3147,
+   "total": 19713
+  }
+ },
+ {
+  "bucket": "r113",
+  "order": {
+   "id": "ORD-38354",
+   "country": "CA",
+   "tier": "silver",
+   "date": "2026-12-08",
+   "lines": [
+    {
+     "sku": "GEN-649",
+     "qty": 3,
+     "unit_cents": 7250
+    },
+    {
+     "sku": "GEN-398",
+     "qty": 2,
+     "unit_cents": 2764
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 27278,
+   "discount": 500,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 3481,
+   "total": 30259
+  }
+ },
+ {
+  "bucket": "r114",
+  "order": {
+   "id": "ORD-40389",
+   "country": "GB",
+   "tier": "none",
+   "date": "2026-04-22",
+   "lines": [
+    {
+     "sku": "ZLU-776",
+     "qty": 2,
+     "unit_cents": 865
+    },
+    {
+     "sku": "GEN-497",
+     "qty": 3,
+     "unit_cents": 4189
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 14297,
+   "discount": 0,
+   "shipping": 1499,
+   "fees": 0,
+   "tax": 2859,
+   "total": 18655
+  }
+ },
+ {
+  "bucket": "r115",
+  "order": {
+   "id": "ORD-85461",
+   "country": "KR",
+   "tier": "none",
+   "date": "2026-09-03",
+   "lines": [
+    {
+     "sku": "GEN-896",
+     "qty": 20,
+     "unit_cents": 1866
+    },
+    {
+     "sku": "GEN-267",
+     "qty": 3,
+     "unit_cents": 7462
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 59706,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 150,
+   "tax": 5970,
+   "total": 65826
+  }
+ },
+ {
+  "bucket": "r116",
+  "order": {
+   "id": "ORD-95273",
+   "country": "LI",
+   "tier": "none",
+   "date": "2026-06-03",
+   "lines": [
+    {
+     "sku": "GEN-627",
+     "qty": 3,
+     "unit_cents": 5835
+    },
+    {
+     "sku": "GEN-265",
+     "qty": 2,
+     "unit_cents": 873
+    },
+    {
+     "sku": "GEN-627",
+     "qty": 3,
+     "unit_cents": 5835
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 36756,
+   "discount": 300,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 2952,
+   "total": 39408
+  }
+ },
+ {
+  "bucket": "r117",
+  "order": {
+   "id": "ORD-542JXM",
+   "country": "BR",
+   "tier": "none",
+   "date": "2026-03-19",
+   "lines": [
+    {
+     "sku": "GEN-743",
+     "qty": 3,
+     "unit_cents": 1520
+    },
+    {
+     "sku": "GEN-836",
+     "qty": 3,
+     "unit_cents": 6730
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 24750,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 495,
+   "tax": 4207,
+   "total": 29452
+  }
+ },
+ {
+  "bucket": "r118",
+  "order": {
+   "id": "ORD-390UGX",
+   "country": "KR",
+   "tier": "none",
+   "date": "2026-07-09",
+   "lines": [
+    {
+     "sku": "GEN-590",
+     "qty": 3,
+     "unit_cents": 6817
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 20451,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 3169,
+   "total": 23620
+  }
+ },
+ {
+  "bucket": "r119",
+  "order": {
+   "id": "ORD-691QZ",
+   "country": "NZ",
+   "tier": "none",
+   "date": "2026-04-15",
+   "lines": [
+    {
+     "sku": "GEN-722",
+     "qty": 1,
+     "unit_cents": 6207
+    },
+    {
+     "sku": "GEN-548",
+     "qty": 1,
+     "unit_cents": 5335
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 11542,
+   "discount": 1000,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1581,
+   "total": 12123
+  }
+ },
+ {
+  "bucket": "r120",
+  "order": {
+   "id": "ORD-29196",
+   "country": "LI",
+   "tier": "none",
+   "date": "2026-10-24",
+   "lines": [
+    {
+     "sku": "GEN-230",
+     "qty": 1,
+     "unit_cents": 3532
+    },
+    {
+     "sku": "GEN-977",
+     "qty": 2,
+     "unit_cents": 5165
+    }
+   ],
+   "coupon": "5K4SBK"
+  },
+  "expected": {
+   "subtotal": 13862,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 1000,
+   "tax": 1122,
+   "total": 15984
+  }
+ },
+ {
+  "bucket": "r121",
+  "order": {
+   "id": "ORD-26276",
+   "country": "AU",
+   "tier": "none",
+   "date": "2026-09-22",
+   "lines": [
+    {
+     "sku": "GEN-756",
+     "qty": 2,
+     "unit_cents": 1601
+    },
+    {
+     "sku": "GEN-986",
+     "qty": 1,
+     "unit_cents": 5476
+    }
+   ],
+   "coupon": "7SP7Q2E"
+  },
+  "expected": {
+   "subtotal": 8678,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 150,
+   "tax": 867,
+   "total": 9695
+  }
+ },
+ {
+  "bucket": "r122",
+  "order": {
+   "id": "ORD-40619",
+   "country": "GB",
+   "tier": "none",
+   "date": "2026-01-17",
+   "lines": [
+    {
+     "sku": "GEN-815",
+     "qty": 2,
+     "unit_cents": 3319
+    },
+    {
+     "sku": "GEN-194",
+     "qty": 3,
+     "unit_cents": 7740
+    }
+   ],
+   "coupon": "F6WNMAR9"
+  },
+  "expected": {
+   "subtotal": 29858,
+   "discount": 0,
+   "shipping": 1499,
+   "fees": 0,
+   "tax": 5971,
+   "total": 37328
+  }
+ },
+ {
+  "bucket": "r123",
+  "order": {
+   "id": "ORD-51315",
+   "country": "NZ",
+   "tier": "none",
+   "date": "2026-09-15",
+   "lines": [
+    {
+     "sku": "GEN-795",
+     "qty": 1,
+     "unit_cents": 6265
+    },
+    {
+     "sku": "GEN-441",
+     "qty": 3,
+     "unit_cents": 6325
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 25240,
+   "discount": 500,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 3711,
+   "total": 28451
+  }
+ },
+ {
+  "bucket": "r124",
+  "order": {
+   "id": "ORD-48167",
+   "country": "MX",
+   "tier": "none",
+   "date": "2026-11-28",
+   "lines": [
+    {
+     "sku": "VTD-416",
+     "qty": 1,
+     "unit_cents": 5678
+    },
+    {
+     "sku": "GEN-388",
+     "qty": 3,
+     "unit_cents": 6779
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 26015,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 4292,
+   "total": 30307
+  }
+ },
+ {
+  "bucket": "r125",
+  "order": {
+   "id": "ORD-628REX",
+   "country": "DE",
+   "tier": "gold",
+   "date": "2026-08-13",
+   "lines": [
+    {
+     "sku": "GEN-428",
+     "qty": 1,
+     "unit_cents": 1997
+    },
+    {
+     "sku": "GEN-551",
+     "qty": 2,
+     "unit_cents": 1146
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 4289,
+   "discount": 0,
+   "shipping": 799,
+   "fees": 0,
+   "tax": 1050,
+   "total": 6138
+  }
+ },
+ {
+  "bucket": "r126",
+  "order": {
+   "id": "ORD-73568",
+   "country": "CH",
+   "tier": "none",
+   "date": "2026-08-25",
+   "lines": [
+    {
+     "sku": "GEN-770",
+     "qty": 1,
+     "unit_cents": 3432
+    },
+    {
+     "sku": "GEN-690",
+     "qty": 3,
+     "unit_cents": 2971
+    },
+    {
+     "sku": "GEN-770",
+     "qty": 1,
+     "unit_cents": 3432
+    },
+    {
+     "sku": "GEN-690",
+     "qty": 3,
+     "unit_cents": 2971
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 24690,
+   "discount": 500,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1959,
+   "total": 26149
+  }
+ },
+ {
+  "bucket": "r127",
+  "order": {
+   "id": "ORD-12817",
+   "country": "CA",
+   "tier": "none",
+   "date": "2026-03-07",
+   "lines": [
+    {
+     "sku": "GEN-701",
+     "qty": 2,
+     "unit_cents": 2473
+    },
+    {
+     "sku": "GEN-458",
+     "qty": 2,
+     "unit_cents": 5042
+    }
+   ],
+   "coupon": "LA4DME8K"
+  },
+  "expected": {
+   "subtotal": 15030,
+   "discount": 0,
+   "shipping": 299,
+   "fees": 0,
+   "tax": 1953,
+   "total": 17282
+  }
+ },
+ {
+  "bucket": "r128",
+  "order": {
+   "id": "ORD-57509",
+   "country": "LI",
+   "tier": "none",
+   "date": "2026-10-03",
+   "lines": [
+    {
+     "sku": "GEN-910",
+     "qty": 2,
+     "unit_cents": 2082
+    },
+    {
+     "sku": "GEN-893",
+     "qty": 2,
+     "unit_cents": 4569
+    }
+   ],
+   "coupon": "K23XJXL8"
+  },
+  "expected": {
+   "subtotal": 13302,
+   "discount": 665,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1023,
+   "total": 13660
+  }
+ },
+ {
+  "bucket": "r129",
+  "order": {
+   "id": "ORD-91987",
+   "country": "LI",
+   "tier": "none",
+   "date": "2026-12-14",
+   "lines": [
+    {
+     "sku": "GEN-450",
+     "qty": 3,
+     "unit_cents": 6760
+    },
+    {
+     "sku": "GEN-407",
+     "qty": 3,
+     "unit_cents": 1136
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 23688,
+   "discount": 500,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1878,
+   "total": 25066
+  }
+ },
+ {
+  "bucket": "r130",
+  "order": {
+   "id": "ORD-84760",
+   "country": "DE",
+   "tier": "none",
+   "date": "2026-01-22",
+   "lines": [
+    {
+     "sku": "GEN-645",
+     "qty": 50,
+     "unit_cents": 1175
+    },
+    {
+     "sku": "GEN-673",
+     "qty": 3,
+     "unit_cents": 3921
+    }
+   ],
+   "coupon": "SVF5QJF8"
+  },
+  "expected": {
+   "subtotal": 70513,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 1000,
+   "tax": 13397,
+   "total": 84910
+  }
+ },
+ {
+  "bucket": "r131",
+  "order": {
+   "id": "ORD-61226",
+   "country": "MX",
+   "tier": "none",
+   "date": "2026-12-20",
+   "lines": [
+    {
+     "sku": "SJC-714",
+     "qty": 1,
+     "unit_cents": 3523
+    },
+    {
+     "sku": "GEN-668",
+     "qty": 2,
+     "unit_cents": 4342
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 12207,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 2014,
+   "total": 14221
+  }
+ },
+ {
+  "bucket": "r132",
+  "order": {
+   "id": "ORD-97601",
+   "country": "FR",
+   "tier": "none",
+   "date": "2026-03-26",
+   "lines": [
+    {
+     "sku": "GEN-768",
+     "qty": 2,
+     "unit_cents": 6042
+    },
+    {
+     "sku": "GEN-166",
+     "qty": 3,
+     "unit_cents": 7174
+    }
+   ],
+   "coupon": "WPKP5SC"
+  },
+  "expected": {
+   "subtotal": 33606,
+   "discount": 840,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 6553,
+   "total": 39319
+  }
+ },
+ {
+  "bucket": "r133",
+  "order": {
+   "id": "ORD-93379",
+   "country": "CA",
+   "tier": "none",
+   "date": "2026-02-01",
+   "lines": [
+    {
+     "sku": "VBK-922",
+     "qty": 2,
+     "unit_cents": 2685
+    },
+    {
+     "sku": "GEN-570",
+     "qty": 2,
+     "unit_cents": 4350
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 14070,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 1000,
+   "tax": 1829,
+   "total": 16899
+  }
+ },
+ {
+  "bucket": "r134",
+  "order": {
+   "id": "ORD-13172",
+   "country": "AU",
+   "tier": "none",
+   "date": "2026-12-17",
+   "lines": [
+    {
+     "sku": "GEN-498",
+     "qty": 3,
+     "unit_cents": 1013
+    },
+    {
+     "sku": "GEN-283",
+     "qty": 1,
+     "unit_cents": 7679
+    }
+   ],
+   "coupon": "8J9ZKQ5P"
+  },
+  "expected": {
+   "subtotal": 10718,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1125,
+   "total": 11843
+  }
+ },
+ {
+  "bucket": "r135",
+  "order": {
+   "id": "ORD-65529",
+   "country": "CA",
+   "tier": "none",
+   "date": "2026-09-10",
+   "lines": [
+    {
+     "sku": "NYB-385",
+     "qty": 2,
+     "unit_cents": 5805
+    },
+    {
+     "sku": "GEN-954",
+     "qty": 2,
+     "unit_cents": 3252
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 18114,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 495,
+   "tax": 2354,
+   "total": 20963
+  }
+ },
+ {
+  "bucket": "r136",
+  "order": {
+   "id": "ORD-572PZF",
+   "country": "GB",
+   "tier": "none",
+   "date": "2026-10-16",
+   "lines": [
+    {
+     "sku": "GEN-729",
+     "qty": 2,
+     "unit_cents": 5317
+    },
+    {
+     "sku": "GEN-389",
+     "qty": 3,
+     "unit_cents": 7709
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 33761,
+   "discount": 300,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 6692,
+   "total": 40153
+  }
+ },
+ {
+  "bucket": "r137",
+  "order": {
+   "id": "ORD-873JHZ",
+   "country": "SE",
+   "tier": "none",
+   "date": "2026-01-21",
+   "lines": [
+    {
+     "sku": "GEN-641",
+     "qty": 1,
+     "unit_cents": 250000
+    },
+    {
+     "sku": "GEN-963",
+     "qty": 2,
+     "unit_cents": 7451
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 264902,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 67550,
+   "total": 332452
+  }
+ },
+ {
+  "bucket": "r138",
+  "order": {
+   "id": "ORD-45701",
+   "country": "CH",
+   "tier": "none",
+   "date": "2026-07-17",
+   "lines": [
+    {
+     "sku": "GEN-472",
+     "qty": 1,
+     "unit_cents": 7460
+    },
+    {
+     "sku": "GEN-659",
+     "qty": 2,
+     "unit_cents": 2647
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 12754,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 150,
+   "tax": 1033,
+   "total": 13937
+  }
+ },
+ {
+  "bucket": "r139",
+  "order": {
+   "id": "ORD-70982",
+   "country": "LI",
+   "tier": "none",
+   "date": "2026-12-02",
+   "lines": [
+    {
+     "sku": "AFH-757",
+     "qty": 2,
+     "unit_cents": 7855
+    },
+    {
+     "sku": "GEN-274",
+     "qty": 2,
+     "unit_cents": 8914
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 33538,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 495,
+   "tax": 2716,
+   "total": 36749
+  }
+ },
+ {
+  "bucket": "r140",
+  "order": {
+   "id": "ORD-47318",
+   "country": "MX",
+   "tier": "none",
+   "date": "2026-06-16",
+   "lines": [
+    {
+     "sku": "GEN-607",
+     "qty": 3,
+     "unit_cents": 4298
+    },
+    {
+     "sku": "GEN-488",
+     "qty": 1,
+     "unit_cents": 8102
+    }
+   ],
+   "coupon": "2LWA26"
+  },
+  "expected": {
+   "subtotal": 20996,
+   "discount": 3149,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 2855,
+   "total": 20702
+  }
+ },
+ {
+  "bucket": "r141",
+  "order": {
+   "id": "ORD-16925",
+   "country": "DE",
+   "tier": "none",
+   "date": "2026-07-12",
+   "lines": [
+    {
+     "sku": "SLY-810",
+     "qty": 1,
+     "unit_cents": 2413
+    },
+    {
+     "sku": "GEN-150",
+     "qty": 2,
+     "unit_cents": 8646
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 19705,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 495,
+   "tax": 3743,
+   "total": 23943
+  }
+ },
+ {
+  "bucket": "r142",
+  "order": {
+   "id": "ORD-76262",
+   "country": "FR",
+   "tier": "none",
+   "date": "2026-11-23",
+   "lines": [
+    {
+     "sku": "GEN-871",
+     "qty": 3,
+     "unit_cents": 8209
+    },
+    {
+     "sku": "GEN-662",
+     "qty": 3,
+     "unit_cents": 4076
+    }
+   ],
+   "coupon": "PHTQKN"
+  },
+  "expected": {
+   "subtotal": 36855,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 495,
+   "tax": 7371,
+   "total": 44721
+  }
+ },
+ {
+  "bucket": "r143",
+  "order": {
+   "id": "ORD-68204",
+   "country": "LI",
+   "tier": "none",
+   "date": "2026-07-16",
+   "lines": [
+    {
+     "sku": "GEN-866",
+     "qty": 1,
+     "unit_cents": 5039
+    },
+    {
+     "sku": "GEN-512",
+     "qty": 1,
+     "unit_cents": 7507
+    }
+   ],
+   "coupon": "HF66N2S"
+  },
+  "expected": {
+   "subtotal": 12546,
+   "discount": 313,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 990,
+   "total": 13223
+  }
+ },
+ {
+  "bucket": "r144",
+  "order": {
+   "id": "ORD-99365",
+   "country": "FR",
+   "tier": "none",
+   "date": "2026-03-08",
+   "lines": [
+    {
+     "sku": "GEN-552",
+     "qty": 2,
+     "unit_cents": 8650
+    },
+    {
+     "sku": "GEN-703",
+     "qty": 3,
+     "unit_cents": 6574
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 37022,
+   "discount": 1000,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 7204,
+   "total": 43226
+  }
+ },
+ {
+  "bucket": "r145",
+  "order": {
+   "id": "ORD-200EF",
+   "country": "FR",
+   "tier": "platinum",
+   "date": "2026-02-12",
+   "lines": [
+    {
+     "sku": "GEN-727",
+     "qty": 1,
+     "unit_cents": 4901
+    },
+    {
+     "sku": "GEN-756",
+     "qty": 2,
+     "unit_cents": 4261
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 13423,
+   "discount": 0,
+   "shipping": 199,
+   "fees": 0,
+   "tax": 2684,
+   "total": 16306
+  }
+ },
+ {
+  "bucket": "r146",
+  "order": {
+   "id": "ORD-412SA",
+   "country": "JP",
+   "tier": "none",
+   "date": "2026-03-17",
+   "lines": [
+    {
+     "sku": "GEN-628",
+     "qty": 2,
+     "unit_cents": 7750
+    },
+    {
+     "sku": "GEN-754",
+     "qty": 3,
+     "unit_cents": 2114
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 21842,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 2293,
+   "total": 24135
+  }
+ },
+ {
+  "bucket": "r147",
+  "order": {
+   "id": "ORD-603DT",
+   "country": "NZ",
+   "tier": "silver",
+   "date": "2026-05-12",
+   "lines": [
+    {
+     "sku": "GEN-627",
+     "qty": 3,
+     "unit_cents": 2555
+    },
+    {
+     "sku": "GEN-822",
+     "qty": 3,
+     "unit_cents": 7649
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 30612,
+   "discount": 4591,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 3903,
+   "total": 29924
+  }
+ },
+ {
+  "bucket": "r148",
+  "order": {
+   "id": "ORD-63098",
+   "country": "NO",
+   "tier": "none",
+   "date": "2026-10-12",
+   "lines": [
+    {
+     "sku": "PYE-898",
+     "qty": 2,
+     "unit_cents": 50000
+    },
+    {
+     "sku": "GEN-323",
+     "qty": 1,
+     "unit_cents": 1476
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 101476,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 30950,
+   "total": 132426
+  }
+ },
+ {
+  "bucket": "r149",
+  "order": {
+   "id": "ORD-226RD",
+   "country": "JP",
+   "tier": "none",
+   "date": "2026-06-05",
+   "lines": [
+    {
+     "sku": "GEN-654",
+     "qty": 3,
+     "unit_cents": 50000
+    },
+    {
+     "sku": "GEN-993",
+     "qty": 3,
+     "unit_cents": 8425
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 175275,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 27167,
+   "total": 202442
+  }
+ },
+ {
+  "bucket": "r150",
+  "order": {
+   "id": "ORD-61925",
+   "country": "AU",
+   "tier": "none",
+   "date": "2026-02-04",
+   "lines": [
+    {
+     "sku": "BHK-502",
+     "qty": 1,
+     "unit_cents": 6760
+    },
+    {
+     "sku": "GEN-212",
+     "qty": 1,
+     "unit_cents": 6674
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 13434,
+   "discount": 0,
+   "shipping": 1499,
+   "fees": 0,
+   "tax": 1343,
+   "total": 16276
+  }
+ },
+ {
+  "bucket": "r151",
+  "order": {
+   "id": "ORD-75872",
+   "country": "JP",
+   "tier": "none",
+   "date": "2026-04-06",
+   "lines": [
+    {
+     "sku": "GEN-935",
+     "qty": 3,
+     "unit_cents": 8622
+    },
+    {
+     "sku": "GEN-438",
+     "qty": 3,
+     "unit_cents": 6596
+    }
+   ],
+   "coupon": "N2NCX9"
+  },
+  "expected": {
+   "subtotal": 45654,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 1000,
+   "tax": 4565,
+   "total": 51219
+  }
+ },
+ {
+  "bucket": "r152",
+  "order": {
+   "id": "ORD-30879",
+   "country": "AU",
+   "tier": "none",
+   "date": "2026-06-04",
+   "lines": [
+    {
+     "sku": "GEN-404",
+     "qty": 2,
+     "unit_cents": 6994
+    },
+    {
+     "sku": "GEN-851",
+     "qty": 1,
+     "unit_cents": 2734
+    }
+   ],
+   "coupon": "F4CHPVE"
+  },
+  "expected": {
+   "subtotal": 16722,
+   "discount": 2500,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1422,
+   "total": 15644
+  }
+ },
+ {
+  "bucket": "r153",
+  "order": {
+   "id": "ORD-80925",
+   "country": "NO",
+   "tier": "none",
+   "date": "2026-12-12",
+   "lines": [
+    {
+     "sku": "VEJ-691",
+     "qty": 3,
+     "unit_cents": 250000
+    },
+    {
+     "sku": "GEN-843",
+     "qty": 1,
+     "unit_cents": 2780
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 752780,
+   "discount": 75278,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 169375,
+   "total": 846877
+  }
+ },
+ {
+  "bucket": "r154",
+  "order": {
+   "id": "ORD-32659",
+   "country": "CH",
+   "tier": "platinum",
+   "date": "2026-07-05",
+   "lines": [
+    {
+     "sku": "MWV-119",
+     "qty": 2,
+     "unit_cents": 2677
+    },
+    {
+     "sku": "GEN-459",
+     "qty": 1,
+     "unit_cents": 5904
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 11258,
+   "discount": 0,
+   "shipping": 199,
+   "fees": 0,
+   "tax": 911,
+   "total": 12368
+  }
+ },
+ {
+  "bucket": "r155",
+  "order": {
+   "id": "ORD-14841",
+   "country": "DE",
+   "tier": "none",
+   "date": "2026-06-22",
+   "lines": [
+    {
+     "sku": "EYY-261",
+     "qty": 1,
+     "unit_cents": 2180
+    },
+    {
+     "sku": "GEN-813",
+     "qty": 3,
+     "unit_cents": 6978
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 23114,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 5662,
+   "total": 28776
+  }
+ },
+ {
+  "bucket": "r156",
+  "order": {
+   "id": "ORD-69429",
+   "country": "SE",
+   "tier": "none",
+   "date": "2026-01-25",
+   "lines": [
+    {
+     "sku": "GEN-700",
+     "qty": 3,
+     "unit_cents": 2871
+    }
+   ],
+   "coupon": "RFXBR6"
+  },
+  "expected": {
+   "subtotal": 8613,
+   "discount": 861,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1938,
+   "total": 9690
+  }
+ },
+ {
+  "bucket": "r157",
+  "order": {
+   "id": "ORD-74336",
+   "country": "LI",
+   "tier": "none",
+   "date": "2026-12-10",
+   "lines": [
+    {
+     "sku": "FKG-914",
+     "qty": 1,
+     "unit_cents": 3792
+    },
+    {
+     "sku": "GEN-786",
+     "qty": 1,
+     "unit_cents": 5687
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 9479,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 150,
+   "tax": 767,
+   "total": 10396
+  }
+ },
+ {
+  "bucket": "r158",
+  "order": {
+   "id": "ORD-60557",
+   "country": "FR",
+   "tier": "none",
+   "date": "2026-10-11",
+   "lines": [
+    {
+     "sku": "GEN-492",
+     "qty": 1,
+     "unit_cents": 5664
+    },
+    {
+     "sku": "GEN-114",
+     "qty": 1,
+     "unit_cents": 8443
+    },
+    {
+     "sku": "GEN-492",
+     "qty": 1,
+     "unit_cents": 5664
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 19771,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 495,
+   "tax": 3954,
+   "total": 24220
+  }
+ },
+ {
+  "bucket": "r159",
+  "order": {
+   "id": "ORD-93969",
+   "country": "AU",
+   "tier": "none",
+   "date": "2026-12-07",
+   "lines": [
+    {
+     "sku": "DLR-974",
+     "qty": 1,
+     "unit_cents": 2016
+    },
+    {
+     "sku": "GEN-102",
+     "qty": 1,
+     "unit_cents": 4397
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 6413,
+   "discount": 0,
+   "shipping": 299,
+   "fees": 0,
+   "tax": 641,
+   "total": 7353
+  }
+ },
+ {
+  "bucket": "r160",
+  "order": {
+   "id": "ORD-22716",
+   "country": "GB",
+   "tier": "gold",
+   "date": "2026-08-16",
+   "lines": [
+    {
+     "sku": "GEN-929",
+     "qty": 2,
+     "unit_cents": 4300
+    },
+    {
+     "sku": "GEN-909",
+     "qty": 3,
+     "unit_cents": 4980
+    }
+   ],
+   "coupon": "EFUQW"
+  },
+  "expected": {
+   "subtotal": 23540,
+   "discount": 1000,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 4508,
+   "total": 27048
+  }
+ },
+ {
+  "bucket": "r161",
+  "order": {
+   "id": "ORD-85484",
+   "country": "LI",
+   "tier": "none",
+   "date": "2026-05-21",
+   "lines": [
+    {
+     "sku": "GEN-932",
+     "qty": 1,
+     "unit_cents": 2645
+    },
+    {
+     "sku": "GEN-293",
+     "qty": 3,
+     "unit_cents": 5528
+    },
+    {
+     "sku": "GEN-932",
+     "qty": 1,
+     "unit_cents": 2645
+    }
+   ],
+   "coupon": "9CLC4P"
+  },
+  "expected": {
+   "subtotal": 21874,
+   "discount": 546,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1727,
+   "total": 23055
+  }
+ },
+ {
+  "bucket": "r162",
+  "order": {
+   "id": "ORD-47306",
+   "country": "CH",
+   "tier": "none",
+   "date": "2026-06-06",
+   "lines": [
+    {
+     "sku": "GEN-229",
+     "qty": 1,
+     "unit_cents": 6124
+    },
+    {
+     "sku": "GEN-555",
+     "qty": 3,
+     "unit_cents": 5884
+    },
+    {
+     "sku": "GEN-229",
+     "qty": 1,
+     "unit_cents": 6124
+    }
+   ],
+   "coupon": "JEPG9"
+  },
+  "expected": {
+   "subtotal": 29900,
+   "discount": 1000,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 2340,
+   "total": 31240
+  }
+ },
+ {
+  "bucket": "r163",
+  "order": {
+   "id": "ORD-65378",
+   "country": "LI",
+   "tier": "none",
+   "date": "2026-02-28",
+   "lines": [
+    {
+     "sku": "MSY-151",
+     "qty": 2,
+     "unit_cents": 1024
+    },
+    {
+     "sku": "GEN-899",
+     "qty": 1,
+     "unit_cents": 8960
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 11008,
+   "discount": 500,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 851,
+   "total": 11359
+  }
+ },
+ {
+  "bucket": "r164",
+  "order": {
+   "id": "ORD-55825",
+   "country": "CA",
+   "tier": "none",
+   "date": "2026-10-19",
+   "lines": [
+    {
+     "sku": "LNB-714",
+     "qty": 2,
+     "unit_cents": 20000
+    },
+    {
+     "sku": "GEN-641",
+     "qty": 2,
+     "unit_cents": 7560
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 55120,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 10197,
+   "total": 65317
+  }
+ },
+ {
+  "bucket": "r165",
+  "order": {
+   "id": "ORD-23978",
+   "country": "US",
+   "tier": "none",
+   "date": "2026-08-08",
+   "lines": [
+    {
+     "sku": "GEN-735",
+     "qty": 1,
+     "unit_cents": 8936
+    },
+    {
+     "sku": "GEN-899",
+     "qty": 1,
+     "unit_cents": 3401
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 12337,
+   "discount": 1850,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 760,
+   "total": 11247
+  }
+ },
+ {
+  "bucket": "r166",
+  "order": {
+   "id": "ORD-39119",
+   "country": "SE",
+   "tier": "none",
+   "date": "2026-09-03",
+   "lines": [
+    {
+     "sku": "GEN-262",
+     "qty": 3,
+     "unit_cents": 250000
+    },
+    {
+     "sku": "GEN-421",
+     "qty": 2,
+     "unit_cents": 6932
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 763864,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 210062,
+   "total": 973926
+  }
+ },
+ {
+  "bucket": "r167",
+  "order": {
+   "id": "ORD-51929",
+   "country": "BR",
+   "tier": "none",
+   "date": "2026-02-06",
+   "lines": [
+    {
+     "sku": "GEN-568",
+     "qty": 3,
+     "unit_cents": 3838
+    },
+    {
+     "sku": "GEN-782",
+     "qty": 2,
+     "unit_cents": 5671
+    }
+   ],
+   "coupon": "C7KD9"
+  },
+  "expected": {
+   "subtotal": 22856,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 150,
+   "tax": 3885,
+   "total": 26891
+  }
+ },
+ {
+  "bucket": "r168",
+  "order": {
+   "id": "ORD-15543",
+   "country": "NZ",
+   "tier": "none",
+   "date": "2026-03-18",
+   "lines": [
+    {
+     "sku": "GEN-633",
+     "qty": 1,
+     "unit_cents": 3613
+    },
+    {
+     "sku": "GEN-817",
+     "qty": 1,
+     "unit_cents": 2254
+    }
+   ],
+   "coupon": "BJGE5XMJ"
+  },
+  "expected": {
+   "subtotal": 5867,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 150,
+   "tax": 880,
+   "total": 6897
+  }
+ },
+ {
+  "bucket": "r169",
+  "order": {
+   "id": "ORD-41332",
+   "country": "BR",
+   "tier": "none",
+   "date": "2026-03-01",
+   "lines": [
+    {
+     "sku": "PEW-391",
+     "qty": 50,
+     "unit_cents": 1756
+    },
+    {
+     "sku": "GEN-575",
+     "qty": 2,
+     "unit_cents": 3875
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 95550,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 16721,
+   "total": 112271
+  }
+ },
+ {
+  "bucket": "r170",
+  "order": {
+   "id": "ORD-70156",
+   "country": "NL",
+   "tier": "none",
+   "date": "2026-11-05",
+   "lines": [
+    {
+     "sku": "GEN-904",
+     "qty": 30,
+     "unit_cents": 7611
+    },
+    {
+     "sku": "GEN-616",
+     "qty": 3,
+     "unit_cents": 2498
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 235824,
+   "discount": 35373,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 42094,
+   "total": 242545
+  }
+ },
+ {
+  "bucket": "r171",
+  "order": {
+   "id": "ORD-895MB",
+   "country": "FR",
+   "tier": "none",
+   "date": "2026-03-06",
+   "lines": [
+    {
+     "sku": "GEN-965",
+     "qty": 2,
+     "unit_cents": 8169
+    },
+    {
+     "sku": "GEN-124",
+     "qty": 1,
+     "unit_cents": 8161
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 24499,
+   "discount": 3674,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 4165,
+   "total": 24990
+  }
+ },
+ {
+  "bucket": "r172",
+  "order": {
+   "id": "ORD-433WH",
+   "country": "KR",
+   "tier": "none",
+   "date": "2026-02-01",
+   "lines": [
+    {
+     "sku": "GEN-916",
+     "qty": 3,
+     "unit_cents": 3745
+    },
+    {
+     "sku": "GEN-867",
+     "qty": 1,
+     "unit_cents": 8090
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 19325,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 2995,
+   "total": 22320
+  }
+ },
+ {
+  "bucket": "r173",
+  "order": {
+   "id": "ORD-85374",
+   "country": "NL",
+   "tier": "none",
+   "date": "2026-10-03",
+   "lines": [
+    {
+     "sku": "SMD-734",
+     "qty": 10,
+     "unit_cents": 1149
+    },
+    {
+     "sku": "GEN-951",
+     "qty": 2,
+     "unit_cents": 3167
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 17824,
+   "discount": 1000,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 3533,
+   "total": 20357
+  }
+ },
+ {
+  "bucket": "r174",
+  "order": {
+   "id": "ORD-53915",
+   "country": "NZ",
+   "tier": "none",
+   "date": "2026-03-15",
+   "lines": [
+    {
+     "sku": "GEN-685",
+     "qty": 1,
+     "unit_cents": 2944
+    },
+    {
+     "sku": "GEN-157",
+     "qty": 2,
+     "unit_cents": 2316
+    }
+   ],
+   "coupon": "TF5QFD"
+  },
+  "expected": {
+   "subtotal": 7576,
+   "discount": 757,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1022,
+   "total": 7841
+  }
+ },
+ {
+  "bucket": "r175",
+  "order": {
+   "id": "ORD-68779",
+   "country": "AU",
+   "tier": "none",
+   "date": "2026-09-05",
+   "lines": [
+    {
+     "sku": "GEN-406",
+     "qty": 2,
+     "unit_cents": 3432
+    },
+    {
+     "sku": "GEN-534",
+     "qty": 1,
+     "unit_cents": 6135
+    }
+   ],
+   "coupon": "VJ77KQH"
+  },
+  "expected": {
+   "subtotal": 12999,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 495,
+   "tax": 1299,
+   "total": 14793
+  }
+ },
+ {
+  "bucket": "r176",
+  "order": {
+   "id": "ORD-60708",
+   "country": "NO",
+   "tier": "none",
+   "date": "2026-11-22",
+   "lines": [
+    {
+     "sku": "UFC-292",
+     "qty": 2,
+     "unit_cents": 8713
+    },
+    {
+     "sku": "GEN-398",
+     "qty": 3,
+     "unit_cents": 1337
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 21437,
+   "discount": 535,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 5225,
+   "total": 26127
+  }
+ },
+ {
+  "bucket": "r177",
+  "order": {
+   "id": "ORD-71909",
+   "country": "MX",
+   "tier": "none",
+   "date": "2026-02-19",
+   "lines": [
+    {
+     "sku": "GEN-137",
+     "qty": 3,
+     "unit_cents": 3703
+    },
+    {
+     "sku": "GEN-988",
+     "qty": 2,
+     "unit_cents": 1493
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 14095,
+   "discount": 300,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 2207,
+   "total": 16002
+  }
+ },
+ {
+  "bucket": "r178",
+  "order": {
+   "id": "ORD-16344",
+   "country": "AU",
+   "tier": "none",
+   "date": "2026-09-20",
+   "lines": [
+    {
+     "sku": "GEN-527",
+     "qty": 1,
+     "unit_cents": 7849
+    },
+    {
+     "sku": "GEN-153",
+     "qty": 3,
+     "unit_cents": 8439
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 33166,
+   "discount": 3316,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 2985,
+   "total": 32835
+  }
+ },
+ {
+  "bucket": "r179",
+  "order": {
+   "id": "ORD-50035",
+   "country": "CH",
+   "tier": "none",
+   "date": "2026-09-06",
+   "lines": [
+    {
+     "sku": "GEN-183",
+     "qty": 3,
+     "unit_cents": 8518
+    },
+    {
+     "sku": "GEN-697",
+     "qty": 3,
+     "unit_cents": 5856
+    }
+   ],
+   "coupon": "ABDE44E"
+  },
+  "expected": {
+   "subtotal": 43122,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 495,
+   "tax": 3492,
+   "total": 47109
+  }
+ },
+ {
+  "bucket": "r180",
+  "order": {
+   "id": "ORD-17862",
+   "country": "GB",
+   "tier": "none",
+   "date": "2026-12-09",
+   "lines": [
+    {
+     "sku": "MTS-479",
+     "qty": 2,
+     "unit_cents": 4989
+    },
+    {
+     "sku": "GEN-251",
+     "qty": 1,
+     "unit_cents": 1587
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 11565,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 2949,
+   "total": 14514
+  }
+ },
+ {
+  "bucket": "r181",
+  "order": {
+   "id": "ORD-69083",
+   "country": "JP",
+   "tier": "none",
+   "date": "2026-08-23",
+   "lines": [
+    {
+     "sku": "GEN-660",
+     "qty": 2,
+     "unit_cents": 7397
+    },
+    {
+     "sku": "GEN-761",
+     "qty": 3,
+     "unit_cents": 784
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 17146,
+   "discount": 0,
+   "shipping": 299,
+   "fees": 0,
+   "tax": 1714,
+   "total": 19159
+  }
+ },
+ {
+  "bucket": "r182",
+  "order": {
+   "id": "ORD-70125",
+   "country": "AU",
+   "tier": "none",
+   "date": "2026-07-24",
+   "lines": [
+    {
+     "sku": "GEN-746",
+     "qty": 2,
+     "unit_cents": 6995
+    },
+    {
+     "sku": "GEN-101",
+     "qty": 2,
+     "unit_cents": 1202
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 16394,
+   "discount": 2459,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1393,
+   "total": 15328
+  }
+ },
+ {
+  "bucket": "r183",
+  "order": {
+   "id": "ORD-58888",
+   "country": "JP",
+   "tier": "none",
+   "date": "2026-06-25",
+   "lines": [
+    {
+     "sku": "GEN-985",
+     "qty": 3,
+     "unit_cents": 2799
+    },
+    {
+     "sku": "GEN-939",
+     "qty": 2,
+     "unit_cents": 3747
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 15891,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 1000,
+   "tax": 1589,
+   "total": 18480
+  }
+ },
+ {
+  "bucket": "r185",
+  "order": {
+   "id": "ORD-94978",
+   "country": "SE",
+   "tier": "none",
+   "date": "2026-07-10",
+   "lines": [
+    {
+     "sku": "GEN-281",
+     "qty": 3,
+     "unit_cents": 1640
+    },
+    {
+     "sku": "GEN-649",
+     "qty": 1,
+     "unit_cents": 2881
+    }
+   ],
+   "coupon": "SLT36U"
+  },
+  "expected": {
+   "subtotal": 7801,
+   "discount": 0,
+   "shipping": 299,
+   "fees": 0,
+   "tax": 1950,
+   "total": 10050
+  }
+ },
+ {
+  "bucket": "r186",
+  "order": {
+   "id": "ORD-811UP",
+   "country": "AU",
+   "tier": "none",
+   "date": "2026-10-15",
+   "lines": [
+    {
+     "sku": "GEN-374",
+     "qty": 1,
+     "unit_cents": 50000
+    },
+    {
+     "sku": "GEN-328",
+     "qty": 3,
+     "unit_cents": 3826
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 61478,
+   "discount": 1000,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 6047,
+   "total": 66525
+  }
+ },
+ {
+  "bucket": "r187",
+  "order": {
+   "id": "ORD-988MD",
+   "country": "CA",
+   "tier": "none",
+   "date": "2026-09-21",
+   "lines": [
+    {
+     "sku": "GEN-674",
+     "qty": 2,
+     "unit_cents": 8659
+    },
+    {
+     "sku": "GEN-730",
+     "qty": 2,
+     "unit_cents": 4520
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 26358,
+   "discount": 0,
+   "shipping": 199,
+   "fees": 0,
+   "tax": 3426,
+   "total": 29983
+  }
+ },
+ {
+  "bucket": "r188",
+  "order": {
+   "id": "ORD-380PD",
+   "country": "NL",
+   "tier": "none",
+   "date": "2026-03-07",
+   "lines": [
+    {
+     "sku": "GEN-954",
+     "qty": 2,
+     "unit_cents": 6734
+    },
+    {
+     "sku": "GEN-990",
+     "qty": 1,
+     "unit_cents": 8486
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 21954,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 495,
+   "tax": 4610,
+   "total": 27059
+  }
+ },
+ {
+  "bucket": "r189",
+  "order": {
+   "id": "ORD-21498",
+   "country": "GB",
+   "tier": "none",
+   "date": "2026-05-22",
+   "lines": [
+    {
+     "sku": "GEN-844",
+     "qty": 2,
+     "unit_cents": 6231
+    },
+    {
+     "sku": "GEN-902",
+     "qty": 2,
+     "unit_cents": 3953
+    }
+   ],
+   "coupon": "2WH4Q"
+  },
+  "expected": {
+   "subtotal": 20368,
+   "discount": 0,
+   "shipping": 199,
+   "fees": 0,
+   "tax": 4073,
+   "total": 24640
+  }
+ },
+ {
+  "bucket": "r190",
+  "order": {
+   "id": "ORD-878EMK",
+   "country": "CH",
+   "tier": "platinum",
+   "date": "2026-09-18",
+   "lines": [
+    {
+     "sku": "GEN-523",
+     "qty": 3,
+     "unit_cents": 6457
+    },
+    {
+     "sku": "GEN-575",
+     "qty": 1,
+     "unit_cents": 5231
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 24602,
+   "discount": 1230,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1893,
+   "total": 25265
+  }
+ },
+ {
+  "bucket": "r192",
+  "order": {
+   "id": "ORD-65104",
+   "country": "NZ",
+   "tier": "none",
+   "date": "2026-10-04",
+   "lines": [
+    {
+     "sku": "GEN-926",
+     "qty": 1,
+     "unit_cents": 1754
+    },
+    {
+     "sku": "GEN-225",
+     "qty": 1,
+     "unit_cents": 1118
+    }
+   ],
+   "coupon": "B4ZK7RF"
+  },
+  "expected": {
+   "subtotal": 2872,
+   "discount": 0,
+   "shipping": 799,
+   "fees": 150,
+   "tax": 430,
+   "total": 4251
+  }
+ },
+ {
+  "bucket": "r193",
+  "order": {
+   "id": "ORD-95323",
+   "country": "JP",
+   "tier": "none",
+   "date": "2026-06-14",
+   "lines": [
+    {
+     "sku": "GEN-332",
+     "qty": 3,
+     "unit_cents": 50000
+    },
+    {
+     "sku": "GEN-329",
+     "qty": 1,
+     "unit_cents": 2062
+    }
+   ],
+   "coupon": "YQC4Q7S"
+  },
+  "expected": {
+   "subtotal": 152062,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 15966,
+   "total": 168028
+  }
+ },
+ {
+  "bucket": "r194",
+  "order": {
+   "id": "ORD-189MLT",
+   "country": "NZ",
+   "tier": "none",
+   "date": "2026-09-11",
+   "lines": [
+    {
+     "sku": "GEN-175",
+     "qty": 2,
+     "unit_cents": 8489
+    },
+    {
+     "sku": "GEN-834",
+     "qty": 2,
+     "unit_cents": 5540
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 28058,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 1000,
+   "tax": 4208,
+   "total": 33266
+  }
+ },
+ {
+  "bucket": "r196",
+  "order": {
+   "id": "ORD-59304",
+   "country": "NL",
+   "tier": "none",
+   "date": "2026-03-11",
+   "lines": [
+    {
+     "sku": "GEN-812",
+     "qty": 3,
+     "unit_cents": 5894
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 17682,
+   "discount": 500,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 3608,
+   "total": 20790
+  }
+ },
+ {
+  "bucket": "r197",
+  "order": {
+   "id": "ORD-75545",
+   "country": "NL",
+   "tier": "none",
+   "date": "2026-08-14",
+   "lines": [
+    {
+     "sku": "GEN-862",
+     "qty": 50,
+     "unit_cents": 588
+    },
+    {
+     "sku": "GEN-590",
+     "qty": 3,
+     "unit_cents": 2556
+    }
+   ],
+   "coupon": "RLQ4V"
+  },
+  "expected": {
+   "subtotal": 37068,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 495,
+   "tax": 7784,
+   "total": 45347
+  }
+ },
+ {
+  "bucket": "r198",
+  "order": {
+   "id": "ORD-555CM",
+   "country": "NZ",
+   "tier": "none",
+   "date": "2026-06-27",
+   "lines": [
+    {
+     "sku": "GEN-321",
+     "qty": 2,
+     "unit_cents": 7785
+    },
+    {
+     "sku": "GEN-968",
+     "qty": 3,
+     "unit_cents": 6679
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 35607,
+   "discount": 300,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 5296,
+   "total": 40603
+  }
+ },
+ {
+  "bucket": "r199",
+  "order": {
+   "id": "ORD-15104",
+   "country": "SE",
+   "tier": "none",
+   "date": "2026-01-20",
+   "lines": [
+    {
+     "sku": "GEN-502",
+     "qty": 1,
+     "unit_cents": 6113
+    },
+    {
+     "sku": "GEN-748",
+     "qty": 1,
+     "unit_cents": 530
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 6643,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 1000,
+   "tax": 1660,
+   "total": 9303
+  }
+ },
+ {
+  "bucket": "r200",
+  "order": {
+   "id": "ORD-91146",
+   "country": "NZ",
+   "tier": "none",
+   "date": "2026-10-07",
+   "lines": [
+    {
+     "sku": "GEN-454",
+     "qty": 1,
+     "unit_cents": 5280
+    },
+    {
+     "sku": "GEN-868",
+     "qty": 3,
+     "unit_cents": 4336
+    },
+    {
+     "sku": "GEN-454",
+     "qty": 1,
+     "unit_cents": 5280
+    },
+    {
+     "sku": "GEN-868",
+     "qty": 3,
+     "unit_cents": 4336
+    }
+   ],
+   "coupon": "N83RAF"
+  },
+  "expected": {
+   "subtotal": 36576,
+   "discount": 0,
+   "shipping": 299,
+   "fees": 0,
+   "tax": 5486,
+   "total": 42361
+  }
+ },
+ {
+  "bucket": "r201",
+  "order": {
+   "id": "ORD-274KB",
+   "country": "US",
+   "tier": "none",
+   "date": "2026-07-23",
+   "lines": [
+    {
+     "sku": "GEN-855",
+     "qty": 1,
+     "unit_cents": 8046
+    },
+    {
+     "sku": "GEN-736",
+     "qty": 3,
+     "unit_cents": 4759
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 22323,
+   "discount": 3348,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1375,
+   "total": 20350
+  }
+ },
+ {
+  "bucket": "r202",
+  "order": {
+   "id": "ORD-99832",
+   "country": "NO",
+   "tier": "gold",
+   "date": "2026-06-22",
+   "lines": [
+    {
+     "sku": "GEN-839",
+     "qty": 3,
+     "unit_cents": 3603
+    },
+    {
+     "sku": "GEN-626",
+     "qty": 3,
+     "unit_cents": 4697
+    }
+   ],
+   "coupon": "H59Y3"
+  },
+  "expected": {
+   "subtotal": 24900,
+   "discount": 1000,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 5975,
+   "total": 29875
+  }
+ },
+ {
+  "bucket": "r203",
+  "order": {
+   "id": "ORD-13604",
+   "country": "AU",
+   "tier": "none",
+   "date": "2026-08-14",
+   "lines": [
+    {
+     "sku": "GEN-671",
+     "qty": 30,
+     "unit_cents": 8620
+    },
+    {
+     "sku": "GEN-372",
+     "qty": 1,
+     "unit_cents": 2880
+    }
+   ],
+   "coupon": "4YT4Q9"
+  },
+  "expected": {
+   "subtotal": 261480,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 1000,
+   "tax": 26148,
+   "total": 288628
+  }
+ },
+ {
+  "bucket": "r204",
+  "order": {
+   "id": "ORD-514UR",
+   "country": "NL",
+   "tier": "none",
+   "date": "2026-12-12",
+   "lines": [
+    {
+     "sku": "GEN-304",
+     "qty": 3,
+     "unit_cents": 100000
+    },
+    {
+     "sku": "GEN-984",
+     "qty": 3,
+     "unit_cents": 4865
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 314595,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 150,
+   "tax": 66064,
+   "total": 380809
+  }
+ },
+ {
+  "bucket": "r205",
+  "order": {
+   "id": "ORD-864MYW",
+   "country": "GB",
+   "tier": "none",
+   "date": "2026-10-10",
+   "lines": [
+    {
+     "sku": "GEN-152",
+     "qty": 2,
+     "unit_cents": 3798
+    },
+    {
+     "sku": "GEN-886",
+     "qty": 2,
+     "unit_cents": 8277
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 24150,
+   "discount": 0,
+   "shipping": 1499,
+   "fees": 0,
+   "tax": 4830,
+   "total": 30479
+  }
+ },
+ {
+  "bucket": "r206",
+  "order": {
+   "id": "ORD-73971",
+   "country": "AU",
+   "tier": "none",
+   "date": "2026-08-18",
+   "lines": [
+    {
+     "sku": "CZT-879",
+     "qty": 30,
+     "unit_cents": 5462
+    },
+    {
+     "sku": "GEN-891",
+     "qty": 1,
+     "unit_cents": 5645
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 169505,
+   "discount": 8475,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 16103,
+   "total": 177133
+  }
+ },
+ {
+  "bucket": "r207",
+  "order": {
+   "id": "ORD-48941",
+   "country": "DE",
+   "tier": "none",
+   "date": "2026-05-24",
+   "lines": [
+    {
+     "sku": "GEN-791",
+     "qty": 30,
+     "unit_cents": 3460
+    },
+    {
+     "sku": "GEN-130",
+     "qty": 1,
+     "unit_cents": 4608
+    }
+   ],
+   "coupon": "JJ22S5A"
+  },
+  "expected": {
+   "subtotal": 108408,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 21139,
+   "total": 129547
+  }
+ },
+ {
+  "bucket": "r208",
+  "order": {
+   "id": "ORD-37189",
+   "country": "NL",
+   "tier": "none",
+   "date": "2026-12-18",
+   "lines": [
+    {
+     "sku": "CLW-848",
+     "qty": 1,
+     "unit_cents": 1926
+    },
+    {
+     "sku": "GEN-495",
+     "qty": 2,
+     "unit_cents": 2938
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 7802,
+   "discount": 780,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1474,
+   "total": 8496
+  }
+ },
+ {
+  "bucket": "r209",
+  "order": {
+   "id": "ORD-82743",
+   "country": "CA",
+   "tier": "none",
+   "date": "2026-08-15",
+   "lines": [
+    {
+     "sku": "FPQ-326",
+     "qty": 1,
+     "unit_cents": 1015
+    },
+    {
+     "sku": "GEN-628",
+     "qty": 1,
+     "unit_cents": 2466
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 3481,
+   "discount": 174,
+   "shipping": 799,
+   "fees": 0,
+   "tax": 429,
+   "total": 4535
+  }
+ },
+ {
+  "bucket": "r210",
+  "order": {
+   "id": "ORD-72765",
+   "country": "LI",
+   "tier": "none",
+   "date": "2026-08-07",
+   "lines": [
+    {
+     "sku": "GEN-565",
+     "qty": 1,
+     "unit_cents": 50000
+    },
+    {
+     "sku": "GEN-959",
+     "qty": 2,
+     "unit_cents": 4996
+    }
+   ],
+   "coupon": "E5VEFRDK"
+  },
+  "expected": {
+   "subtotal": 59992,
+   "discount": 0,
+   "shipping": 299,
+   "fees": 0,
+   "tax": 4859,
+   "total": 65150
+  }
+ },
+ {
+  "bucket": "r211",
+  "order": {
+   "id": "ORD-22480",
+   "country": "GB",
+   "tier": "none",
+   "date": "2026-09-04",
+   "lines": [
+    {
+     "sku": "WDU-124",
+     "qty": 3,
+     "unit_cents": 4511
+    },
+    {
+     "sku": "GEN-201",
+     "qty": 1,
+     "unit_cents": 2676
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 16209,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 3322,
+   "total": 19531
+  }
+ },
+ {
+  "bucket": "r212",
+  "order": {
+   "id": "ORD-411XV",
+   "country": "KR",
+   "tier": "none",
+   "date": "2026-11-07",
+   "lines": [
+    {
+     "sku": "GEN-147",
+     "qty": 2,
+     "unit_cents": 2467
+    },
+    {
+     "sku": "GEN-686",
+     "qty": 3,
+     "unit_cents": 4144
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 17366,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 1000,
+   "tax": 1736,
+   "total": 20102
+  }
+ },
+ {
+  "bucket": "r213",
+  "order": {
+   "id": "ORD-53184",
+   "country": "NZ",
+   "tier": "none",
+   "date": "2026-08-28",
+   "lines": [
+    {
+     "sku": "DMX-920",
+     "qty": 1,
+     "unit_cents": 3822
+    },
+    {
+     "sku": "GEN-150",
+     "qty": 1,
+     "unit_cents": 1400
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 5222,
+   "discount": 2500,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 408,
+   "total": 3130
+  }
+ },
+ {
+  "bucket": "r214",
+  "order": {
+   "id": "ORD-30827",
+   "country": "JP",
+   "tier": "none",
+   "date": "2026-03-27",
+   "lines": [
+    {
+     "sku": "GEN-109",
+     "qty": 2,
+     "unit_cents": 2869
+    },
+    {
+     "sku": "GEN-493",
+     "qty": 1,
+     "unit_cents": 8552
+    }
+   ],
+   "coupon": "SSZP3PV"
+  },
+  "expected": {
+   "subtotal": 14290,
+   "discount": 1429,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1286,
+   "total": 14147
+  }
+ },
+ {
+  "bucket": "r216",
+  "order": {
+   "id": "ORD-876SM",
+   "country": "JP",
+   "tier": "none",
+   "date": "2026-04-25",
+   "lines": [
+    {
+     "sku": "GEN-435",
+     "qty": 2,
+     "unit_cents": 250000
+    },
+    {
+     "sku": "GEN-738",
+     "qty": 2,
+     "unit_cents": 2468
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 504936,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 78265,
+   "total": 583201
+  }
+ },
+ {
+  "bucket": "r217",
+  "order": {
+   "id": "ORD-20226",
+   "country": "CA",
+   "tier": "none",
+   "date": "2026-06-20",
+   "lines": [
+    {
+     "sku": "GEN-944",
+     "qty": 2,
+     "unit_cents": 3856
+    },
+    {
+     "sku": "GEN-484",
+     "qty": 2,
+     "unit_cents": 2795
+    }
+   ],
+   "coupon": "KZSS5C"
+  },
+  "expected": {
+   "subtotal": 13302,
+   "discount": 0,
+   "shipping": 199,
+   "fees": 0,
+   "tax": 1729,
+   "total": 15230
+  }
+ },
+ {
+  "bucket": "r218",
+  "order": {
+   "id": "ORD-88697",
+   "country": "CA",
+   "tier": "none",
+   "date": "2026-06-04",
+   "lines": [
+    {
+     "sku": "RHV-489",
+     "qty": 2,
+     "unit_cents": 7898
+    },
+    {
+     "sku": "GEN-155",
+     "qty": 3,
+     "unit_cents": 1662
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 20782,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 150,
+   "tax": 2701,
+   "total": 23633
+  }
+ },
+ {
+  "bucket": "r219",
+  "order": {
+   "id": "ORD-89798",
+   "country": "DE",
+   "tier": "none",
+   "date": "2026-03-12",
+   "lines": [
+    {
+     "sku": "GEN-111",
+     "qty": 2,
+     "unit_cents": 8712
+    },
+    {
+     "sku": "GEN-409",
+     "qty": 2,
+     "unit_cents": 8884
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 35192,
+   "discount": 1759,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 6352,
+   "total": 39785
+  }
+ },
+ {
+  "bucket": "r220",
+  "order": {
+   "id": "ORD-21265",
+   "country": "AU",
+   "tier": "none",
+   "date": "2026-12-26",
+   "lines": [
+    {
+     "sku": "GEN-251",
+     "qty": 2,
+     "unit_cents": 4904
+    },
+    {
+     "sku": "GEN-509",
+     "qty": 3,
+     "unit_cents": 970
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 12718,
+   "discount": 635,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1208,
+   "total": 13291
+  }
+ },
+ {
+  "bucket": "r221",
+  "order": {
+   "id": "ORD-99204",
+   "country": "BR",
+   "tier": "none",
+   "date": "2026-12-18",
+   "lines": [
+    {
+     "sku": "GEN-250",
+     "qty": 1,
+     "unit_cents": 7765
+    }
+   ],
+   "coupon": "S4YB9YFF"
+  },
+  "expected": {
+   "subtotal": 7765,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1747,
+   "total": 9512
+  }
+ },
+ {
+  "bucket": "r222",
+  "order": {
+   "id": "ORD-31010",
+   "country": "GB",
+   "tier": "silver",
+   "date": "2026-01-12",
+   "lines": [
+    {
+     "sku": "GEN-452",
+     "qty": 3,
+     "unit_cents": 1215
+    },
+    {
+     "sku": "GEN-268",
+     "qty": 3,
+     "unit_cents": 6066
+    }
+   ],
+   "coupon": "N9ZY567"
+  },
+  "expected": {
+   "subtotal": 21843,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 495,
+   "tax": 4368,
+   "total": 26706
+  }
+ },
+ {
+  "bucket": "r223",
+  "order": {
+   "id": "ORD-33024",
+   "country": "AU",
+   "tier": "none",
+   "date": "2026-07-28",
+   "lines": [
+    {
+     "sku": "GEN-199",
+     "qty": 3,
+     "unit_cents": 6641
+    },
+    {
+     "sku": "GEN-425",
+     "qty": 2,
+     "unit_cents": 3017
+    },
+    {
+     "sku": "GEN-199",
+     "qty": 3,
+     "unit_cents": 6641
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 45880,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 1000,
+   "tax": 4588,
+   "total": 51468
+  }
+ },
+ {
+  "bucket": "r224",
+  "order": {
+   "id": "ORD-89088",
+   "country": "NZ",
+   "tier": "none",
+   "date": "2026-06-12",
+   "lines": [
+    {
+     "sku": "JGV-846",
+     "qty": 2,
+     "unit_cents": 8485
+    },
+    {
+     "sku": "GEN-939",
+     "qty": 1,
+     "unit_cents": 3721
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 20691,
+   "discount": 300,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 3058,
+   "total": 23449
+  }
+ },
+ {
+  "bucket": "r225",
+  "order": {
+   "id": "ORD-658VDL",
+   "country": "NO",
+   "tier": "none",
+   "date": "2026-04-13",
+   "lines": [
+    {
+     "sku": "GEN-750",
+     "qty": 1,
+     "unit_cents": 4017
+    },
+    {
+     "sku": "GEN-866",
+     "qty": 3,
+     "unit_cents": 7267
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 25818,
+   "discount": 2500,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 5829,
+   "total": 29147
+  }
+ },
+ {
+  "bucket": "r226",
+  "order": {
+   "id": "ORD-497ZR",
+   "country": "GB",
+   "tier": "gold",
+   "date": "2026-06-02",
+   "lines": [
+    {
+     "sku": "GEN-469",
+     "qty": 2,
+     "unit_cents": 5035
+    },
+    {
+     "sku": "GEN-519",
+     "qty": 2,
+     "unit_cents": 6094
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 22258,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 5008,
+   "total": 27266
+  }
+ },
+ {
+  "bucket": "r227",
+  "order": {
+   "id": "ORD-894YM",
+   "country": "JP",
+   "tier": "none",
+   "date": "2026-11-13",
+   "lines": [
+    {
+     "sku": "GEN-833",
+     "qty": 2,
+     "unit_cents": 4182
+    },
+    {
+     "sku": "GEN-825",
+     "qty": 1,
+     "unit_cents": 5768
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 14132,
+   "discount": 0,
+   "shipping": 299,
+   "fees": 0,
+   "tax": 1413,
+   "total": 15844
+  }
+ },
+ {
+  "bucket": "r228",
+  "order": {
+   "id": "ORD-52843",
+   "country": "AU",
+   "tier": "none",
+   "date": "2026-01-09",
+   "lines": [
+    {
+     "sku": "GEN-238",
+     "qty": 2,
+     "unit_cents": 1500
+    },
+    {
+     "sku": "GEN-188",
+     "qty": 3,
+     "unit_cents": 1064
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 6192,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 959,
+   "total": 7151
+  }
+ },
+ {
+  "bucket": "r229",
+  "order": {
+   "id": "ORD-809HQV",
+   "country": "CA",
+   "tier": "none",
+   "date": "2026-11-23",
+   "lines": [
+    {
+     "sku": "GEN-166",
+     "qty": 1,
+     "unit_cents": 8020
+    },
+    {
+     "sku": "GEN-522",
+     "qty": 1,
+     "unit_cents": 7890
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 15910,
+   "discount": 1591,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1861,
+   "total": 16180
+  }
+ },
+ {
+  "bucket": "r230",
+  "order": {
+   "id": "ORD-322HTP",
+   "country": "KR",
+   "tier": "none",
+   "date": "2026-01-21",
+   "lines": [
+    {
+     "sku": "GEN-242",
+     "qty": 2,
+     "unit_cents": 8951
+    },
+    {
+     "sku": "GEN-429",
+     "qty": 1,
+     "unit_cents": 4918
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 22820,
+   "discount": 570,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 2225,
+   "total": 24475
+  }
+ },
+ {
+  "bucket": "r231",
+  "order": {
+   "id": "ORD-64129",
+   "country": "AU",
+   "tier": "none",
+   "date": "2026-11-08",
+   "lines": [
+    {
+     "sku": "GEN-697",
+     "qty": 2,
+     "unit_cents": 7308
+    },
+    {
+     "sku": "GEN-835",
+     "qty": 3,
+     "unit_cents": 758
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 16890,
+   "discount": 844,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1604,
+   "total": 17650
+  }
+ },
+ {
+  "bucket": "r232",
+  "order": {
+   "id": "ORD-500RP",
+   "country": "NZ",
+   "tier": "none",
+   "date": "2026-09-02",
+   "lines": [
+    {
+     "sku": "GEN-746",
+     "qty": 1,
+     "unit_cents": 3963
+    },
+    {
+     "sku": "GEN-796",
+     "qty": 2,
+     "unit_cents": 1607
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 7177,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1112,
+   "total": 8289
+  }
+ },
+ {
+  "bucket": "r233",
+  "order": {
+   "id": "ORD-54959",
+   "country": "NO",
+   "tier": "none",
+   "date": "2026-10-18",
+   "lines": [
+    {
+     "sku": "BAL-875",
+     "qty": 2,
+     "unit_cents": 1413
+    },
+    {
+     "sku": "GEN-740",
+     "qty": 2,
+     "unit_cents": 5890
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 14606,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 4016,
+   "total": 18622
+  }
+ },
+ {
+  "bucket": "r234",
+  "order": {
+   "id": "ORD-538GHM",
+   "country": "NO",
+   "tier": "none",
+   "date": "2026-11-25",
+   "lines": [
+    {
+     "sku": "GEN-605",
+     "qty": 3,
+     "unit_cents": 50000
+    },
+    {
+     "sku": "GEN-497",
+     "qty": 3,
+     "unit_cents": 2944
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 158832,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 40502,
+   "total": 199334
+  }
+ },
+ {
+  "bucket": "r235",
+  "order": {
+   "id": "ORD-522QL",
+   "country": "NO",
+   "tier": "none",
+   "date": "2026-08-07",
+   "lines": [
+    {
+     "sku": "GEN-966",
+     "qty": 1,
+     "unit_cents": 4482
+    },
+    {
+     "sku": "GEN-791",
+     "qty": 2,
+     "unit_cents": 3065
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 10612,
+   "discount": 1591,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 2255,
+   "total": 11276
+  }
+ },
+ {
+  "bucket": "r236",
+  "order": {
+   "id": "ORD-61954",
+   "country": "US",
+   "tier": "none",
+   "date": "2026-04-10",
+   "lines": [
+    {
+     "sku": "JNB-369",
+     "qty": 1,
+     "unit_cents": 100000
+    },
+    {
+     "sku": "GEN-455",
+     "qty": 1,
+     "unit_cents": 8193
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 108193,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 10548,
+   "total": 118741
+  }
+ },
+ {
+  "bucket": "r237",
+  "order": {
+   "id": "ORD-799SCM",
+   "country": "DE",
+   "tier": "none",
+   "date": "2026-05-11",
+   "lines": [
+    {
+     "sku": "GEN-877",
+     "qty": 1,
+     "unit_cents": 4586
+    },
+    {
+     "sku": "GEN-365",
+     "qty": 2,
+     "unit_cents": 3438
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 11462,
+   "discount": 1000,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1987,
+   "total": 12449
+  }
+ },
+ {
+  "bucket": "r238",
+  "order": {
+   "id": "ORD-48541",
+   "country": "LI",
+   "tier": "none",
+   "date": "2026-04-28",
+   "lines": [
+    {
+     "sku": "NZP-957",
+     "qty": 1,
+     "unit_cents": 20000
+    },
+    {
+     "sku": "GEN-895",
+     "qty": 2,
+     "unit_cents": 1034
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 22068,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 3001,
+   "total": 25069
+  }
+ },
+ {
+  "bucket": "r239",
+  "order": {
+   "id": "ORD-79348",
+   "country": "NZ",
+   "tier": "none",
+   "date": "2026-11-17",
+   "lines": [
+    {
+     "sku": "GEN-762",
+     "qty": 1,
+     "unit_cents": 3196
+    },
+    {
+     "sku": "GEN-819",
+     "qty": 3,
+     "unit_cents": 3769
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 14503,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 2973,
+   "total": 17476
+  }
+ },
+ {
+  "bucket": "r240",
+  "order": {
+   "id": "ORD-48448",
+   "country": "CH",
+   "tier": "gold",
+   "date": "2026-01-19",
+   "lines": [
+    {
+     "sku": "GEN-599",
+     "qty": 3,
+     "unit_cents": 1476
+    },
+    {
+     "sku": "GEN-345",
+     "qty": 2,
+     "unit_cents": 1125
+    }
+   ],
+   "coupon": "P2E8KLU4"
+  },
+  "expected": {
+   "subtotal": 6678,
+   "discount": 0,
+   "shipping": 299,
+   "fees": 0,
+   "tax": 540,
+   "total": 7517
+  }
+ },
+ {
+  "bucket": "r241",
+  "order": {
+   "id": "ORD-35061",
+   "country": "CA",
+   "tier": "none",
+   "date": "2026-09-19",
+   "lines": [
+    {
+     "sku": "GEN-830",
+     "qty": 3,
+     "unit_cents": 1792
+    },
+    {
+     "sku": "GEN-873",
+     "qty": 2,
+     "unit_cents": 1301
+    }
+   ],
+   "coupon": "J2332H"
+  },
+  "expected": {
+   "subtotal": 7978,
+   "discount": 0,
+   "shipping": 1499,
+   "fees": 0,
+   "tax": 1037,
+   "total": 10514
+  }
+ },
+ {
+  "bucket": "r242",
+  "order": {
+   "id": "ORD-54141",
+   "country": "GB",
+   "tier": "none",
+   "date": "2026-04-21",
+   "lines": [
+    {
+     "sku": "DVK-640",
+     "qty": 3,
+     "unit_cents": 50000
+    },
+    {
+     "sku": "GEN-773",
+     "qty": 3,
+     "unit_cents": 1328
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 153984,
+   "discount": 0,
+   "shipping": 199,
+   "fees": 0,
+   "tax": 30796,
+   "total": 184979
+  }
+ },
+ {
+  "bucket": "r243",
+  "order": {
+   "id": "ORD-30473",
+   "country": "JP",
+   "tier": "none",
+   "date": "2026-10-17",
+   "lines": [
+    {
+     "sku": "WPQ-812",
+     "qty": 1,
+     "unit_cents": 3984
+    },
+    {
+     "sku": "GEN-284",
+     "qty": 3,
+     "unit_cents": 2255
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 10749,
+   "discount": 0,
+   "shipping": 199,
+   "fees": 0,
+   "tax": 1074,
+   "total": 12022
+  }
+ },
+ {
+  "bucket": "r244",
+  "order": {
+   "id": "ORD-966JDM",
+   "country": "AU",
+   "tier": "none",
+   "date": "2026-08-09",
+   "lines": [
+    {
+     "sku": "GEN-768",
+     "qty": 1,
+     "unit_cents": 8060
+    },
+    {
+     "sku": "GEN-579",
+     "qty": 3,
+     "unit_cents": 2425
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 15335,
+   "discount": 383,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1495,
+   "total": 16447
+  }
+ },
+ {
+  "bucket": "r245",
+  "order": {
+   "id": "ORD-63254",
+   "country": "NZ",
+   "tier": "none",
+   "date": "2026-04-23",
+   "lines": [
+    {
+     "sku": "GEN-836",
+     "qty": 2,
+     "unit_cents": 7424
+    },
+    {
+     "sku": "GEN-197",
+     "qty": 2,
+     "unit_cents": 1779
+    }
+   ],
+   "coupon": "Y5KP9XK"
+  },
+  "expected": {
+   "subtotal": 18406,
+   "discount": 2500,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 2385,
+   "total": 18291
+  }
+ },
+ {
+  "bucket": "r246",
+  "order": {
+   "id": "ORD-44870",
+   "country": "MX",
+   "tier": "none",
+   "date": "2026-07-20",
+   "lines": [
+    {
+     "sku": "GEN-473",
+     "qty": 1,
+     "unit_cents": 50000
+    },
+    {
+     "sku": "GEN-862",
+     "qty": 3,
+     "unit_cents": 3964
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 61892,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 150,
+   "tax": 9902,
+   "total": 71944
+  }
+ },
+ {
+  "bucket": "r247",
+  "order": {
+   "id": "ORD-58654",
+   "country": "LI",
+   "tier": "none",
+   "date": "2026-09-02",
+   "lines": [
+    {
+     "sku": "GEN-814",
+     "qty": 2,
+     "unit_cents": 3350
+    },
+    {
+     "sku": "GEN-800",
+     "qty": 1,
+     "unit_cents": 7569
+    }
+   ],
+   "coupon": "V2MMS"
+  },
+  "expected": {
+   "subtotal": 14269,
+   "discount": 1426,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1040,
+   "total": 13883
+  }
+ },
+ {
+  "bucket": "r248",
+  "order": {
+   "id": "ORD-43675",
+   "country": "MX",
+   "tier": "none",
+   "date": "2026-10-20",
+   "lines": [
+    {
+     "sku": "GEN-787",
+     "qty": 3,
+     "unit_cents": 5784
+    },
+    {
+     "sku": "GEN-341",
+     "qty": 1,
+     "unit_cents": 1341
+    }
+   ],
+   "coupon": "HL5TXVRT"
+  },
+  "expected": {
+   "subtotal": 18693,
+   "discount": 300,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 2942,
+   "total": 21335
+  }
+ },
+ {
+  "bucket": "r249",
+  "order": {
+   "id": "ORD-44465",
+   "country": "LI",
+   "tier": "none",
+   "date": "2026-03-09",
+   "lines": [
+    {
+     "sku": "GEN-286",
+     "qty": 3,
+     "unit_cents": 5806
+    },
+    {
+     "sku": "GEN-839",
+     "qty": 3,
+     "unit_cents": 1628
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 22302,
+   "discount": 1000,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1725,
+   "total": 23027
+  }
+ },
+ {
+  "bucket": "r250",
+  "order": {
+   "id": "ORD-69237",
+   "country": "CA",
+   "tier": "none",
+   "date": "2026-02-24",
+   "lines": [
+    {
+     "sku": "GEN-621",
+     "qty": 2,
+     "unit_cents": 8812
+    },
+    {
+     "sku": "GEN-270",
+     "qty": 1,
+     "unit_cents": 8593
+    }
+   ],
+   "coupon": "VY7TBK"
+  },
+  "expected": {
+   "subtotal": 26217,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 1000,
+   "tax": 3408,
+   "total": 30625
+  }
+ },
+ {
+  "bucket": "r251",
+  "order": {
+   "id": "ORD-75334",
+   "country": "BR",
+   "tier": "none",
+   "date": "2026-05-30",
+   "lines": [
+    {
+     "sku": "GEN-750",
+     "qty": 1,
+     "unit_cents": 3108
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 3108,
+   "discount": 0,
+   "shipping": 799,
+   "fees": 1000,
+   "tax": 528,
+   "total": 5435
+  }
+ },
+ {
+  "bucket": "r252",
+  "order": {
+   "id": "ORD-59776",
+   "country": "DE",
+   "tier": "none",
+   "date": "2026-07-11",
+   "lines": [
+    {
+     "sku": "TSA-360",
+     "qty": 1,
+     "unit_cents": 8867
+    },
+    {
+     "sku": "GEN-893",
+     "qty": 2,
+     "unit_cents": 7698
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 24263,
+   "discount": 500,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 4514,
+   "total": 28277
+  }
+ },
+ {
+  "bucket": "r253",
+  "order": {
+   "id": "ORD-277AAH",
+   "country": "JP",
+   "tier": "none",
+   "date": "2026-06-17",
+   "lines": [
+    {
+     "sku": "GEN-742",
+     "qty": 3,
+     "unit_cents": 2998
+    },
+    {
+     "sku": "GEN-746",
+     "qty": 3,
+     "unit_cents": 1010
+    },
+    {
+     "sku": "GEN-742",
+     "qty": 3,
+     "unit_cents": 2998
+    },
+    {
+     "sku": "GEN-746",
+     "qty": 3,
+     "unit_cents": 1010
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 24048,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 495,
+   "tax": 2404,
+   "total": 26947
+  }
+ },
+ {
+  "bucket": "r254",
+  "order": {
+   "id": "ORD-42633",
+   "country": "NL",
+   "tier": "silver",
+   "date": "2026-02-20",
+   "lines": [
+    {
+     "sku": "GEN-284",
+     "qty": 2,
+     "unit_cents": 1129
+    },
+    {
+     "sku": "GEN-844",
+     "qty": 1,
+     "unit_cents": 8217
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 10475,
+   "discount": 0,
+   "shipping": 199,
+   "fees": 0,
+   "tax": 2199,
+   "total": 12873
+  }
+ },
+ {
+  "bucket": "r256",
+  "order": {
+   "id": "ORD-24233",
+   "country": "BR",
+   "tier": "none",
+   "date": "2026-08-26",
+   "lines": [
+    {
+     "sku": "GEN-236",
+     "qty": 1,
+     "unit_cents": 7210
+    },
+    {
+     "sku": "GEN-166",
+     "qty": 1,
+     "unit_cents": 2881
+    },
+    {
+     "sku": "GEN-236",
+     "qty": 1,
+     "unit_cents": 7210
+    },
+    {
+     "sku": "GEN-166",
+     "qty": 1,
+     "unit_cents": 2881
+    }
+   ],
+   "coupon": "P9JTFZPB"
+  },
+  "expected": {
+   "subtotal": 20182,
+   "discount": 0,
+   "shipping": 299,
+   "fees": 0,
+   "tax": 3430,
+   "total": 23911
+  }
+ },
+ {
+  "bucket": "r257",
+  "order": {
+   "id": "ORD-52098",
+   "country": "BR",
+   "tier": "gold",
+   "date": "2026-12-03",
+   "lines": [
+    {
+     "sku": "EHX-430",
+     "qty": 2,
+     "unit_cents": 2072
+    },
+    {
+     "sku": "GEN-894",
+     "qty": 3,
+     "unit_cents": 2530
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 11734,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 150,
+   "tax": 1994,
+   "total": 13878
+  }
+ },
+ {
+  "bucket": "r258",
+  "order": {
+   "id": "ORD-80232",
+   "country": "NZ",
+   "tier": "none",
+   "date": "2026-03-02",
+   "lines": [
+    {
+     "sku": "GEN-153",
+     "qty": 1,
+     "unit_cents": 8017
+    },
+    {
+     "sku": "GEN-752",
+     "qty": 2,
+     "unit_cents": 2323
+    }
+   ],
+   "coupon": "M6WVA"
+  },
+  "expected": {
+   "subtotal": 12663,
+   "discount": 316,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1852,
+   "total": 14199
+  }
+ },
+ {
+  "bucket": "r259",
+  "order": {
+   "id": "ORD-50162",
+   "country": "GB",
+   "tier": "none",
+   "date": "2026-06-02",
+   "lines": [
+    {
+     "sku": "GEN-984",
+     "qty": 1,
+     "unit_cents": 6447
+    },
+    {
+     "sku": "GEN-533",
+     "qty": 1,
+     "unit_cents": 6993
+    }
+   ],
+   "coupon": "JNCHN"
+  },
+  "expected": {
+   "subtotal": 13440,
+   "discount": 2500,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 2188,
+   "total": 13128
+  }
+ },
+ {
+  "bucket": "r260",
+  "order": {
+   "id": "ORD-628MUE",
+   "country": "US",
+   "tier": "none",
+   "date": "2026-04-15",
+   "lines": [
+    {
+     "sku": "GEN-528",
+     "qty": 30,
+     "unit_cents": 6026
+    },
+    {
+     "sku": "GEN-739",
+     "qty": 1,
+     "unit_cents": 5687
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 186467,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 495,
+   "tax": 13518,
+   "total": 200480
+  }
+ },
+ {
+  "bucket": "r261",
+  "order": {
+   "id": "ORD-638TQ",
+   "country": "US",
+   "tier": "none",
+   "date": "2026-12-06",
+   "lines": [
+    {
+     "sku": "GEN-183",
+     "qty": 2,
+     "unit_cents": 2199
+    },
+    {
+     "sku": "GEN-886",
+     "qty": 2,
+     "unit_cents": 6849
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 18096,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1764,
+   "total": 19860
+  }
+ },
+ {
+  "bucket": "r262",
+  "order": {
+   "id": "ORD-21437",
+   "country": "LI",
+   "tier": "none",
+   "date": "2026-03-18",
+   "lines": [
+    {
+     "sku": "HQG-387",
+     "qty": 3,
+     "unit_cents": 250000
+    },
+    {
+     "sku": "GEN-983",
+     "qty": 3,
+     "unit_cents": 4310
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 762930,
+   "discount": 114439,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 52527,
+   "total": 701018
+  }
+ },
+ {
+  "bucket": "r263",
+  "order": {
+   "id": "ORD-22739",
+   "country": "CH",
+   "tier": "none",
+   "date": "2026-06-15",
+   "lines": [
+    {
+     "sku": "GEN-656",
+     "qty": 1,
+     "unit_cents": 820
+    },
+    {
+     "sku": "GEN-876",
+     "qty": 1,
+     "unit_cents": 7140
+    }
+   ],
+   "coupon": "LJKEGVWB"
+  },
+  "expected": {
+   "subtotal": 7960,
+   "discount": 0,
+   "shipping": 299,
+   "fees": 0,
+   "tax": 644,
+   "total": 8903
+  }
+ },
+ {
+  "bucket": "r264",
+  "order": {
+   "id": "ORD-80236",
+   "country": "US",
+   "tier": "none",
+   "date": "2026-02-05",
+   "lines": [
+    {
+     "sku": "GEN-723",
+     "qty": 3,
+     "unit_cents": 3759
+    },
+    {
+     "sku": "GEN-160",
+     "qty": 2,
+     "unit_cents": 560
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 12397,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1580,
+   "total": 13977
+  }
+ },
+ {
+  "bucket": "r265",
+  "order": {
+   "id": "ORD-17715",
+   "country": "CA",
+   "tier": "none",
+   "date": "2026-12-22",
+   "lines": [
+    {
+     "sku": "ZLJ-165",
+     "qty": 1,
+     "unit_cents": 3598
+    },
+    {
+     "sku": "GEN-813",
+     "qty": 2,
+     "unit_cents": 2118
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 7834,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 495,
+   "tax": 1018,
+   "total": 9347
+  }
+ },
+ {
+  "bucket": "r266",
+  "order": {
+   "id": "ORD-446XVF",
+   "country": "LI",
+   "tier": "none",
+   "date": "2026-06-20",
+   "lines": [
+    {
+     "sku": "GEN-698",
+     "qty": 1,
+     "unit_cents": 5477
+    },
+    {
+     "sku": "GEN-935",
+     "qty": 3,
+     "unit_cents": 1356
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 9545,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 820,
+   "total": 10365
+  }
+ },
+ {
+  "bucket": "r267",
+  "order": {
+   "id": "ORD-70086",
+   "country": "MX",
+   "tier": "none",
+   "date": "2026-04-23",
+   "lines": [
+    {
+     "sku": "GEN-637",
+     "qty": 1,
+     "unit_cents": 50000
+    },
+    {
+     "sku": "GEN-116",
+     "qty": 1,
+     "unit_cents": 2545
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 52545,
+   "discount": 0,
+   "shipping": 299,
+   "fees": 0,
+   "tax": 8407,
+   "total": 61251
+  }
+ },
+ {
+  "bucket": "r268",
+  "order": {
+   "id": "ORD-69374",
+   "country": "KR",
+   "tier": "gold",
+   "date": "2026-07-05",
+   "lines": [
+    {
+     "sku": "DHF-535",
+     "qty": 1,
+     "unit_cents": 4920
+    },
+    {
+     "sku": "GEN-976",
+     "qty": 2,
+     "unit_cents": 3368
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 11656,
+   "discount": 1000,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1065,
+   "total": 11721
+  }
+ },
+ {
+  "bucket": "r269",
+  "order": {
+   "id": "ORD-419TNJ",
+   "country": "NZ",
+   "tier": "none",
+   "date": "2026-04-19",
+   "lines": [
+    {
+     "sku": "GEN-745",
+     "qty": 3,
+     "unit_cents": 2060
+    },
+    {
+     "sku": "GEN-804",
+     "qty": 2,
+     "unit_cents": 3149
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 12478,
+   "discount": 0,
+   "shipping": 299,
+   "fees": 0,
+   "tax": 1871,
+   "total": 14648
+  }
+ },
+ {
+  "bucket": "r270",
+  "order": {
+   "id": "ORD-194XP",
+   "country": "LI",
+   "tier": "none",
+   "date": "2026-07-04",
+   "lines": [
+    {
+     "sku": "GEN-388",
+     "qty": 3,
+     "unit_cents": 3897
+    },
+    {
+     "sku": "GEN-441",
+     "qty": 1,
+     "unit_cents": 3254
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 14945,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 150,
+   "tax": 1210,
+   "total": 16305
+  }
+ },
+ {
+  "bucket": "r271",
+  "order": {
+   "id": "ORD-83773",
+   "country": "KR",
+   "tier": "none",
+   "date": "2026-06-23",
+   "lines": [
+    {
+     "sku": "GEN-797",
+     "qty": 2,
+     "unit_cents": 5936
+    },
+    {
+     "sku": "GEN-755",
+     "qty": 1,
+     "unit_cents": 8837
+    }
+   ],
+   "coupon": "HE9CSE"
+  },
+  "expected": {
+   "subtotal": 20709,
+   "discount": 500,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 2020,
+   "total": 22229
+  }
+ },
+ {
+  "bucket": "r272",
+  "order": {
+   "id": "ORD-68707",
+   "country": "BR",
+   "tier": "silver",
+   "date": "2026-01-22",
+   "lines": [
+    {
+     "sku": "GEN-901",
+     "qty": 3,
+     "unit_cents": 1083
+    },
+    {
+     "sku": "GEN-324",
+     "qty": 3,
+     "unit_cents": 4347
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 16290,
+   "discount": 0,
+   "shipping": 199,
+   "fees": 0,
+   "tax": 2769,
+   "total": 19258
+  }
+ },
+ {
+  "bucket": "r273",
+  "order": {
+   "id": "ORD-234SR",
+   "country": "NZ",
+   "tier": "none",
+   "date": "2026-09-24",
+   "lines": [
+    {
+     "sku": "GEN-675",
+     "qty": 3,
+     "unit_cents": 2778
+    },
+    {
+     "sku": "GEN-671",
+     "qty": 3,
+     "unit_cents": 4931
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 23127,
+   "discount": 3469,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 2948,
+   "total": 22606
+  }
+ },
+ {
+  "bucket": "r274",
+  "order": {
+   "id": "ORD-50950",
+   "country": "NZ",
+   "tier": "none",
+   "date": "2026-07-11",
+   "lines": [
+    {
+     "sku": "ASG-726",
+     "qty": 1,
+     "unit_cents": 6387
+    },
+    {
+     "sku": "GEN-216",
+     "qty": 1,
+     "unit_cents": 3931
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 10318,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1805,
+   "total": 12123
+  }
+ },
+ {
+  "bucket": "r275",
+  "order": {
+   "id": "ORD-55257",
+   "country": "NL",
+   "tier": "none",
+   "date": "2026-01-25",
+   "lines": [
+    {
+     "sku": "GEN-725",
+     "qty": 3,
+     "unit_cents": 4993
+    },
+    {
+     "sku": "GEN-716",
+     "qty": 3,
+     "unit_cents": 7170
+    }
+   ],
+   "coupon": "KK3EW2A"
+  },
+  "expected": {
+   "subtotal": 36489,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 8574,
+   "total": 45063
+  }
+ },
+ {
+  "bucket": "r276",
+  "order": {
+   "id": "ORD-79669",
+   "country": "FR",
+   "tier": "none",
+   "date": "2026-03-13",
+   "lines": [
+    {
+     "sku": "GEN-530",
+     "qty": 3,
+     "unit_cents": 3739
+    },
+    {
+     "sku": "GEN-208",
+     "qty": 3,
+     "unit_cents": 5049
+    },
+    {
+     "sku": "GEN-530",
+     "qty": 3,
+     "unit_cents": 3739
+    }
+   ],
+   "coupon": "VNAZCM"
+  },
+  "expected": {
+   "subtotal": 37581,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 150,
+   "tax": 7516,
+   "total": 45247
+  }
+ },
+ {
+  "bucket": "r277",
+  "order": {
+   "id": "ORD-373TDQ",
+   "country": "AU",
+   "tier": "none",
+   "date": "2026-02-28",
+   "lines": [
+    {
+     "sku": "GEN-452",
+     "qty": 1,
+     "unit_cents": 8164
+    },
+    {
+     "sku": "GEN-401",
+     "qty": 2,
+     "unit_cents": 2279
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 12722,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1971,
+   "total": 14693
+  }
+ },
+ {
+  "bucket": "r278",
+  "order": {
+   "id": "ORD-472DTB",
+   "country": "GB",
+   "tier": "none",
+   "date": "2026-04-10",
+   "lines": [
+    {
+     "sku": "GEN-680",
+     "qty": 2,
+     "unit_cents": 4674
+    },
+    {
+     "sku": "GEN-102",
+     "qty": 1,
+     "unit_cents": 2723
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 12071,
+   "discount": 1810,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 2052,
+   "total": 12313
+  }
+ },
+ {
+  "bucket": "r279",
+  "order": {
+   "id": "ORD-55379",
+   "country": "NL",
+   "tier": "none",
+   "date": "2026-10-23",
+   "lines": [
+    {
+     "sku": "GEN-150",
+     "qty": 3,
+     "unit_cents": 4970
+    },
+    {
+     "sku": "GEN-166",
+     "qty": 1,
+     "unit_cents": 1930
+    }
+   ],
+   "coupon": "YPGP6NY"
+  },
+  "expected": {
+   "subtotal": 16840,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 3957,
+   "total": 20797
+  }
+ },
+ {
+  "bucket": "r280",
+  "order": {
+   "id": "ORD-60557",
+   "country": "LI",
+   "tier": "none",
+   "date": "2026-06-10",
+   "lines": [
+    {
+     "sku": "RJU-503",
+     "qty": 2,
+     "unit_cents": 50000
+    },
+    {
+     "sku": "GEN-406",
+     "qty": 1,
+     "unit_cents": 7185
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 107185,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 11361,
+   "total": 118546
+  }
+ },
+ {
+  "bucket": "r281",
+  "order": {
+   "id": "ORD-27676",
+   "country": "LI",
+   "tier": "none",
+   "date": "2026-04-18",
+   "lines": [
+    {
+     "sku": "TDN-730",
+     "qty": 1,
+     "unit_cents": 7321
+    },
+    {
+     "sku": "GEN-686",
+     "qty": 2,
+     "unit_cents": 4026
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 15373,
+   "discount": 0,
+   "shipping": 199,
+   "fees": 0,
+   "tax": 1245,
+   "total": 16817
+  }
+ },
+ {
+  "bucket": "r282",
+  "order": {
+   "id": "ORD-69839",
+   "country": "JP",
+   "tier": "none",
+   "date": "2026-09-28",
+   "lines": [
+    {
+     "sku": "GEN-952",
+     "qty": 3,
+     "unit_cents": 2855
+    },
+    {
+     "sku": "GEN-134",
+     "qty": 1,
+     "unit_cents": 2938
+    }
+   ],
+   "coupon": "BTMU98M"
+  },
+  "expected": {
+   "subtotal": 11503,
+   "discount": 0,
+   "shipping": 299,
+   "fees": 0,
+   "tax": 1150,
+   "total": 12952
+  }
+ },
+ {
+  "bucket": "r283",
+  "order": {
+   "id": "ORD-67877",
+   "country": "NL",
+   "tier": "none",
+   "date": "2026-05-07",
+   "lines": [
+    {
+     "sku": "GEN-582",
+     "qty": 10,
+     "unit_cents": 5769
+    },
+    {
+     "sku": "GEN-158",
+     "qty": 1,
+     "unit_cents": 7792
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 65482,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 15388,
+   "total": 80870
+  }
+ },
+ {
+  "bucket": "r284",
+  "order": {
+   "id": "ORD-16144",
+   "country": "NO",
+   "tier": "none",
+   "date": "2026-01-04",
+   "lines": [
+    {
+     "sku": "GEN-738",
+     "qty": 20,
+     "unit_cents": 3312
+    },
+    {
+     "sku": "GEN-119",
+     "qty": 1,
+     "unit_cents": 7242
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 73482,
+   "discount": 3674,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 17452,
+   "total": 87260
+  }
+ },
+ {
+  "bucket": "r285",
+  "order": {
+   "id": "ORD-35602",
+   "country": "US",
+   "tier": "none",
+   "date": "2026-07-11",
+   "lines": [
+    {
+     "sku": "GEN-662",
+     "qty": 1,
+     "unit_cents": 250000
+    },
+    {
+     "sku": "GEN-194",
+     "qty": 2,
+     "unit_cents": 1862
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 253724,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 24738,
+   "total": 278462
+  }
+ },
+ {
+  "bucket": "r286",
+  "order": {
+   "id": "ORD-67682",
+   "country": "DE",
+   "tier": "none",
+   "date": "2026-08-15",
+   "lines": [
+    {
+     "sku": "GEN-306",
+     "qty": 3,
+     "unit_cents": 100000
+    },
+    {
+     "sku": "GEN-620",
+     "qty": 2,
+     "unit_cents": 5589
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 311178,
+   "discount": 2500,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 58648,
+   "total": 367326
+  }
+ },
+ {
+  "bucket": "r287",
+  "order": {
+   "id": "ORD-59981",
+   "country": "US",
+   "tier": "none",
+   "date": "2026-02-18",
+   "lines": [
+    {
+     "sku": "GEN-225",
+     "qty": 3,
+     "unit_cents": 6470
+    },
+    {
+     "sku": "GEN-378",
+     "qty": 3,
+     "unit_cents": 4650
+    }
+   ],
+   "coupon": "YDKT8"
+  },
+  "expected": {
+   "subtotal": 33360,
+   "discount": 3336,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 2176,
+   "total": 32200
+  }
+ },
+ {
+  "bucket": "r288",
+  "order": {
+   "id": "ORD-20676",
+   "country": "BR",
+   "tier": "none",
+   "date": "2026-07-02",
+   "lines": [
+    {
+     "sku": "GEN-437",
+     "qty": 50,
+     "unit_cents": 1559
+    },
+    {
+     "sku": "GEN-630",
+     "qty": 1,
+     "unit_cents": 6478
+    }
+   ],
+   "coupon": "UG3NP"
+  },
+  "expected": {
+   "subtotal": 84428,
+   "discount": 0,
+   "shipping": 199,
+   "fees": 0,
+   "tax": 14352,
+   "total": 98979
+  }
+ },
+ {
+  "bucket": "r289",
+  "order": {
+   "id": "ORD-795ER",
+   "country": "CH",
+   "tier": "none",
+   "date": "2026-01-10",
+   "lines": [
+    {
+     "sku": "GEN-811",
+     "qty": 3,
+     "unit_cents": 8474
+    },
+    {
+     "sku": "GEN-873",
+     "qty": 1,
+     "unit_cents": 4457
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 29879,
+   "discount": 0,
+   "shipping": 1499,
+   "fees": 0,
+   "tax": 2420,
+   "total": 33798
+  }
+ },
+ {
+  "bucket": "r290",
+  "order": {
+   "id": "ORD-34664",
+   "country": "NO",
+   "tier": "none",
+   "date": "2026-05-02",
+   "lines": [
+    {
+     "sku": "BTB-434",
+     "qty": 2,
+     "unit_cents": 3053
+    },
+    {
+     "sku": "GEN-495",
+     "qty": 3,
+     "unit_cents": 5408
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 22330,
+   "discount": 2233,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 5024,
+   "total": 25121
+  }
+ },
+ {
+  "bucket": "r291",
+  "order": {
+   "id": "ORD-737QBW",
+   "country": "CH",
+   "tier": "none",
+   "date": "2026-06-21",
+   "lines": [
+    {
+     "sku": "GEN-230",
+     "qty": 1,
+     "unit_cents": 2963
+    },
+    {
+     "sku": "GEN-204",
+     "qty": 2,
+     "unit_cents": 5801
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 14565,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 150,
+   "tax": 1179,
+   "total": 15894
+  }
+ },
+ {
+  "bucket": "r292",
+  "order": {
+   "id": "ORD-21757",
+   "country": "NO",
+   "tier": "none",
+   "date": "2026-02-16",
+   "lines": [
+    {
+     "sku": "GEN-223",
+     "qty": 10,
+     "unit_cents": 592
+    },
+    {
+     "sku": "GEN-182",
+     "qty": 2,
+     "unit_cents": 7313
+    }
+   ],
+   "coupon": "PT3FG3B"
+  },
+  "expected": {
+   "subtotal": 20546,
+   "discount": 0,
+   "shipping": 1499,
+   "fees": 0,
+   "tax": 5136,
+   "total": 27181
+  }
+ },
+ {
+  "bucket": "r293",
+  "order": {
+   "id": "ORD-18522",
+   "country": "AU",
+   "tier": "none",
+   "date": "2026-09-23",
+   "lines": [
+    {
+     "sku": "GEN-876",
+     "qty": 2,
+     "unit_cents": 7690
+    },
+    {
+     "sku": "GEN-327",
+     "qty": 2,
+     "unit_cents": 683
+    }
+   ],
+   "coupon": "KU5Z4WB"
+  },
+  "expected": {
+   "subtotal": 16746,
+   "discount": 300,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1644,
+   "total": 18090
+  }
+ },
+ {
+  "bucket": "r294",
+  "order": {
+   "id": "ORD-79440",
+   "country": "KR",
+   "tier": "none",
+   "date": "2026-07-13",
+   "lines": [
+    {
+     "sku": "PRV-786",
+     "qty": 2,
+     "unit_cents": 6875
+    },
+    {
+     "sku": "GEN-457",
+     "qty": 3,
+     "unit_cents": 1990
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 19720,
+   "discount": 986,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1873,
+   "total": 20607
+  }
+ },
+ {
+  "bucket": "r295",
+  "order": {
+   "id": "ORD-84539",
+   "country": "BR",
+   "tier": "none",
+   "date": "2026-11-15",
+   "lines": [
+    {
+     "sku": "GEN-432",
+     "qty": 2,
+     "unit_cents": 4600
+    },
+    {
+     "sku": "GEN-108",
+     "qty": 1,
+     "unit_cents": 1681
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 10881,
+   "discount": 0,
+   "shipping": 1499,
+   "fees": 0,
+   "tax": 1849,
+   "total": 14229
+  }
+ },
+ {
+  "bucket": "r296",
+  "order": {
+   "id": "ORD-322NA",
+   "country": "US",
+   "tier": "none",
+   "date": "2026-01-08",
+   "lines": [
+    {
+     "sku": "GEN-221",
+     "qty": 2,
+     "unit_cents": 6711
+    },
+    {
+     "sku": "GEN-106",
+     "qty": 2,
+     "unit_cents": 914
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 15250,
+   "discount": 0,
+   "shipping": 1499,
+   "fees": 0,
+   "tax": 1105,
+   "total": 17854
+  }
+ },
+ {
+  "bucket": "r297",
+  "order": {
+   "id": "ORD-48175",
+   "country": "AU",
+   "tier": "none",
+   "date": "2026-01-28",
+   "lines": [
+    {
+     "sku": "HAW-793",
+     "qty": 2,
+     "unit_cents": 1691
+    },
+    {
+     "sku": "GEN-102",
+     "qty": 1,
+     "unit_cents": 1521
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 4903,
+   "discount": 0,
+   "shipping": 799,
+   "fees": 0,
+   "tax": 759,
+   "total": 6461
+  }
+ },
+ {
+  "bucket": "r298",
+  "order": {
+   "id": "ORD-303NCP",
+   "country": "BR",
+   "tier": "none",
+   "date": "2026-08-04",
+   "lines": [
+    {
+     "sku": "GEN-146",
+     "qty": 2,
+     "unit_cents": 8240
+    },
+    {
+     "sku": "GEN-455",
+     "qty": 2,
+     "unit_cents": 1407
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 19294,
+   "discount": 0,
+   "shipping": 299,
+   "fees": 0,
+   "tax": 3279,
+   "total": 22872
+  }
+ },
+ {
+  "bucket": "r299",
+  "order": {
+   "id": "ORD-60923",
+   "country": "SE",
+   "tier": "none",
+   "date": "2026-04-17",
+   "lines": [
+    {
+     "sku": "LLW-781",
+     "qty": 2,
+     "unit_cents": 2727
+    },
+    {
+     "sku": "GEN-689",
+     "qty": 1,
+     "unit_cents": 3984
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 9438,
+   "discount": 0,
+   "shipping": 199,
+   "fees": 0,
+   "tax": 2359,
+   "total": 11996
+  }
+ },
+ {
+  "bucket": "r300",
+  "order": {
+   "id": "ORD-70549",
+   "country": "NZ",
+   "tier": "none",
+   "date": "2026-04-14",
+   "lines": [
+    {
+     "sku": "GEN-578",
+     "qty": 50,
+     "unit_cents": 6694
+    },
+    {
+     "sku": "GEN-821",
+     "qty": 1,
+     "unit_cents": 7545
+    }
+   ],
+   "coupon": "YW5456H5"
+  },
+  "expected": {
+   "subtotal": 342245,
+   "discount": 2500,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 50961,
+   "total": 390706
+  }
+ },
+ {
+  "bucket": "r301",
+  "order": {
+   "id": "ORD-98160",
+   "country": "NO",
+   "tier": "none",
+   "date": "2026-07-28",
+   "lines": [
+    {
+     "sku": "QBD-256",
+     "qty": 20,
+     "unit_cents": 3645
+    },
+    {
+     "sku": "GEN-167",
+     "qty": 2,
+     "unit_cents": 6344
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 85588,
+   "discount": 1000,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 21147,
+   "total": 105735
+  }
+ },
+ {
+  "bucket": "r302",
+  "order": {
+   "id": "ORD-377DNE",
+   "country": "JP",
+   "tier": "none",
+   "date": "2026-10-03",
+   "lines": [
+    {
+     "sku": "GEN-449",
+     "qty": 1,
+     "unit_cents": 8988
+    },
+    {
+     "sku": "GEN-134",
+     "qty": 3,
+     "unit_cents": 5440
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 25308,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 150,
+   "tax": 2530,
+   "total": 27988
+  }
+ },
+ {
+  "bucket": "r303",
+  "order": {
+   "id": "ORD-60892",
+   "country": "CH",
+   "tier": "none",
+   "date": "2026-03-24",
+   "lines": [
+    {
+     "sku": "GEN-603",
+     "qty": 2,
+     "unit_cents": 20000
+    },
+    {
+     "sku": "GEN-277",
+     "qty": 1,
+     "unit_cents": 2452
+    }
+   ],
+   "coupon": "FT2L6E"
+  },
+  "expected": {
+   "subtotal": 42452,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 4499,
+   "total": 46951
+  }
+ },
+ {
+  "bucket": "r304",
+  "order": {
+   "id": "ORD-23763",
+   "country": "SE",
+   "tier": "none",
+   "date": "2026-01-13",
+   "lines": [
+    {
+     "sku": "SNG-647",
+     "qty": 1,
+     "unit_cents": 4788
+    },
+    {
+     "sku": "GEN-953",
+     "qty": 3,
+     "unit_cents": 7391
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 26961,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 7414,
+   "total": 34375
+  }
+ },
+ {
+  "bucket": "r305",
+  "order": {
+   "id": "ORD-35752",
+   "country": "MX",
+   "tier": "none",
+   "date": "2026-02-28",
+   "lines": [
+    {
+     "sku": "QPM-395",
+     "qty": 3,
+     "unit_cents": 6883
+    },
+    {
+     "sku": "GEN-161",
+     "qty": 3,
+     "unit_cents": 3835
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 32154,
+   "discount": 0,
+   "shipping": 0,
+   "fees": 495,
+   "tax": 5144,
+   "total": 37793
+  }
+ },
+ {
+  "bucket": "r306",
+  "order": {
+   "id": "ORD-936BWD",
+   "country": "CH",
+   "tier": "none",
+   "date": "2026-09-05",
+   "lines": [
+    {
+     "sku": "GEN-806",
+     "qty": 1,
+     "unit_cents": 721
+    },
+    {
+     "sku": "GEN-288",
+     "qty": 2,
+     "unit_cents": 7008
+    }
+   ]
+  },
+  "expected": {
+   "subtotal": 14737,
+   "discount": 300,
+   "shipping": 0,
+   "fees": 0,
+   "tax": 1169,
+   "total": 15606
+  }
+ },
+ {
+  "bucket": "r307",
+  "order": {
+   "id": "ORD-30198",
+   "country": "MX",
+   "tier": "none",
+   "date": "2026-04-05",
+   "lines": [
+    {
+     "sku": "GEN-513",
+     "qty": 50,
+     "unit_cents": 7124
+    },
+    {
+     "sku": "GEN-504",
+     "qty": 3,
+     "unit_cents": 1871
+    }
+   ],
+   "coupon": "M64XF"
+  },
+  "expected": {
+   "subtotal": 361813,
+   "discount": 0,
+   "shipping": 1499,
+   "fees": 0,
+   "tax": 57890,
+   "total": 421202
+  }
+ }
+]

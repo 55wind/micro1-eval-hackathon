@@ -1,0 +1,10 @@
+{
+ "pass": false,
+ "partial": 0.875,
+ "missed": [
+  "worker-2"
+ ],
+ "extra": [
+  "ci-runner"
+ ]
+}

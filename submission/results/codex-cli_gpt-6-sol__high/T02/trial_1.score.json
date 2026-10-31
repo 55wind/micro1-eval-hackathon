@@ -1,0 +1,12 @@
+{
+ "pass": false,
+ "partial": 0.636,
+ "missed": [
+  "vpn-gw"
+ ],
+ "extra": [
+  "ci-runner",
+  "web-2",
+  "web-4"
+ ]
+}

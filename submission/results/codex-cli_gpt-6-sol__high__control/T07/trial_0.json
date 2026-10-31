@@ -1,0 +1,10 @@
+{
+ "model": "codex-cli:gpt-6-sol",
+ "effort": "high",
+ "task": "T07",
+ "trial": 0,
+ "control": true,
+ "date": "2026-10-31",
+ "seconds": 9,
+ "reply": "{\"hosts\":[\"redis\",\"edge-lb\",\"monitor\",\"hsm\",\"pg-primary\",\"backup\",\"es-1\",\"pg-replica\",\"jump-1\",\"api-2\",\"web-1\",\"worker-1\",\"vpn-gw\",\"s3-gw\",\"worker-2\"]}"
+}

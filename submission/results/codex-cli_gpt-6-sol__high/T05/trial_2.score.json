@@ -1,0 +1,10 @@
+{
+ "pass": false,
+ "partial": 0.667,
+ "missed": [
+  "ci-runner",
+  "es-1",
+  "vpn-gw"
+ ],
+ "extra": []
+}

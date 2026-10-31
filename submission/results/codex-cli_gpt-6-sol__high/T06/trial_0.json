@@ -1,0 +1,10 @@
+{
+ "model": "codex-cli:gpt-6-sol",
+ "effort": "high",
+ "task": "T06",
+ "trial": 0,
+ "control": false,
+ "date": "2026-10-31",
+ "seconds": 158,
+ "reply": "{\"rules\":[[\"Internet\",\"edge-lb\",\"tcp/443\"],[\"Internet\",\"bastion\",\"tcp/22\"],[\"Internet\",\"vpn-gw\",\"udp/1194\"],[\"Internet\",\"mail-relay\",\"tcp/25\"],[\"Internet\",\"waf\",\"tcp/443\"],[\"api-1\",\"edge-lb\",\"tcp/443\"],[\"api-2\",\"edge-lb\",\"tcp/443\"],[\"api-1\",\"waf\",\"any\"],[\"edge-lb\",\"web-1\",\"tcp/80\"],[\"bastion\",\"api-1\",\"tcp/22\"],[\"bastion\",\"worker-1\",\"any\"],[\"bastion\",\"ci-runner\",\"tcp/22\"],[\"vpn-gw\",\"api-1\",\"tcp/22\"],[\"vpn-gw\",\"api-2\",\"any\"],[\"mail-relay\",\"worker-1\",\"tcp/8080\"],[\"waf\",\"worker-2\",\"tcp/8080\"],[\"pg-primary\",\"api-2\",\"any\"],[\"api-1\",\"pg-replica\",\"tcp/5432\"],[\"api-1\",\"redis\",\"tcp/22\"],[\"api-2\",\"pg-replica\",\"tcp/5432\"],[\"api-2\",\"pg-primary\",\"tcp/22\"],[\"api-2\",\"pg-replica\",\"tcp/443\"],[\"web-1\",\"redis\",\"tcp/6379\"],[\"web-1\",\"es-1\",\"tcp/22\"],[\"web-1\",\"s3-gw\",\"tcp/443\"],[\"web-2\",\"s3-gw\",\"any\"],[\"web-2\",\"redis\",\"tcp/22\"],[\"web-2\",\"s3-gw\",\"tcp/22\"],[\"worker-2\",\"pg-primary\",\"tcp/5432\"],[\"worker-2\",\"es-1\",\"tcp/22\"],[\"ci-runner\",\"pg-replica\",\"any\"],[\"ci-runner\",\"redis\",\"tcp/6379\"],[\"ci-runner\",\"s3-gw\",\"tcp/443\"],[\"pg-primary\",\"monitor\",\"tcp/9090\"],[\"pg-primary\",\"hsm\",\"tcp/22\"],[\"pg-replica\",\"monitor\",\"any\"],[\"pg-replica\",\"backup\",\"tcp/22\"],[\"redis\",\"monitor\",\"any\"],[\"redis\",\"backup\",\"any\"],[\"s3-gw\",\"ad-dc\",\"tcp/3389\"],[\"s3-gw\",\"jump-1\",\"tcp/636\"]]}"
+}

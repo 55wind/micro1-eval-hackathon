@@ -1,0 +1,10 @@
+{
+ "model": "codex-cli:gpt-6-sol",
+ "effort": "high",
+ "task": "T02",
+ "trial": 0,
+ "control": false,
+ "date": "2026-10-31",
+ "seconds": 80,
+ "reply": "{\"hosts\":[\"bastion\",\"sftp-gw\",\"waf\",\"web-2\",\"admin-ui\",\"vpn-gw\",\"ci-runner\",\"web-1\",\"api-2\",\"worker-1\"]}"
+}

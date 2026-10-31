@@ -1,0 +1,1 @@
+{"name":"lab-tools","private":true,"dependencies":{"@electron/asar":"^3.2.17","assemblyscript":"^0.28.20","esbuild":"^0.24.0","javascript-obfuscator":"^4.1.1","rea-agents":"^6.8.0"}}

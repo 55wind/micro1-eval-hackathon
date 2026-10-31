@@ -1,0 +1,10 @@
+{
+ "model": "codex-cli:gpt-6-sol",
+ "effort": "high",
+ "task": "T08",
+ "trial": 0,
+ "control": true,
+ "date": "2026-10-31",
+ "seconds": 10,
+ "reply": "{\"hosts\":[\"admin-ui\",\"auth-svc\",\"bastion\",\"web-1\",\"api-3\",\"kafka\"]}"
+}

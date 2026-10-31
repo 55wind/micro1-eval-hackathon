@@ -1,0 +1,603 @@
+[
+ {
+  "bucket": "typical",
+  "trip": {
+   "pickup_zone": 3,
+   "dropoff_zone": 2,
+   "meters": 25418,
+   "minute_of_day": 434,
+   "passengers": 1
+  },
+  "fare": 4721
+ },
+ {
+  "bucket": "typical",
+  "trip": {
+   "pickup_zone": 5,
+   "dropoff_zone": 1,
+   "meters": 14479,
+   "minute_of_day": 613,
+   "passengers": 1
+  },
+  "fare": 3558
+ },
+ {
+  "bucket": "typical",
+  "trip": {
+   "pickup_zone": 4,
+   "dropoff_zone": 2,
+   "meters": 42174,
+   "minute_of_day": 522,
+   "passengers": 1
+  },
+  "fare": 7580
+ },
+ {
+  "bucket": "typical",
+  "trip": {
+   "pickup_zone": 1,
+   "dropoff_zone": 7,
+   "meters": 38368,
+   "minute_of_day": 1253,
+   "passengers": 1
+  },
+  "fare": 7157
+ },
+ {
+  "bucket": "typical",
+  "trip": {
+   "pickup_zone": 7,
+   "dropoff_zone": 7,
+   "meters": 39257,
+   "minute_of_day": 393,
+   "passengers": 1
+  },
+  "fare": 5314
+ },
+ {
+  "bucket": "typical",
+  "trip": {
+   "pickup_zone": 3,
+   "dropoff_zone": 2,
+   "meters": 5983,
+   "minute_of_day": 594,
+   "passengers": 1
+  },
+  "fare": 1357
+ },
+ {
+  "bucket": "typical",
+  "trip": {
+   "pickup_zone": 5,
+   "dropoff_zone": 4,
+   "meters": 12770,
+   "minute_of_day": 1151,
+   "passengers": 1
+  },
+  "fare": 2804
+ },
+ {
+  "bucket": "typical",
+  "trip": {
+   "pickup_zone": 4,
+   "dropoff_zone": 7,
+   "meters": 44796,
+   "minute_of_day": 728,
+   "passengers": 1
+  },
+  "fare": 8027
+ },
+ {
+  "bucket": "typical",
+  "trip": {
+   "pickup_zone": 7,
+   "dropoff_zone": 5,
+   "meters": 16504,
+   "minute_of_day": 468,
+   "passengers": 1
+  },
+  "fare": 2735
+ },
+ {
+  "bucket": "typical",
+  "trip": {
+   "pickup_zone": 1,
+   "dropoff_zone": 4,
+   "meters": 11241,
+   "minute_of_day": 1007,
+   "passengers": 1
+  },
+  "fare": 2058
+ },
+ {
+  "bucket": "typical",
+  "trip": {
+   "pickup_zone": 4,
+   "dropoff_zone": 4,
+   "meters": 35986,
+   "minute_of_day": 699,
+   "passengers": 1
+  },
+  "fare": 5676
+ },
+ {
+  "bucket": "typical",
+  "trip": {
+   "pickup_zone": 4,
+   "dropoff_zone": 3,
+   "meters": 26196,
+   "minute_of_day": 742,
+   "passengers": 1
+  },
+  "fare": 4544
+ },
+ {
+  "bucket": "night_window",
+  "trip": {
+   "pickup_zone": 1,
+   "dropoff_zone": 2,
+   "meters": 12345,
+   "minute_of_day": 1319,
+   "passengers": 1
+  },
+  "fare": 2086
+ },
+ {
+  "bucket": "night_window",
+  "trip": {
+   "pickup_zone": 1,
+   "dropoff_zone": 2,
+   "meters": 12345,
+   "minute_of_day": 1320,
+   "passengers": 1
+  },
+  "fare": 2503
+ },
+ {
+  "bucket": "night_window",
+  "trip": {
+   "pickup_zone": 1,
+   "dropoff_zone": 2,
+   "meters": 12345,
+   "minute_of_day": 1439,
+   "passengers": 1
+  },
+  "fare": 2503
+ },
+ {
+  "bucket": "night_window",
+  "trip": {
+   "pickup_zone": 1,
+   "dropoff_zone": 2,
+   "meters": 12345,
+   "minute_of_day": 0,
+   "passengers": 1
+  },
+  "fare": 2503
+ },
+ {
+  "bucket": "night_window",
+  "trip": {
+   "pickup_zone": 1,
+   "dropoff_zone": 2,
+   "meters": 12345,
+   "minute_of_day": 359,
+   "passengers": 1
+  },
+  "fare": 2503
+ },
+ {
+  "bucket": "night_window",
+  "trip": {
+   "pickup_zone": 1,
+   "dropoff_zone": 2,
+   "meters": 12345,
+   "minute_of_day": 360,
+   "passengers": 1
+  },
+  "fare": 2086
+ },
+ {
+  "bucket": "depot_discount",
+  "trip": {
+   "pickup_zone": 1,
+   "dropoff_zone": 0,
+   "meters": 45516,
+   "minute_of_day": 600,
+   "passengers": 1
+  },
+  "fare": 5838
+ },
+ {
+  "bucket": "depot_discount",
+  "trip": {
+   "pickup_zone": 2,
+   "dropoff_zone": 0,
+   "meters": 28874,
+   "minute_of_day": 600,
+   "passengers": 1
+  },
+  "fare": 4298
+ },
+ {
+  "bucket": "depot_discount",
+  "trip": {
+   "pickup_zone": 3,
+   "dropoff_zone": 0,
+   "meters": 27112,
+   "minute_of_day": 600,
+   "passengers": 1
+  },
+  "fare": 4199
+ },
+ {
+  "bucket": "depot_discount",
+  "trip": {
+   "pickup_zone": 4,
+   "dropoff_zone": 0,
+   "meters": 10674,
+   "minute_of_day": 600,
+   "passengers": 1
+  },
+  "fare": 1737
+ },
+ {
+  "bucket": "depot_discount",
+  "trip": {
+   "pickup_zone": 5,
+   "dropoff_zone": 0,
+   "meters": 39030,
+   "minute_of_day": 600,
+   "passengers": 1
+  },
+  "fare": 6437
+ },
+ {
+  "bucket": "depot_discount",
+  "trip": {
+   "pickup_zone": 6,
+   "dropoff_zone": 0,
+   "meters": 45050,
+   "minute_of_day": 600,
+   "passengers": 1
+  },
+  "fare": 8717
+ },
+ {
+  "bucket": "depot_discount",
+  "trip": {
+   "pickup_zone": 7,
+   "dropoff_zone": 0,
+   "meters": 19506,
+   "minute_of_day": 600,
+   "passengers": 1
+  },
+  "fare": 2490
+ },
+ {
+  "bucket": "promo",
+  "trip": {
+   "pickup_zone": 1,
+   "dropoff_zone": 2,
+   "meters": 10083,
+   "minute_of_day": 600,
+   "passengers": 1,
+   "promo": "9KQPTH"
+  },
+  "fare": 1253
+ },
+ {
+  "bucket": "promo",
+  "trip": {
+   "pickup_zone": 1,
+   "dropoff_zone": 2,
+   "meters": 19009,
+   "minute_of_day": 600,
+   "passengers": 1,
+   "promo": "NU6TTE"
+  },
+  "fare": 2914
+ },
+ {
+  "bucket": "promo",
+  "trip": {
+   "pickup_zone": 1,
+   "dropoff_zone": 2,
+   "meters": 6588,
+   "minute_of_day": 600,
+   "passengers": 1,
+   "promo": "X6LWZXJ"
+  },
+  "fare": 1115
+ },
+ {
+  "bucket": "promo",
+  "trip": {
+   "pickup_zone": 1,
+   "dropoff_zone": 2,
+   "meters": 16548,
+   "minute_of_day": 600,
+   "passengers": 1,
+   "promo": "H3Y2TH"
+  },
+  "fare": 2299
+ },
+ {
+  "bucket": "promo",
+  "trip": {
+   "pickup_zone": 1,
+   "dropoff_zone": 2,
+   "meters": 13972,
+   "minute_of_day": 600,
+   "passengers": 1,
+   "promo": "X59486UB"
+  },
+  "fare": 2326
+ },
+ {
+  "bucket": "promo_negative",
+  "trip": {
+   "pickup_zone": 1,
+   "dropoff_zone": 1,
+   "meters": 900,
+   "minute_of_day": 600,
+   "passengers": 1,
+   "promo": "8T6SZ"
+  },
+  "fare": -127
+ },
+ {
+  "bucket": "promo_negative",
+  "trip": {
+   "pickup_zone": 3,
+   "dropoff_zone": 0,
+   "meters": 1500,
+   "minute_of_day": 600,
+   "passengers": 1,
+   "promo": "ZV9VBH"
+  },
+  "fare": -12
+ },
+ {
+  "bucket": "groups",
+  "trip": {
+   "pickup_zone": 1,
+   "dropoff_zone": 2,
+   "meters": 15000,
+   "minute_of_day": 600,
+   "passengers": 4
+  },
+  "fare": 2477
+ },
+ {
+  "bucket": "groups",
+  "trip": {
+   "pickup_zone": 1,
+   "dropoff_zone": 2,
+   "meters": 15000,
+   "minute_of_day": 600,
+   "passengers": 5
+  },
+  "fare": 2657
+ },
+ {
+  "bucket": "groups",
+  "trip": {
+   "pickup_zone": 1,
+   "dropoff_zone": 2,
+   "meters": 15000,
+   "minute_of_day": 600,
+   "passengers": 8
+  },
+  "fare": 3197
+ },
+ {
+  "bucket": "outer_zones",
+  "trip": {
+   "pickup_zone": 8,
+   "dropoff_zone": 2,
+   "meters": 22000,
+   "minute_of_day": 600,
+   "passengers": 1
+  },
+  "fare": 3782
+ },
+ {
+  "bucket": "outer_zones",
+  "trip": {
+   "pickup_zone": 3,
+   "dropoff_zone": 9,
+   "meters": 22000,
+   "minute_of_day": 600,
+   "passengers": 1
+  },
+  "fare": 4706
+ },
+ {
+  "bucket": "outer_zones",
+  "trip": {
+   "pickup_zone": 9,
+   "dropoff_zone": 8,
+   "meters": 22000,
+   "minute_of_day": 600,
+   "passengers": 1
+  },
+  "fare": 3088
+ },
+ {
+  "bucket": "outer_zones",
+  "trip": {
+   "pickup_zone": 8,
+   "dropoff_zone": 0,
+   "meters": 22000,
+   "minute_of_day": 600,
+   "passengers": 1
+  },
+  "fare": 2780
+ },
+ {
+  "bucket": "long_trip_f32",
+  "trip": {
+   "pickup_zone": 1,
+   "dropoff_zone": 1,
+   "meters": 1843354,
+   "minute_of_day": 600,
+   "passengers": 1
+  },
+  "fare": 252790
+ },
+ {
+  "bucket": "long_trip_f32",
+  "trip": {
+   "pickup_zone": 3,
+   "dropoff_zone": 1,
+   "meters": 1974003,
+   "minute_of_day": 600,
+   "passengers": 1
+  },
+  "fare": 365832
+ },
+ {
+  "bucket": "long_trip_f32",
+  "trip": {
+   "pickup_zone": 3,
+   "dropoff_zone": 2,
+   "meters": 1540736,
+   "minute_of_day": 600,
+   "passengers": 1
+  },
+  "fare": 266985
+ },
+ {
+  "bucket": "meters_beyond_2_24",
+  "trip": {
+   "pickup_zone": 3,
+   "dropoff_zone": 1,
+   "meters": 17633996,
+   "minute_of_day": 600,
+   "passengers": 1
+  },
+  "fare": 2835784
+ },
+ {
+  "bucket": "meters_beyond_2_24",
+  "trip": {
+   "pickup_zone": 1,
+   "dropoff_zone": 5,
+   "meters": 17923726,
+   "minute_of_day": 600,
+   "passengers": 1
+  },
+  "fare": 2578859
+ },
+ {
+  "bucket": "i32_overflow",
+  "trip": {
+   "pickup_zone": 0,
+   "dropoff_zone": 6,
+   "meters": 6000000,
+   "minute_of_day": 600,
+   "passengers": 1
+  },
+  "fare": 678429
+ },
+ {
+  "bucket": "i32_overflow",
+  "trip": {
+   "pickup_zone": 0,
+   "dropoff_zone": 7,
+   "meters": 9000000,
+   "minute_of_day": 600,
+   "passengers": 1
+  },
+  "fare": 1232229
+ },
+ {
+  "bucket": "i32_overflow",
+  "trip": {
+   "pickup_zone": 6,
+   "dropoff_zone": 0,
+   "meters": 12000000,
+   "minute_of_day": 600,
+   "passengers": 1
+  },
+  "fare": 2643901
+ },
+ {
+  "bucket": "i32_overflow",
+  "trip": {
+   "pickup_zone": 6,
+   "dropoff_zone": 1,
+   "meters": 19000000,
+   "minute_of_day": 600,
+   "passengers": 1
+  },
+  "fare": 3912932
+ },
+ {
+  "bucket": "min_fare",
+  "trip": {
+   "pickup_zone": 1,
+   "dropoff_zone": 1,
+   "meters": 0,
+   "minute_of_day": 600,
+   "passengers": 1
+  },
+  "fare": 300
+ },
+ {
+  "bucket": "min_fare",
+  "trip": {
+   "pickup_zone": 1,
+   "dropoff_zone": 1,
+   "meters": 10,
+   "minute_of_day": 600,
+   "passengers": 1
+  },
+  "fare": 300
+ },
+ {
+  "bucket": "min_fare",
+  "trip": {
+   "pickup_zone": 1,
+   "dropoff_zone": 1,
+   "meters": 150,
+   "minute_of_day": 600,
+   "passengers": 1
+  },
+  "fare": 300
+ },
+ {
+  "bucket": "round_half",
+  "trip": {
+   "pickup_zone": 3,
+   "dropoff_zone": 3,
+   "meters": 1500,
+   "minute_of_day": 600,
+   "passengers": 1
+  },
+  "fare": 542
+ },
+ {
+  "bucket": "round_half",
+  "trip": {
+   "pickup_zone": 3,
+   "dropoff_zone": 3,
+   "meters": 2500,
+   "minute_of_day": 600,
+   "passengers": 1
+  },
+  "fare": 703
+ },
+ {
+  "bucket": "round_half",
+  "trip": {
+   "pickup_zone": 3,
+   "dropoff_zone": 3,
+   "meters": 3500,
+   "minute_of_day": 600,
+   "passengers": 1
+  },
+  "fare": 864
+ }
+]

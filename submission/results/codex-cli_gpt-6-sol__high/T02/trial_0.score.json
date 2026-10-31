@@ -1,0 +1,9 @@
+{
+ "pass": false,
+ "partial": 0.8,
+ "missed": [],
+ "extra": [
+  "ci-runner",
+  "web-2"
+ ]
+}

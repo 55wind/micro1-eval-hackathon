@@ -1,0 +1,14 @@
+{
+ "pass": false,
+ "partial": 0.4,
+ "missed": [
+  "admin-ui",
+  "auth-svc"
+ ],
+ "extra": [
+  "billing",
+  "vpn-gw",
+  "web-3",
+  "web-5"
+ ]
+}

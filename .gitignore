@@ -1,0 +1,13 @@
+.env
+runs/
+__pycache__/
+*.pyc
+.venv/
+*.zip
+*.mp4
+.gstack/
+# micro1 kickoff materials are confidential (Hackathon Data): never commit
+private/
+# heavy tools, reinstalled by scripts/setup.sh
+lab/tools/node_modules/
+lab/tools/wabt/

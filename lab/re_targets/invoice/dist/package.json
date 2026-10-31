@@ -1,0 +1,6 @@
+{
+  "name": "@northwind/billing",
+  "version": "3.2.1",
+  "main": "nwsdk.min.js",
+  "license": "UNLICENSED"
+}

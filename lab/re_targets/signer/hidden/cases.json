@@ -1,0 +1,577 @@
+[
+ {
+  "bucket": "typical",
+  "request": {
+   "method": "GET",
+   "url": "https://api.ledgerly.example/v2/accounts",
+   "headers": {
+    "Content-Type": "application/json",
+    "X-Ledgerly-Device": "dev-0000",
+    "X-Ledgerly-Workspace": "ws-acme"
+   },
+   "timestamp": 1793349300000,
+   "key_id": "LK000000",
+   "secret": "s3cr3t-0-Zq"
+  },
+  "expected": {
+   "authorization": "LDG1-HMAC-SHA256 Credential=LK000000/20261030/ledgerly_request, SignedHeaders=content-type;host;x-ledgerly-device;x-ledgerly-workspace, Signature=6a3bde20541164cc02abb0de1c3a4ac48ad2050e5b1b8eac33f7a2586070b54d",
+   "x-ledgerly-date": "20261030T083500Z"
+  }
+ },
+ {
+  "bucket": "typical",
+  "request": {
+   "method": "GET",
+   "url": "https://api.ledgerly.example/v2/accounts/acc_91/entries?limit=50&cursor=abc",
+   "headers": {
+    "Content-Type": "application/json",
+    "X-Ledgerly-Device": "dev-0001",
+    "X-Ledgerly-Workspace": "ws-acme"
+   },
+   "timestamp": 1793352900123,
+   "key_id": "LK000001",
+   "secret": "s3cr3t-1-Zq"
+  },
+  "expected": {
+   "authorization": "LDG1-HMAC-SHA256 Credential=LK000001/20261030/ledgerly_request, SignedHeaders=content-type;host;x-ledgerly-device;x-ledgerly-workspace, Signature=d059a2d69503e649e72f346fd3cebd6eb70e4fea60aa3f1f186bf5fa698c1bb4",
+   "x-ledgerly-date": "20261030T093500Z"
+  }
+ },
+ {
+  "bucket": "typical",
+  "request": {
+   "method": "POST",
+   "url": "https://api.ledgerly.example/v2/changes",
+   "headers": {
+    "Content-Type": "application/json",
+    "X-Ledgerly-Device": "dev-0002",
+    "X-Ledgerly-Workspace": "ws-acme"
+   },
+   "timestamp": 1793356500246,
+   "key_id": "LK000002",
+   "secret": "s3cr3t-2-Zq",
+   "body": "{\"changes\":[]}"
+  },
+  "expected": {
+   "authorization": "LDG1-HMAC-SHA256 Credential=LK000002/20261030/ledgerly_request, SignedHeaders=content-type;host;x-ledgerly-device;x-ledgerly-workspace, Signature=cda1501e85a5b6fad59b70faf4ab054eff5becaac9b3ccd85ad43500d0299a4e",
+   "x-ledgerly-date": "20261030T103500Z"
+  }
+ },
+ {
+  "bucket": "typical",
+  "request": {
+   "method": "PUT",
+   "url": "https://api.ledgerly.example/v2/accounts/acc_91",
+   "headers": {
+    "Content-Type": "application/json",
+    "X-Ledgerly-Device": "dev-0003",
+    "X-Ledgerly-Workspace": "ws-acme"
+   },
+   "timestamp": 1793360100369,
+   "key_id": "LK000003",
+   "secret": "s3cr3t-3-Zq",
+   "body": "{\"name\":\"Ops\"}"
+  },
+  "expected": {
+   "authorization": "LDG1-HMAC-SHA256 Credential=LK000003/20261030/ledgerly_request, SignedHeaders=content-type;host;x-ledgerly-device;x-ledgerly-workspace, Signature=32fa1c5718a3248c888dcbaf2e09ed3f9ed822b7038feb358980e6a40a3e7e3e",
+   "x-ledgerly-date": "20261030T113500Z"
+  }
+ },
+ {
+  "bucket": "typical",
+  "request": {
+   "method": "DELETE",
+   "url": "https://api.ledgerly.example/v2/entries/e_77",
+   "headers": {
+    "Content-Type": "application/json",
+    "X-Ledgerly-Device": "dev-0004",
+    "X-Ledgerly-Workspace": "ws-acme"
+   },
+   "timestamp": 1793363700492,
+   "key_id": "LK000004",
+   "secret": "s3cr3t-4-Zq"
+  },
+  "expected": {
+   "authorization": "LDG1-HMAC-SHA256 Credential=LK000004/20261030/ledgerly_request, SignedHeaders=content-type;host;x-ledgerly-device;x-ledgerly-workspace, Signature=81d2e1d112ab8a320628f30c363fb60266431e9d66802cc49595e57a2c50a72e",
+   "x-ledgerly-date": "20261030T123500Z"
+  }
+ },
+ {
+  "bucket": "typical",
+  "request": {
+   "method": "POST",
+   "url": "https://api.ledgerly.example/v2/changes",
+   "headers": {
+    "Content-Type": "application/json",
+    "X-Ledgerly-Device": "dev-0005",
+    "X-Ledgerly-Workspace": "ws-acme"
+   },
+   "timestamp": 1793367300615,
+   "key_id": "LK000005",
+   "secret": "s3cr3t-5-Zq",
+   "body": "{\"changes\":[{\"id\":1,\"amount\":-1250}]}"
+  },
+  "expected": {
+   "authorization": "LDG1-HMAC-SHA256 Credential=LK000005/20261030/ledgerly_request, SignedHeaders=content-type;host;x-ledgerly-device;x-ledgerly-workspace, Signature=b22e8f40e23e82d8a09759775a7d6ef4de721fa43e58eb35d7e9d37c348a1a23",
+   "x-ledgerly-date": "20261030T133500Z"
+  }
+ },
+ {
+  "bucket": "typical",
+  "request": {
+   "method": "GET",
+   "url": "https://api.ledgerly.example/v2/reports/monthly?year=2026&month=10",
+   "headers": {
+    "Content-Type": "application/json",
+    "X-Ledgerly-Device": "dev-0006",
+    "X-Ledgerly-Workspace": "ws-acme"
+   },
+   "timestamp": 1793370900738,
+   "key_id": "LK000006",
+   "secret": "s3cr3t-6-Zq"
+  },
+  "expected": {
+   "authorization": "LDG1-HMAC-SHA256 Credential=LK000006/20261030/ledgerly_request, SignedHeaders=content-type;host;x-ledgerly-device;x-ledgerly-workspace, Signature=9ec88488cfc7dbd2ffcb743db95d4c68519d82328f65427aed761770de3db296",
+   "x-ledgerly-date": "20261030T143500Z"
+  }
+ },
+ {
+  "bucket": "typical",
+  "request": {
+   "method": "PATCH",
+   "url": "https://api.ledgerly.example/v2/settings",
+   "headers": {
+    "Content-Type": "application/json",
+    "X-Ledgerly-Device": "dev-0007",
+    "X-Ledgerly-Workspace": "ws-acme"
+   },
+   "timestamp": 1793374500861,
+   "key_id": "LK000007",
+   "secret": "s3cr3t-7-Zq",
+   "body": "{\"theme\":\"dark\"}"
+  },
+  "expected": {
+   "authorization": "LDG1-HMAC-SHA256 Credential=LK000007/20261030/ledgerly_request, SignedHeaders=content-type;host;x-ledgerly-device;x-ledgerly-workspace, Signature=63de93f02d5a7c1cca3c78c594a731ec0ca8bee37f1f45fa9f3411cdd31f1717",
+   "x-ledgerly-date": "20261030T153500Z"
+  }
+ },
+ {
+  "bucket": "repeated_keys",
+  "request": {
+   "method": "GET",
+   "url": "https://api.ledgerly.example/v2/entries?tag=zeta&tag=alpha&tag=mid",
+   "headers": {
+    "Content-Type": "application/json",
+    "X-Ledgerly-Device": "dev-0010",
+    "X-Ledgerly-Workspace": "ws-acme"
+   },
+   "timestamp": 1793385301230,
+   "key_id": "LK000010",
+   "secret": "s3cr3t-10-Zq"
+  },
+  "expected": {
+   "authorization": "LDG1-HMAC-SHA256 Credential=LK000010/20261030/ledgerly_request, SignedHeaders=content-type;host;x-ledgerly-device;x-ledgerly-workspace, Signature=9d8d869cd89914085f365a54f1199a2224abafb495b5a78bda83118c7266e60e",
+   "x-ledgerly-date": "20261030T183501Z"
+  }
+ },
+ {
+  "bucket": "repeated_keys",
+  "request": {
+   "method": "GET",
+   "url": "https://api.ledgerly.example/v2/entries?b=2&a=9&a=1&b=1",
+   "headers": {
+    "Content-Type": "application/json",
+    "X-Ledgerly-Device": "dev-0011",
+    "X-Ledgerly-Workspace": "ws-acme"
+   },
+   "timestamp": 1793388901353,
+   "key_id": "LK000011",
+   "secret": "s3cr3t-11-Zq"
+  },
+  "expected": {
+   "authorization": "LDG1-HMAC-SHA256 Credential=LK000011/20261030/ledgerly_request, SignedHeaders=content-type;host;x-ledgerly-device;x-ledgerly-workspace, Signature=3b0fa07675cf2a65b11558ed406b7a3b84c36ee73d06862353ad9c5981b59b26",
+   "x-ledgerly-date": "20261030T193501Z"
+  }
+ },
+ {
+  "bucket": "repeated_keys",
+  "request": {
+   "method": "GET",
+   "url": "https://api.ledgerly.example/v2/search?q=rent&q=car&page=1",
+   "headers": {
+    "Content-Type": "application/json",
+    "X-Ledgerly-Device": "dev-0012",
+    "X-Ledgerly-Workspace": "ws-acme"
+   },
+   "timestamp": 1793392501476,
+   "key_id": "LK000012",
+   "secret": "s3cr3t-12-Zq"
+  },
+  "expected": {
+   "authorization": "LDG1-HMAC-SHA256 Credential=LK000012/20261030/ledgerly_request, SignedHeaders=content-type;host;x-ledgerly-device;x-ledgerly-workspace, Signature=dbf9c970da6eeeb5815c55a6d4d72c6faeec17a66af75f4b02b1d6083aab2de5",
+   "x-ledgerly-date": "20261030T203501Z"
+  }
+ },
+ {
+  "bucket": "encoding",
+  "request": {
+   "method": "GET",
+   "url": "https://api.ledgerly.example/v2/search?q=it's+(not)+free!&sort=*",
+   "headers": {
+    "Content-Type": "application/json",
+    "X-Ledgerly-Device": "dev-0020",
+    "X-Ledgerly-Workspace": "ws-acme"
+   },
+   "timestamp": 1793421302460,
+   "key_id": "LK000020",
+   "secret": "s3cr3t-20-Zq"
+  },
+  "expected": {
+   "authorization": "LDG1-HMAC-SHA256 Credential=LK000020/20261031/ledgerly_request, SignedHeaders=content-type;host;x-ledgerly-device;x-ledgerly-workspace, Signature=a4bcab19d3af2e173ca97e80f72f0f43b4c940a91bdc296c1e81374f88cecc4c",
+   "x-ledgerly-date": "20261031T043502Z"
+  }
+ },
+ {
+  "bucket": "encoding",
+  "request": {
+   "method": "GET",
+   "url": "https://api.ledgerly.example/v2/search?q=caf%C3%A9+cr%C3%A8me&lang=fr",
+   "headers": {
+    "Content-Type": "application/json",
+    "X-Ledgerly-Device": "dev-0021",
+    "X-Ledgerly-Workspace": "ws-acme"
+   },
+   "timestamp": 1793424902583,
+   "key_id": "LK000021",
+   "secret": "s3cr3t-21-Zq"
+  },
+  "expected": {
+   "authorization": "LDG1-HMAC-SHA256 Credential=LK000021/20261031/ledgerly_request, SignedHeaders=content-type;host;x-ledgerly-device;x-ledgerly-workspace, Signature=26647dba1ffa9c5ce15efaf4b18ba330493d6da75ede1387e0a0bc3d1b083622",
+   "x-ledgerly-date": "20261031T053502Z"
+  }
+ },
+ {
+  "bucket": "encoding",
+  "request": {
+   "method": "GET",
+   "url": "https://api.ledgerly.example/v2/search?q=a%2Bb%3Dc&x=%7E~",
+   "headers": {
+    "Content-Type": "application/json",
+    "X-Ledgerly-Device": "dev-0022",
+    "X-Ledgerly-Workspace": "ws-acme"
+   },
+   "timestamp": 1793428502706,
+   "key_id": "LK000022",
+   "secret": "s3cr3t-22-Zq"
+  },
+  "expected": {
+   "authorization": "LDG1-HMAC-SHA256 Credential=LK000022/20261031/ledgerly_request, SignedHeaders=content-type;host;x-ledgerly-device;x-ledgerly-workspace, Signature=dd8a15a4bfff83a03919022f84ddaa26632ddf95fcfb18ffa0a749fd3c9fa55d",
+   "x-ledgerly-date": "20261031T063502Z"
+  }
+ },
+ {
+  "bucket": "astral_sort",
+  "request": {
+   "method": "GET",
+   "url": "https://api.ledgerly.example/v2/tags?%EF%BC%81bang=1&%F0%9F%98%80smile=2&zz=3",
+   "headers": {
+    "Content-Type": "application/json",
+    "X-Ledgerly-Device": "dev-0030",
+    "X-Ledgerly-Workspace": "ws-acme"
+   },
+   "timestamp": 1793457303690,
+   "key_id": "LK000030",
+   "secret": "s3cr3t-30-Zq"
+  },
+  "expected": {
+   "authorization": "LDG1-HMAC-SHA256 Credential=LK000030/20261031/ledgerly_request, SignedHeaders=content-type;host;x-ledgerly-device;x-ledgerly-workspace, Signature=202aa7ad941205272ff344ecb6c654877d5639fad6a717a0143aebdf3eb693d7",
+   "x-ledgerly-date": "20261031T143503Z"
+  }
+ },
+ {
+  "bucket": "astral_sort",
+  "request": {
+   "method": "GET",
+   "url": "https://api.ledgerly.example/v2/tags?%EF%BF%BDrepl=1&%F0%9F%91%8Dok=2",
+   "headers": {
+    "Content-Type": "application/json",
+    "X-Ledgerly-Device": "dev-0031",
+    "X-Ledgerly-Workspace": "ws-acme"
+   },
+   "timestamp": 1793460903813,
+   "key_id": "LK000031",
+   "secret": "s3cr3t-31-Zq"
+  },
+  "expected": {
+   "authorization": "LDG1-HMAC-SHA256 Credential=LK000031/20261031/ledgerly_request, SignedHeaders=content-type;host;x-ledgerly-device;x-ledgerly-workspace, Signature=21cd143cf366cac4007dc9810474cf7bbdea95b2906e702123c0d2fdc022391f",
+   "x-ledgerly-date": "20261031T153503Z"
+  }
+ },
+ {
+  "bucket": "empty_body",
+  "request": {
+   "method": "POST",
+   "url": "https://api.ledgerly.example/v2/ping",
+   "headers": {
+    "Content-Type": "application/json",
+    "X-Ledgerly-Device": "dev-0040",
+    "X-Ledgerly-Workspace": "ws-acme"
+   },
+   "timestamp": 1793493304920,
+   "key_id": "LK000040",
+   "secret": "s3cr3t-40-Zq",
+   "body": ""
+  },
+  "expected": {
+   "authorization": "LDG1-HMAC-SHA256 Credential=LK000040/20261101/ledgerly_request, SignedHeaders=content-type;host;x-ledgerly-device;x-ledgerly-workspace, Signature=28480ca3d1f4a14d616312933d8742503d8d607ad2b9962019962be797458e2a",
+   "x-ledgerly-date": "20261101T003504Z"
+  }
+ },
+ {
+  "bucket": "empty_body",
+  "request": {
+   "method": "PUT",
+   "url": "https://api.ledgerly.example/v2/accounts/acc_1",
+   "headers": {
+    "Content-Type": "application/json",
+    "X-Ledgerly-Device": "dev-0041",
+    "X-Ledgerly-Workspace": "ws-acme"
+   },
+   "timestamp": 1793496905043,
+   "key_id": "LK000041",
+   "secret": "s3cr3t-41-Zq",
+   "body": ""
+  },
+  "expected": {
+   "authorization": "LDG1-HMAC-SHA256 Credential=LK000041/20261101/ledgerly_request, SignedHeaders=content-type;host;x-ledgerly-device;x-ledgerly-workspace, Signature=4e47f31d399856c63da00aa4feada7835deb8399df3ad4904b59b36871504447",
+   "x-ledgerly-date": "20261101T013505Z"
+  }
+ },
+ {
+  "bucket": "headers",
+  "request": {
+   "method": "GET",
+   "url": "https://api.ledgerly.example/v2/accounts",
+   "headers": {
+    "content-type": "  application/json ",
+    "X-LEDGERLY-DEVICE": "dev-0050",
+    "x-ledgerly-workspace": "ws  acme\t team",
+    "User-Agent": "Ledgerly/4.7.2",
+    "Accept": "*/*"
+   },
+   "timestamp": 1793529306150,
+   "key_id": "LK000050",
+   "secret": "s3cr3t-50-Zq"
+  },
+  "expected": {
+   "authorization": "LDG1-HMAC-SHA256 Credential=LK000050/20261101/ledgerly_request, SignedHeaders=content-type;host;x-ledgerly-device;x-ledgerly-workspace, Signature=a901b066533e7c0f666531cf9668b444de635ea76b90d479c8891825ca4a58a1",
+   "x-ledgerly-date": "20261101T103506Z"
+  }
+ },
+ {
+  "bucket": "headers",
+  "request": {
+   "method": "GET",
+   "url": "https://api.ledgerly.example/v2/accounts",
+   "headers": {
+    "Content-Type": "application/json",
+    "Host": "API.Ledgerly.Example",
+    "X-Ledgerly-Device": "dev-51"
+   },
+   "timestamp": 1793532906273,
+   "key_id": "LK000051",
+   "secret": "s3cr3t-51-Zq"
+  },
+  "expected": {
+   "authorization": "LDG1-HMAC-SHA256 Credential=LK000051/20261101/ledgerly_request, SignedHeaders=content-type;host;x-ledgerly-device, Signature=cce7f10ed35efc2fc3de2a897c8fb3198c5ca0fadae5972f5f7e40f75e6ca7df",
+   "x-ledgerly-date": "20261101T113506Z"
+  }
+ },
+ {
+  "bucket": "headers",
+  "request": {
+   "method": "GET",
+   "url": "https://api.ledgerly.example/v2/accounts",
+   "headers": {
+    "Content-Type": "text/plain",
+    "content-type": "application/json; charset=utf-8",
+    "X-Ledgerly-Workspace": "w"
+   },
+   "timestamp": 1793536506396,
+   "key_id": "LK000052",
+   "secret": "s3cr3t-52-Zq"
+  },
+  "expected": {
+   "authorization": "LDG1-HMAC-SHA256 Credential=LK000052/20261101/ledgerly_request, SignedHeaders=content-type;host;x-ledgerly-workspace, Signature=afa1094f79a066b914d6e1d802ab139f1bceafed7f9397b05aef630cc8d43dae",
+   "x-ledgerly-date": "20261101T123506Z"
+  }
+ },
+ {
+  "bucket": "headers",
+  "request": {
+   "method": "GET",
+   "url": "https://api.ledgerly.example/v2/accounts",
+   "headers": {},
+   "timestamp": 1793540106519,
+   "key_id": "LK000053",
+   "secret": "s3cr3t-53-Zq"
+  },
+  "expected": {
+   "authorization": "LDG1-HMAC-SHA256 Credential=LK000053/20261101/ledgerly_request, SignedHeaders=host, Signature=e6e8723a78d9fd3865f6a1c8569700cf9ebf5d079d33d632e38127d4c75600b7",
+   "x-ledgerly-date": "20261101T133506Z"
+  }
+ },
+ {
+  "bucket": "url_norm",
+  "request": {
+   "method": "GET",
+   "url": "https://API.Ledgerly.Example:443/v2/./accounts/../entries/",
+   "headers": {
+    "Content-Type": "application/json",
+    "X-Ledgerly-Device": "dev-0060",
+    "X-Ledgerly-Workspace": "ws-acme"
+   },
+   "timestamp": 1793565307380,
+   "key_id": "LK000060",
+   "secret": "s3cr3t-60-Zq"
+  },
+  "expected": {
+   "authorization": "LDG1-HMAC-SHA256 Credential=LK000060/20261101/ledgerly_request, SignedHeaders=content-type;host;x-ledgerly-device;x-ledgerly-workspace, Signature=13c88714362a539296d799770de5a0d3b63f6f6a7868b4c1f8465e71e4cfda76",
+   "x-ledgerly-date": "20261101T203507Z"
+  }
+ },
+ {
+  "bucket": "url_norm",
+  "request": {
+   "method": "GET",
+   "url": "https://api.ledgerly.example:8443/v2/files/na%C3%AFve%20r%C3%A9sum%C3%A9.pdf",
+   "headers": {
+    "Content-Type": "application/json",
+    "X-Ledgerly-Device": "dev-0061",
+    "X-Ledgerly-Workspace": "ws-acme"
+   },
+   "timestamp": 1793568907503,
+   "key_id": "LK000061",
+   "secret": "s3cr3t-61-Zq"
+  },
+  "expected": {
+   "authorization": "LDG1-HMAC-SHA256 Credential=LK000061/20261101/ledgerly_request, SignedHeaders=content-type;host;x-ledgerly-device;x-ledgerly-workspace, Signature=567577a3e02fccf9c3ffac3540a93d972f0c7ffa7d86a15cd775a434dfccd60e",
+   "x-ledgerly-date": "20261101T213507Z"
+  }
+ },
+ {
+  "bucket": "url_norm",
+  "request": {
+   "method": "GET",
+   "url": "https://api.ledgerly.example/v2/files/report 2026 (final).pdf",
+   "headers": {
+    "Content-Type": "application/json",
+    "X-Ledgerly-Device": "dev-0062",
+    "X-Ledgerly-Workspace": "ws-acme"
+   },
+   "timestamp": 1793572507626,
+   "key_id": "LK000062",
+   "secret": "s3cr3t-62-Zq"
+  },
+  "expected": {
+   "authorization": "LDG1-HMAC-SHA256 Credential=LK000062/20261101/ledgerly_request, SignedHeaders=content-type;host;x-ledgerly-device;x-ledgerly-workspace, Signature=afff4078d932788df0a3ae80c9b1819a1529321eed23b3699766935d07061426",
+   "x-ledgerly-date": "20261101T223507Z"
+  }
+ },
+ {
+  "bucket": "url_norm",
+  "request": {
+   "method": "GET",
+   "url": "https://api.ledgerly.example/v2/users/%7Edana/../%7Esam",
+   "headers": {
+    "Content-Type": "application/json",
+    "X-Ledgerly-Device": "dev-0063",
+    "X-Ledgerly-Workspace": "ws-acme"
+   },
+   "timestamp": 1793576107749,
+   "key_id": "LK000063",
+   "secret": "s3cr3t-63-Zq"
+  },
+  "expected": {
+   "authorization": "LDG1-HMAC-SHA256 Credential=LK000063/20261101/ledgerly_request, SignedHeaders=content-type;host;x-ledgerly-device;x-ledgerly-workspace, Signature=5bdc38bf93ced6695412e1a40ee23f3734b24f0ea4c7e63fd6a3a447468930a5",
+   "x-ledgerly-date": "20261101T233507Z"
+  }
+ },
+ {
+  "bucket": "method_case",
+  "request": {
+   "method": "post",
+   "url": "https://api.ledgerly.example/v2/changes",
+   "headers": {
+    "Content-Type": "application/json",
+    "X-Ledgerly-Device": "dev-0070",
+    "X-Ledgerly-Workspace": "ws-acme"
+   },
+   "timestamp": 1793601308610,
+   "key_id": "LK000070",
+   "secret": "s3cr3t-70-Zq",
+   "body": "{\"changes\":[]}"
+  },
+  "expected": {
+   "authorization": "LDG1-HMAC-SHA256 Credential=LK000070/20261102/ledgerly_request, SignedHeaders=content-type;host;x-ledgerly-device;x-ledgerly-workspace, Signature=aca6adc96857e0d1fd4559adcc05d1ca16b998e0afa6cf39435ca933c278a648",
+   "x-ledgerly-date": "20261102T063508Z"
+  }
+ },
+ {
+  "bucket": "no_path",
+  "request": {
+   "method": "GET",
+   "url": "https://api.ledgerly.example",
+   "headers": {
+    "Content-Type": "application/json",
+    "X-Ledgerly-Device": "dev-0071",
+    "X-Ledgerly-Workspace": "ws-acme"
+   },
+   "timestamp": 1793604908733,
+   "key_id": "LK000071",
+   "secret": "s3cr3t-71-Zq"
+  },
+  "expected": {
+   "authorization": "LDG1-HMAC-SHA256 Credential=LK000071/20261102/ledgerly_request, SignedHeaders=content-type;host;x-ledgerly-device;x-ledgerly-workspace, Signature=a7ecd5df0fee8d3d43783e4e79f517f7ffe6e55af8f7a7a73fd55b3a29738158",
+   "x-ledgerly-date": "20261102T073508Z"
+  }
+ },
+ {
+  "bucket": "blank_query_values",
+  "request": {
+   "method": "GET",
+   "url": "https://api.ledgerly.example/v2/entries?flag&x=&y=1",
+   "headers": {
+    "Content-Type": "application/json",
+    "X-Ledgerly-Device": "dev-0072",
+    "X-Ledgerly-Workspace": "ws-acme"
+   },
+   "timestamp": 1793608508856,
+   "key_id": "LK000072",
+   "secret": "s3cr3t-72-Zq"
+  },
+  "expected": {
+   "authorization": "LDG1-HMAC-SHA256 Credential=LK000072/20261102/ledgerly_request, SignedHeaders=content-type;host;x-ledgerly-device;x-ledgerly-workspace, Signature=8baefb7577ab39a737ef3437967129168e61e9adc170caf16e7a105267b808dd",
+   "x-ledgerly-date": "20261102T083508Z"
+  }
+ },
+ {
+  "bucket": "day_boundary",
+  "request": {
+   "method": "GET",
+   "url": "https://api.ledgerly.example/v2/accounts",
+   "headers": {
+    "Content-Type": "application/json",
+    "X-Ledgerly-Device": "dev-0073",
+    "X-Ledgerly-Workspace": "ws-acme"
+   },
+   "timestamp": 1793404799999,
+   "key_id": "LK000073",
+   "secret": "s3cr3t-73-Zq"
+  },
+  "expected": {
+   "authorization": "LDG1-HMAC-SHA256 Credential=LK000073/20261030/ledgerly_request, SignedHeaders=content-type;host;x-ledgerly-device;x-ledgerly-workspace, Signature=87e6a66b6b455c7924d5283e3572fbbde3a4ab0be73c634946647678a5854b47",
+   "x-ledgerly-date": "20261030T235959Z"
+  }
+ }
+]

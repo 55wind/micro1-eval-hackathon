@@ -1,0 +1,10 @@
+{
+ "model": "codex-cli:gpt-6-sol",
+ "effort": "high",
+ "task": "T05",
+ "trial": 2,
+ "control": false,
+ "date": "2026-10-31",
+ "seconds": 87,
+ "reply": "{\"hosts\":[\"bastion\",\"api-1\",\"web-1\",\"pg-replica\",\"s3-gw\",\"ad-dc\"]}"
+}

@@ -1,0 +1,5059 @@
+[
+ {
+  "id": "r000",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "3DCDQ"
+   },
+   {
+    "kind": "line_count",
+    "v": 2
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r001",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "AYB92G"
+   },
+   {
+    "kind": "line_count",
+    "v": 1
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 500
+  },
+  "stop": false
+ },
+ {
+  "id": "r002",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "06-15"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 500
+  },
+  "stop": false
+ },
+ {
+  "id": "r003",
+  "when": [
+   {
+    "kind": "min_subtotal",
+    "v": 20000
+   },
+   {
+    "kind": "sku_prefix",
+    "v": "KLH-"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 495
+  },
+  "stop": false
+ },
+ {
+  "id": "r004",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "WRF"
+   },
+   {
+    "kind": "min_subtotal",
+    "v": 20000
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 2500
+  },
+  "stop": false
+ },
+ {
+  "id": "r005",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "UWZ-"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r006",
+  "when": [
+   {
+    "kind": "min_subtotal",
+    "v": 50000
+   },
+   {
+    "kind": "id_suffix",
+    "v": "UR"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 50
+  },
+  "stop": false
+ },
+ {
+  "id": "r007",
+  "when": [
+   {
+    "kind": "weekday",
+    "v": 2
+   },
+   {
+    "kind": "id_suffix",
+    "v": "NSY"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 500
+  },
+  "stop": false
+ },
+ {
+  "id": "r008",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "06-04"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 199
+  },
+  "stop": false
+ },
+ {
+  "id": "r009",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "06-25"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 495
+  },
+  "stop": false
+ },
+ {
+  "id": "r010",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "NX"
+   },
+   {
+    "kind": "tier",
+    "v": "platinum"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 2500
+  },
+  "stop": false
+ },
+ {
+  "id": "r011",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "LF8LE"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 299
+  },
+  "stop": false
+ },
+ {
+  "id": "r013",
+  "when": [
+   {
+    "kind": "min_subtotal",
+    "v": 50000
+   },
+   {
+    "kind": "coupon",
+    "v": "WLC79S57"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r014",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "NC3CA7EK"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r017",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "WAF-"
+   },
+   {
+    "kind": "line_count",
+    "v": 1
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 495
+  },
+  "stop": false
+ },
+ {
+  "id": "r018",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "RJ"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 495
+  },
+  "stop": false
+ },
+ {
+  "id": "r019",
+  "when": [
+   {
+    "kind": "weekday",
+    "v": 4
+   },
+   {
+    "kind": "coupon",
+    "v": "CWVCLLZ"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 495
+  },
+  "stop": false
+ },
+ {
+  "id": "r020",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "LEUK8"
+   },
+   {
+    "kind": "min_subtotal",
+    "v": 250000
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r021",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "NYQ-"
+   },
+   {
+    "kind": "tier",
+    "v": "platinum"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 300
+  },
+  "stop": false
+ },
+ {
+  "id": "r022",
+  "when": [
+   {
+    "kind": "min_qty",
+    "v": 30
+   },
+   {
+    "kind": "id_suffix",
+    "v": "LRY"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 300
+  },
+  "stop": false
+ },
+ {
+  "id": "r023",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "XLD3WY"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 299
+  },
+  "stop": false
+ },
+ {
+  "id": "r024",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "CRKUPCX"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 299
+  },
+  "stop": false
+ },
+ {
+  "id": "r025",
+  "when": [
+   {
+    "kind": "country",
+    "v": [
+     "NO",
+     "BR"
+    ]
+   },
+   {
+    "kind": "monthday",
+    "v": "08-08"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 150
+  },
+  "stop": false
+ },
+ {
+  "id": "r027",
+  "when": [
+   {
+    "kind": "tier",
+    "v": "gold"
+   },
+   {
+    "kind": "coupon",
+    "v": "VYMDQDJX"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 1499
+  },
+  "stop": false
+ },
+ {
+  "id": "r028",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "PHL-"
+   },
+   {
+    "kind": "tier",
+    "v": "gold"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 50
+  },
+  "stop": false
+ },
+ {
+  "id": "r029",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "BRM-"
+   },
+   {
+    "kind": "min_qty",
+    "v": 10
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 150
+  },
+  "stop": false
+ },
+ {
+  "id": "r030",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "ZFWL5"
+   },
+   {
+    "kind": "weekday",
+    "v": 5
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 1499
+  },
+  "stop": false
+ },
+ {
+  "id": "r031",
+  "when": [
+   {
+    "kind": "tier",
+    "v": "silver"
+   },
+   {
+    "kind": "sku_prefix",
+    "v": "ZPP-"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 299
+  },
+  "stop": false
+ },
+ {
+  "id": "r032",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "FEP-"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 500
+  },
+  "stop": false
+ },
+ {
+  "id": "r033",
+  "when": [
+   {
+    "kind": "min_subtotal",
+    "v": 250000
+   },
+   {
+    "kind": "monthday",
+    "v": "05-10"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r034",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "UNS-"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 495
+  },
+  "stop": false
+ },
+ {
+  "id": "r035",
+  "when": [
+   {
+    "kind": "country",
+    "v": [
+     "NZ"
+    ]
+   },
+   {
+    "kind": "id_suffix",
+    "v": "ZX"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 50
+  },
+  "stop": false
+ },
+ {
+  "id": "r036",
+  "when": [
+   {
+    "kind": "country",
+    "v": [
+     "SE",
+     "BR",
+     "JP"
+    ]
+   },
+   {
+    "kind": "monthday",
+    "v": "03-09"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 500
+  },
+  "stop": false
+ },
+ {
+  "id": "r037",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "3SM2H7"
+   },
+   {
+    "kind": "min_qty",
+    "v": 20
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r038",
+  "when": [
+   {
+    "kind": "line_count",
+    "v": 2
+   },
+   {
+    "kind": "coupon",
+    "v": "GNNB38E7"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 495
+  },
+  "stop": false
+ },
+ {
+  "id": "r040",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "LTT-"
+   },
+   {
+    "kind": "weekday",
+    "v": 5
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r041",
+  "when": [
+   {
+    "kind": "weekday",
+    "v": 2
+   },
+   {
+    "kind": "coupon",
+    "v": "Y34TRYL"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r042",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "GQL"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r043",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "EJS"
+   },
+   {
+    "kind": "line_count",
+    "v": 1
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 500
+  },
+  "stop": false
+ },
+ {
+  "id": "r044",
+  "when": [
+   {
+    "kind": "tier",
+    "v": "platinum"
+   },
+   {
+    "kind": "coupon",
+    "v": "FTAMGY"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r045",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "09-18"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r046",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "LXL5FAYU"
+   },
+   {
+    "kind": "line_count",
+    "v": 1
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 550
+  },
+  "stop": false
+ },
+ {
+  "id": "r047",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "RWG"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 300
+  },
+  "stop": false
+ },
+ {
+  "id": "r048",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "03-08"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 500
+  },
+  "stop": false
+ },
+ {
+  "id": "r049",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "SYD"
+   },
+   {
+    "kind": "min_subtotal",
+    "v": 100000
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r050",
+  "when": [
+   {
+    "kind": "min_qty",
+    "v": 30
+   },
+   {
+    "kind": "id_suffix",
+    "v": "KP"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 50
+  },
+  "stop": false
+ },
+ {
+  "id": "r051",
+  "when": [
+   {
+    "kind": "min_qty",
+    "v": 30
+   },
+   {
+    "kind": "monthday",
+    "v": "09-03"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 299
+  },
+  "stop": false
+ },
+ {
+  "id": "r052",
+  "when": [
+   {
+    "kind": "line_count",
+    "v": 2
+   },
+   {
+    "kind": "sku_prefix",
+    "v": "XPK-"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r053",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "JF"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r054",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "M2GKKUKL"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 50
+  },
+  "stop": false
+ },
+ {
+  "id": "r055",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "JD"
+   },
+   {
+    "kind": "country",
+    "v": [
+     "NO",
+     "KR",
+     "BR"
+    ]
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 495
+  },
+  "stop": false
+ },
+ {
+  "id": "r056",
+  "when": [
+   {
+    "kind": "weekday",
+    "v": 1
+   },
+   {
+    "kind": "sku_prefix",
+    "v": "LEJ-"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 150
+  },
+  "stop": false
+ },
+ {
+  "id": "r057",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "XP"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 1500
+  },
+  "stop": false
+ },
+ {
+  "id": "r058",
+  "when": [
+   {
+    "kind": "tier",
+    "v": "silver"
+   },
+   {
+    "kind": "coupon",
+    "v": "TSDP8QKN"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r059",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "E9J5JR"
+   },
+   {
+    "kind": "min_qty",
+    "v": 30
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 150
+  },
+  "stop": false
+ },
+ {
+  "id": "r060",
+  "when": [
+   {
+    "kind": "min_qty",
+    "v": 10
+   },
+   {
+    "kind": "monthday",
+    "v": "11-19"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 1499
+  },
+  "stop": false
+ },
+ {
+  "id": "r061",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "YBQ-"
+   },
+   {
+    "kind": "weekday",
+    "v": 4
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r062",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "EH"
+   },
+   {
+    "kind": "tier",
+    "v": "silver"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 500
+  },
+  "stop": false
+ },
+ {
+  "id": "r063",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "WBJ-"
+   },
+   {
+    "kind": "min_qty",
+    "v": 10
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 1499
+  },
+  "stop": false
+ },
+ {
+  "id": "r064",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "03-27"
+   },
+   {
+    "kind": "min_subtotal",
+    "v": 250000
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 495
+  },
+  "stop": false
+ },
+ {
+  "id": "r065",
+  "when": [
+   {
+    "kind": "min_qty",
+    "v": 10
+   },
+   {
+    "kind": "id_suffix",
+    "v": "XN"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 1499
+  },
+  "stop": false
+ },
+ {
+  "id": "r066",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "D4V5MJD"
+   },
+   {
+    "kind": "weekday",
+    "v": 1
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r067",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "QAREFGF"
+   },
+   {
+    "kind": "min_subtotal",
+    "v": 50000
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 50
+  },
+  "stop": false
+ },
+ {
+  "id": "r068",
+  "when": [
+   {
+    "kind": "tier",
+    "v": "silver"
+   },
+   {
+    "kind": "coupon",
+    "v": "MKDXV5"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r069",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "08-24"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 50
+  },
+  "stop": false
+ },
+ {
+  "id": "r070",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "DD"
+   },
+   {
+    "kind": "weekday",
+    "v": 2
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 1499
+  },
+  "stop": false
+ },
+ {
+  "id": "r071",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "QM"
+   },
+   {
+    "kind": "weekday",
+    "v": 0
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r073",
+  "when": [
+   {
+    "kind": "line_count",
+    "v": 3
+   },
+   {
+    "kind": "id_suffix",
+    "v": "ZLP"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 299
+  },
+  "stop": false
+ },
+ {
+  "id": "r074",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "F4SUH"
+   },
+   {
+    "kind": "min_qty",
+    "v": 30
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 50
+  },
+  "stop": false
+ },
+ {
+  "id": "r075",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "9BQJC"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r077",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "TTC-"
+   },
+   {
+    "kind": "line_count",
+    "v": 4
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r078",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "UQ"
+   },
+   {
+    "kind": "min_subtotal",
+    "v": 20000
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 1500
+  },
+  "stop": false
+ },
+ {
+  "id": "r079",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "09-09"
+   },
+   {
+    "kind": "min_subtotal",
+    "v": 250000
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r080",
+  "when": [
+   {
+    "kind": "tier",
+    "v": "platinum"
+   },
+   {
+    "kind": "id_suffix",
+    "v": "EQ"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 299
+  },
+  "stop": false
+ },
+ {
+  "id": "r081",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "EHN-"
+   },
+   {
+    "kind": "tier",
+    "v": "platinum"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r082",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "02-22"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 550
+  },
+  "stop": false
+ },
+ {
+  "id": "r083",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "NJA-"
+   },
+   {
+    "kind": "weekday",
+    "v": 0
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 150
+  },
+  "stop": false
+ },
+ {
+  "id": "r084",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "08-13"
+   },
+   {
+    "kind": "min_subtotal",
+    "v": 20000
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r085",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "L7MNQT"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 299
+  },
+  "stop": false
+ },
+ {
+  "id": "r086",
+  "when": [
+   {
+    "kind": "line_count",
+    "v": 1
+   },
+   {
+    "kind": "sku_prefix",
+    "v": "SRL-"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r087",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "QVH"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 50
+  },
+  "stop": false
+ },
+ {
+  "id": "r088",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "N829LP"
+   },
+   {
+    "kind": "tier",
+    "v": "silver"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 300
+  },
+  "stop": false
+ },
+ {
+  "id": "r089",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "QK"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r090",
+  "when": [
+   {
+    "kind": "min_qty",
+    "v": 20
+   },
+   {
+    "kind": "monthday",
+    "v": "07-21"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 50
+  },
+  "stop": false
+ },
+ {
+  "id": "r091",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "VUYL8SN"
+   },
+   {
+    "kind": "min_subtotal",
+    "v": 100000
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 1499
+  },
+  "stop": false
+ },
+ {
+  "id": "r092",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "06-17"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r093",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "JCC-"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 300
+  },
+  "stop": false
+ },
+ {
+  "id": "r094",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "YQY"
+   },
+   {
+    "kind": "min_subtotal",
+    "v": 100000
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 500
+  },
+  "stop": false
+ },
+ {
+  "id": "r095",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "KKA-"
+   },
+   {
+    "kind": "weekday",
+    "v": 1
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 299
+  },
+  "stop": false
+ },
+ {
+  "id": "r096",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "GEN"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 495
+  },
+  "stop": false
+ },
+ {
+  "id": "r097",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "03-23"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r098",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "PSK-"
+   },
+   {
+    "kind": "line_count",
+    "v": 3
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r099",
+  "when": [
+   {
+    "kind": "weekday",
+    "v": 6
+   },
+   {
+    "kind": "coupon",
+    "v": "L4EB3G"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 199
+  },
+  "stop": false
+ },
+ {
+  "id": "r100",
+  "when": [
+   {
+    "kind": "tier",
+    "v": "silver"
+   },
+   {
+    "kind": "coupon",
+    "v": "798KN"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 550
+  },
+  "stop": false
+ },
+ {
+  "id": "r101",
+  "when": [
+   {
+    "kind": "tier",
+    "v": "silver"
+   },
+   {
+    "kind": "monthday",
+    "v": "05-14"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r102",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "YGZ-"
+   },
+   {
+    "kind": "min_qty",
+    "v": 50
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r103",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "ZMA"
+   },
+   {
+    "kind": "tier",
+    "v": "gold"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 50
+  },
+  "stop": false
+ },
+ {
+  "id": "r104",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "YRW"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r105",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "VBH-"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 500
+  },
+  "stop": false
+ },
+ {
+  "id": "r106",
+  "when": [
+   {
+    "kind": "line_count",
+    "v": 4
+   },
+   {
+    "kind": "id_suffix",
+    "v": "AE"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 299
+  },
+  "stop": false
+ },
+ {
+  "id": "r107",
+  "when": [
+   {
+    "kind": "min_subtotal",
+    "v": 50000
+   },
+   {
+    "kind": "id_suffix",
+    "v": "NEB"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 300
+  },
+  "stop": false
+ },
+ {
+  "id": "r108",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "RAQ-"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 50
+  },
+  "stop": false
+ },
+ {
+  "id": "r109",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "JYT9QJC"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r110",
+  "when": [
+   {
+    "kind": "tier",
+    "v": "platinum"
+   },
+   {
+    "kind": "sku_prefix",
+    "v": "UZB-"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 50
+  },
+  "stop": false
+ },
+ {
+  "id": "r111",
+  "when": [
+   {
+    "kind": "tier",
+    "v": "platinum"
+   },
+   {
+    "kind": "sku_prefix",
+    "v": "ARN-"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 150
+  },
+  "stop": false
+ },
+ {
+  "id": "r112",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "TJGTC"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 150
+  },
+  "stop": false
+ },
+ {
+  "id": "r113",
+  "when": [
+   {
+    "kind": "tier",
+    "v": "gold"
+   },
+   {
+    "kind": "id_suffix",
+    "v": "ZXN"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r114",
+  "when": [
+   {
+    "kind": "weekday",
+    "v": 0
+   },
+   {
+    "kind": "coupon",
+    "v": "7JKJTF88"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 1499
+  },
+  "stop": false
+ },
+ {
+  "id": "r115",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "HW3FXEF"
+   },
+   {
+    "kind": "min_qty",
+    "v": 30
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 495
+  },
+  "stop": false
+ },
+ {
+  "id": "r116",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "03-28"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 300
+  },
+  "stop": false
+ },
+ {
+  "id": "r117",
+  "when": [
+   {
+    "kind": "country",
+    "v": [
+     "US",
+     "NL"
+    ]
+   },
+   {
+    "kind": "coupon",
+    "v": "JJ7BUG2X"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 199
+  },
+  "stop": false
+ },
+ {
+  "id": "r118",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "VVM"
+   },
+   {
+    "kind": "min_qty",
+    "v": 50
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 500
+  },
+  "stop": false
+ },
+ {
+  "id": "r119",
+  "when": [
+   {
+    "kind": "country",
+    "v": [
+     "MX"
+    ]
+   },
+   {
+    "kind": "monthday",
+    "v": "07-04"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 299
+  },
+  "stop": false
+ },
+ {
+  "id": "r120",
+  "when": [
+   {
+    "kind": "tier",
+    "v": "silver"
+   },
+   {
+    "kind": "sku_prefix",
+    "v": "ADX-"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 500
+  },
+  "stop": false
+ },
+ {
+  "id": "r121",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "06-19"
+   },
+   {
+    "kind": "min_subtotal",
+    "v": 50000
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r122",
+  "when": [
+   {
+    "kind": "tier",
+    "v": "platinum"
+   },
+   {
+    "kind": "monthday",
+    "v": "09-05"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 299
+  },
+  "stop": false
+ },
+ {
+  "id": "r123",
+  "when": [
+   {
+    "kind": "line_count",
+    "v": 1
+   },
+   {
+    "kind": "monthday",
+    "v": "12-06"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r124",
+  "when": [
+   {
+    "kind": "line_count",
+    "v": 1
+   },
+   {
+    "kind": "sku_prefix",
+    "v": "PWQ-"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 300
+  },
+  "stop": false
+ },
+ {
+  "id": "r125",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "WUW-"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 500
+  },
+  "stop": false
+ },
+ {
+  "id": "r126",
+  "when": [
+   {
+    "kind": "country",
+    "v": [
+     "KR",
+     "MX",
+     "FR"
+    ]
+   },
+   {
+    "kind": "coupon",
+    "v": "7RMLU"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r127",
+  "when": [
+   {
+    "kind": "tier",
+    "v": "gold"
+   },
+   {
+    "kind": "monthday",
+    "v": "09-04"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r128",
+  "when": [
+   {
+    "kind": "country",
+    "v": [
+     "CA",
+     "NL"
+    ]
+   },
+   {
+    "kind": "id_suffix",
+    "v": "KWB"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r129",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "DDKQZ"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 2500
+  },
+  "stop": false
+ },
+ {
+  "id": "r130",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "GB"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 150
+  },
+  "stop": false
+ },
+ {
+  "id": "r131",
+  "when": [
+   {
+    "kind": "tier",
+    "v": "silver"
+   },
+   {
+    "kind": "monthday",
+    "v": "07-31"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r132",
+  "when": [
+   {
+    "kind": "min_subtotal",
+    "v": 50000
+   },
+   {
+    "kind": "coupon",
+    "v": "PRKWA"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r133",
+  "when": [
+   {
+    "kind": "min_subtotal",
+    "v": 250000
+   },
+   {
+    "kind": "monthday",
+    "v": "04-29"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r134",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "UN"
+   },
+   {
+    "kind": "weekday",
+    "v": 5
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 500
+  },
+  "stop": false
+ },
+ {
+  "id": "r135",
+  "when": [
+   {
+    "kind": "min_qty",
+    "v": 30
+   },
+   {
+    "kind": "id_suffix",
+    "v": "YN"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 500
+  },
+  "stop": false
+ },
+ {
+  "id": "r136",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "09-11"
+   },
+   {
+    "kind": "min_qty",
+    "v": 20
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 2500
+  },
+  "stop": false
+ },
+ {
+  "id": "r137",
+  "when": [
+   {
+    "kind": "min_subtotal",
+    "v": 50000
+   },
+   {
+    "kind": "monthday",
+    "v": "04-12"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r138",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "JN"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r139",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "FYVJRL"
+   },
+   {
+    "kind": "min_qty",
+    "v": 30
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 500
+  },
+  "stop": false
+ },
+ {
+  "id": "r140",
+  "when": [
+   {
+    "kind": "min_subtotal",
+    "v": 250000
+   },
+   {
+    "kind": "monthday",
+    "v": "11-29"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 2500
+  },
+  "stop": false
+ },
+ {
+  "id": "r141",
+  "when": [
+   {
+    "kind": "min_subtotal",
+    "v": 100000
+   },
+   {
+    "kind": "monthday",
+    "v": "09-16"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r142",
+  "when": [
+   {
+    "kind": "min_subtotal",
+    "v": 20000
+   },
+   {
+    "kind": "monthday",
+    "v": "02-09"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 299
+  },
+  "stop": false
+ },
+ {
+  "id": "r143",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "HRPHF"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r144",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "DN5LD2U"
+   },
+   {
+    "kind": "country",
+    "v": [
+     "LI",
+     "BR",
+     "KR"
+    ]
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 199
+  },
+  "stop": false
+ },
+ {
+  "id": "r145",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "12-29"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r146",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "TR"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r147",
+  "when": [
+   {
+    "kind": "country",
+    "v": [
+     "SE",
+     "GB"
+    ]
+   },
+   {
+    "kind": "monthday",
+    "v": "05-16"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 50
+  },
+  "stop": false
+ },
+ {
+  "id": "r148",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "06-09"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 50
+  },
+  "stop": false
+ },
+ {
+  "id": "r149",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "MQL-"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 199
+  },
+  "stop": false
+ },
+ {
+  "id": "r150",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "EZ"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 495
+  },
+  "stop": false
+ },
+ {
+  "id": "r152",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "PXG-"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 299
+  },
+  "stop": false
+ },
+ {
+  "id": "r153",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "KZ"
+   },
+   {
+    "kind": "country",
+    "v": [
+     "GB",
+     "AU",
+     "SE"
+    ]
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 1500
+  },
+  "stop": false
+ },
+ {
+  "id": "r154",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "07-01"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 150
+  },
+  "stop": false
+ },
+ {
+  "id": "r155",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "KAH"
+   },
+   {
+    "kind": "min_qty",
+    "v": 50
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 299
+  },
+  "stop": false
+ },
+ {
+  "id": "r156",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "09-22"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 495
+  },
+  "stop": false
+ },
+ {
+  "id": "r157",
+  "when": [
+   {
+    "kind": "min_subtotal",
+    "v": 250000
+   },
+   {
+    "kind": "coupon",
+    "v": "CHZJM"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 495
+  },
+  "stop": false
+ },
+ {
+  "id": "r158",
+  "when": [
+   {
+    "kind": "min_subtotal",
+    "v": 50000
+   },
+   {
+    "kind": "coupon",
+    "v": "56A4W"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 199
+  },
+  "stop": false
+ },
+ {
+  "id": "r159",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "07-18"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 495
+  },
+  "stop": false
+ },
+ {
+  "id": "r160",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "JGC-"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r161",
+  "when": [
+   {
+    "kind": "country",
+    "v": [
+     "SE",
+     "CH"
+    ]
+   },
+   {
+    "kind": "monthday",
+    "v": "08-01"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 299
+  },
+  "stop": false
+ },
+ {
+  "id": "r162",
+  "when": [
+   {
+    "kind": "min_subtotal",
+    "v": 20000
+   },
+   {
+    "kind": "coupon",
+    "v": "WTC2YJX"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 300
+  },
+  "stop": false
+ },
+ {
+  "id": "r163",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "LJ5ZE"
+   },
+   {
+    "kind": "weekday",
+    "v": 6
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r164",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "GKE"
+   },
+   {
+    "kind": "weekday",
+    "v": 2
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 550
+  },
+  "stop": false
+ },
+ {
+  "id": "r165",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "PXQNX6M"
+   },
+   {
+    "kind": "country",
+    "v": [
+     "GB"
+    ]
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r166",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "06-11"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r167",
+  "when": [
+   {
+    "kind": "country",
+    "v": [
+     "MX",
+     "NL",
+     "GB"
+    ]
+   },
+   {
+    "kind": "coupon",
+    "v": "8A4EGTK"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 500
+  },
+  "stop": false
+ },
+ {
+  "id": "r168",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "YPD-"
+   },
+   {
+    "kind": "tier",
+    "v": "silver"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r169",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "RZV"
+   },
+   {
+    "kind": "line_count",
+    "v": 1
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 299
+  },
+  "stop": false
+ },
+ {
+  "id": "r170",
+  "when": [
+   {
+    "kind": "tier",
+    "v": "gold"
+   },
+   {
+    "kind": "sku_prefix",
+    "v": "EDE-"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 2500
+  },
+  "stop": false
+ },
+ {
+  "id": "r171",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "TKS3DXSJ"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 1499
+  },
+  "stop": false
+ },
+ {
+  "id": "r172",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "UW"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 199
+  },
+  "stop": false
+ },
+ {
+  "id": "r173",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "TL"
+   },
+   {
+    "kind": "weekday",
+    "v": 0
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 495
+  },
+  "stop": false
+ },
+ {
+  "id": "r174",
+  "when": [
+   {
+    "kind": "line_count",
+    "v": 1
+   },
+   {
+    "kind": "id_suffix",
+    "v": "HAD"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 495
+  },
+  "stop": false
+ },
+ {
+  "id": "r175",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "DLU-"
+   },
+   {
+    "kind": "tier",
+    "v": "platinum"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 150
+  },
+  "stop": false
+ },
+ {
+  "id": "r176",
+  "when": [
+   {
+    "kind": "min_qty",
+    "v": 10
+   },
+   {
+    "kind": "coupon",
+    "v": "668KT8C5"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r177",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "04-13"
+   },
+   {
+    "kind": "country",
+    "v": [
+     "BR",
+     "CH",
+     "AU"
+    ]
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 199
+  },
+  "stop": false
+ },
+ {
+  "id": "r178",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "02-11"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 50
+  },
+  "stop": false
+ },
+ {
+  "id": "r179",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "02-17"
+   },
+   {
+    "kind": "country",
+    "v": [
+     "CH",
+     "NO",
+     "BR"
+    ]
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r180",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "08-02"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 1499
+  },
+  "stop": false
+ },
+ {
+  "id": "r181",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "V6NYW"
+   },
+   {
+    "kind": "min_subtotal",
+    "v": 250000
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 50
+  },
+  "stop": false
+ },
+ {
+  "id": "r182",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "TGUU59"
+   },
+   {
+    "kind": "country",
+    "v": [
+     "AU"
+    ]
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 500
+  },
+  "stop": false
+ },
+ {
+  "id": "r183",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "BR84CB"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 1500
+  },
+  "stop": false
+ },
+ {
+  "id": "r184",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "08-29"
+   },
+   {
+    "kind": "min_subtotal",
+    "v": 50000
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r185",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "C5PNU26E"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r186",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "DPP-"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r187",
+  "when": [
+   {
+    "kind": "line_count",
+    "v": 2
+   },
+   {
+    "kind": "sku_prefix",
+    "v": "EGS-"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r188",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "J6AM765B"
+   },
+   {
+    "kind": "country",
+    "v": [
+     "GB",
+     "CA"
+    ]
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r189",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "43JAXH"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 300
+  },
+  "stop": false
+ },
+ {
+  "id": "r190",
+  "when": [
+   {
+    "kind": "min_subtotal",
+    "v": 20000
+   },
+   {
+    "kind": "coupon",
+    "v": "42T9KUW"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 1500
+  },
+  "stop": false
+ },
+ {
+  "id": "r191",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "VLA"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 1499
+  },
+  "stop": false
+ },
+ {
+  "id": "r192",
+  "when": [
+   {
+    "kind": "line_count",
+    "v": 1
+   },
+   {
+    "kind": "coupon",
+    "v": "SE5CB"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 500
+  },
+  "stop": false
+ },
+ {
+  "id": "r193",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "TK"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r194",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "ZQ"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 50
+  },
+  "stop": false
+ },
+ {
+  "id": "r195",
+  "when": [
+   {
+    "kind": "tier",
+    "v": "silver"
+   },
+   {
+    "kind": "monthday",
+    "v": "09-01"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r196",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "07-06"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r197",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "QNJ"
+   },
+   {
+    "kind": "country",
+    "v": [
+     "CA"
+    ]
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 299
+  },
+  "stop": false
+ },
+ {
+  "id": "r198",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "03-29"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 50
+  },
+  "stop": false
+ },
+ {
+  "id": "r199",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "DQTY2HG"
+   },
+   {
+    "kind": "country",
+    "v": [
+     "GB",
+     "LI"
+    ]
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 500
+  },
+  "stop": false
+ },
+ {
+  "id": "r200",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "UWNGHN2T"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 550
+  },
+  "stop": false
+ },
+ {
+  "id": "r201",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "JCQ-"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 50
+  },
+  "stop": false
+ },
+ {
+  "id": "r202",
+  "when": [
+   {
+    "kind": "tier",
+    "v": "gold"
+   },
+   {
+    "kind": "id_suffix",
+    "v": "XY"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 299
+  },
+  "stop": false
+ },
+ {
+  "id": "r203",
+  "when": [
+   {
+    "kind": "min_qty",
+    "v": 20
+   },
+   {
+    "kind": "id_suffix",
+    "v": "YR"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r204",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "DV8DXAWY"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 150
+  },
+  "stop": false
+ },
+ {
+  "id": "r205",
+  "when": [
+   {
+    "kind": "min_subtotal",
+    "v": 250000
+   },
+   {
+    "kind": "monthday",
+    "v": "01-27"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 1499
+  },
+  "stop": false
+ },
+ {
+  "id": "r206",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "EGJE4A24"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 1500
+  },
+  "stop": false
+ },
+ {
+  "id": "r207",
+  "when": [
+   {
+    "kind": "min_subtotal",
+    "v": 250000
+   },
+   {
+    "kind": "id_suffix",
+    "v": "NW"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 150
+  },
+  "stop": false
+ },
+ {
+  "id": "r208",
+  "when": [
+   {
+    "kind": "tier",
+    "v": "gold"
+   },
+   {
+    "kind": "coupon",
+    "v": "GBZZV"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 299
+  },
+  "stop": false
+ },
+ {
+  "id": "r209",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "PKL-"
+   },
+   {
+    "kind": "min_subtotal",
+    "v": 100000
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 150
+  },
+  "stop": false
+ },
+ {
+  "id": "r210",
+  "when": [
+   {
+    "kind": "min_qty",
+    "v": 10
+   },
+   {
+    "kind": "id_suffix",
+    "v": "ZMA"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r211",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "RYX"
+   },
+   {
+    "kind": "line_count",
+    "v": 2
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 299
+  },
+  "stop": false
+ },
+ {
+  "id": "r212",
+  "when": [
+   {
+    "kind": "min_qty",
+    "v": 30
+   },
+   {
+    "kind": "id_suffix",
+    "v": "XQ"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 1500
+  },
+  "stop": false
+ },
+ {
+  "id": "r213",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "11-04"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 550
+  },
+  "stop": false
+ },
+ {
+  "id": "r214",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "JM"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r215",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "05-08"
+   },
+   {
+    "kind": "min_qty",
+    "v": 30
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r216",
+  "when": [
+   {
+    "kind": "min_subtotal",
+    "v": 100000
+   },
+   {
+    "kind": "coupon",
+    "v": "X4PKUHSJ"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 199
+  },
+  "stop": false
+ },
+ {
+  "id": "r217",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "UX"
+   },
+   {
+    "kind": "line_count",
+    "v": 2
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 495
+  },
+  "stop": false
+ },
+ {
+  "id": "r218",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "XQ4LP6"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 300
+  },
+  "stop": false
+ },
+ {
+  "id": "r219",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "WZZC8YC"
+   },
+   {
+    "kind": "country",
+    "v": [
+     "KR",
+     "NO"
+    ]
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 150
+  },
+  "stop": false
+ },
+ {
+  "id": "r220",
+  "when": [
+   {
+    "kind": "min_qty",
+    "v": 30
+   },
+   {
+    "kind": "monthday",
+    "v": "11-09"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 50
+  },
+  "stop": false
+ },
+ {
+  "id": "r221",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "FA"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 550
+  },
+  "stop": false
+ },
+ {
+  "id": "r222",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "LBP"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r223",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "EX6QR"
+   },
+   {
+    "kind": "tier",
+    "v": "gold"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 495
+  },
+  "stop": false
+ },
+ {
+  "id": "r224",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "2ZSZ2VYH"
+   },
+   {
+    "kind": "min_subtotal",
+    "v": 250000
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r225",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "08-27"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 150
+  },
+  "stop": false
+ },
+ {
+  "id": "r226",
+  "when": [
+   {
+    "kind": "min_subtotal",
+    "v": 100000
+   },
+   {
+    "kind": "id_suffix",
+    "v": "HS"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 500
+  },
+  "stop": false
+ },
+ {
+  "id": "r227",
+  "when": [
+   {
+    "kind": "country",
+    "v": [
+     "NZ"
+    ]
+   },
+   {
+    "kind": "coupon",
+    "v": "3VFRFL4"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 150
+  },
+  "stop": false
+ },
+ {
+  "id": "r228",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "8QZNSDKV"
+   },
+   {
+    "kind": "country",
+    "v": [
+     "MX"
+    ]
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 495
+  },
+  "stop": false
+ },
+ {
+  "id": "r229",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "09-19"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 50
+  },
+  "stop": false
+ },
+ {
+  "id": "r230",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "10-24"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r231",
+  "when": [
+   {
+    "kind": "min_subtotal",
+    "v": 100000
+   },
+   {
+    "kind": "monthday",
+    "v": "10-02"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 300
+  },
+  "stop": false
+ },
+ {
+  "id": "r232",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "XEDDT"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 1500
+  },
+  "stop": false
+ },
+ {
+  "id": "r233",
+  "when": [
+   {
+    "kind": "weekday",
+    "v": 5
+   },
+   {
+    "kind": "coupon",
+    "v": "JVKGPN9"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 299
+  },
+  "stop": false
+ },
+ {
+  "id": "r234",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "QTDYAQV"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 199
+  },
+  "stop": false
+ },
+ {
+  "id": "r235",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "VZW7P"
+   },
+   {
+    "kind": "line_count",
+    "v": 2
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r236",
+  "when": [
+   {
+    "kind": "country",
+    "v": [
+     "GB",
+     "CA",
+     "NZ"
+    ]
+   },
+   {
+    "kind": "monthday",
+    "v": "01-10"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 500
+  },
+  "stop": false
+ },
+ {
+  "id": "r237",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "ZZQPWW"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r238",
+  "when": [
+   {
+    "kind": "country",
+    "v": [
+     "KR",
+     "SE",
+     "LI"
+    ]
+   },
+   {
+    "kind": "sku_prefix",
+    "v": "LSA-"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 299
+  },
+  "stop": false
+ },
+ {
+  "id": "r239",
+  "when": [
+   {
+    "kind": "min_subtotal",
+    "v": 250000
+   },
+   {
+    "kind": "coupon",
+    "v": "NG4T95T"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 1500
+  },
+  "stop": false
+ },
+ {
+  "id": "r241",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "UXA"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 299
+  },
+  "stop": false
+ },
+ {
+  "id": "r242",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "QFA-"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r243",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "BEML3"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 1500
+  },
+  "stop": false
+ },
+ {
+  "id": "r244",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "ZCF-"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 1500
+  },
+  "stop": false
+ },
+ {
+  "id": "r245",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "FFD"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 50
+  },
+  "stop": false
+ },
+ {
+  "id": "r246",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "11-25"
+   },
+   {
+    "kind": "min_qty",
+    "v": 30
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 2500
+  },
+  "stop": false
+ },
+ {
+  "id": "r247",
+  "when": [
+   {
+    "kind": "tier",
+    "v": "platinum"
+   },
+   {
+    "kind": "monthday",
+    "v": "02-10"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 500
+  },
+  "stop": false
+ },
+ {
+  "id": "r248",
+  "when": [
+   {
+    "kind": "weekday",
+    "v": 5
+   },
+   {
+    "kind": "sku_prefix",
+    "v": "NXT-"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r249",
+  "when": [
+   {
+    "kind": "line_count",
+    "v": 1
+   },
+   {
+    "kind": "monthday",
+    "v": "06-21"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 299
+  },
+  "stop": false
+ },
+ {
+  "id": "r250",
+  "when": [
+   {
+    "kind": "country",
+    "v": [
+     "JP",
+     "AU"
+    ]
+   },
+   {
+    "kind": "sku_prefix",
+    "v": "SMG-"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 2500
+  },
+  "stop": false
+ },
+ {
+  "id": "r251",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "EF"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r252",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "URX"
+   },
+   {
+    "kind": "min_qty",
+    "v": 20
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r253",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "UM"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 2500
+  },
+  "stop": false
+ },
+ {
+  "id": "r254",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "2ZG8M6AR"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 299
+  },
+  "stop": false
+ },
+ {
+  "id": "r255",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "HHB-"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 2500
+  },
+  "stop": false
+ },
+ {
+  "id": "r256",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "HJ93U"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 299
+  },
+  "stop": false
+ },
+ {
+  "id": "r257",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "LTQ"
+   },
+   {
+    "kind": "tier",
+    "v": "platinum"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r258",
+  "when": [
+   {
+    "kind": "min_qty",
+    "v": 20
+   },
+   {
+    "kind": "id_suffix",
+    "v": "RW"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r260",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "X9MM5T"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 550
+  },
+  "stop": false
+ },
+ {
+  "id": "r261",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "UWV"
+   },
+   {
+    "kind": "line_count",
+    "v": 2
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 50
+  },
+  "stop": false
+ },
+ {
+  "id": "r263",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "H6JGFX"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 495
+  },
+  "stop": false
+ },
+ {
+  "id": "r264",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "74P4Z"
+   },
+   {
+    "kind": "min_qty",
+    "v": 50
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 150
+  },
+  "stop": false
+ },
+ {
+  "id": "r265",
+  "when": [
+   {
+    "kind": "weekday",
+    "v": 2
+   },
+   {
+    "kind": "coupon",
+    "v": "5J6E9K"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 500
+  },
+  "stop": false
+ },
+ {
+  "id": "r266",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "03-03"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 300
+  },
+  "stop": false
+ },
+ {
+  "id": "r267",
+  "when": [
+   {
+    "kind": "min_qty",
+    "v": 50
+   },
+   {
+    "kind": "coupon",
+    "v": "WHQNHLJQ"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 1499
+  },
+  "stop": false
+ },
+ {
+  "id": "r268",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "JCH-"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r269",
+  "when": [
+   {
+    "kind": "tier",
+    "v": "platinum"
+   },
+   {
+    "kind": "id_suffix",
+    "v": "XZ"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 495
+  },
+  "stop": false
+ },
+ {
+  "id": "r270",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "NXPVKS4"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 299
+  },
+  "stop": false
+ },
+ {
+  "id": "r271",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "10-27"
+   },
+   {
+    "kind": "country",
+    "v": [
+     "LI",
+     "DE",
+     "CA"
+    ]
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 1499
+  },
+  "stop": false
+ },
+ {
+  "id": "r272",
+  "when": [
+   {
+    "kind": "min_qty",
+    "v": 20
+   },
+   {
+    "kind": "id_suffix",
+    "v": "AM"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r273",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "M273F"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 495
+  },
+  "stop": false
+ },
+ {
+  "id": "r274",
+  "when": [
+   {
+    "kind": "country",
+    "v": [
+     "KR",
+     "NZ",
+     "CA"
+    ]
+   },
+   {
+    "kind": "monthday",
+    "v": "10-10"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 495
+  },
+  "stop": false
+ },
+ {
+  "id": "r275",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "02-18"
+   },
+   {
+    "kind": "country",
+    "v": [
+     "KR",
+     "NO"
+    ]
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 1499
+  },
+  "stop": false
+ },
+ {
+  "id": "r276",
+  "when": [
+   {
+    "kind": "country",
+    "v": [
+     "BR",
+     "NL"
+    ]
+   },
+   {
+    "kind": "coupon",
+    "v": "VPFL9Y2"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 199
+  },
+  "stop": false
+ },
+ {
+  "id": "r277",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "VDKYN"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r278",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "9P639L"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 500
+  },
+  "stop": false
+ },
+ {
+  "id": "r279",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "RXF-"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 500
+  },
+  "stop": false
+ },
+ {
+  "id": "r280",
+  "when": [
+   {
+    "kind": "weekday",
+    "v": 2
+   },
+   {
+    "kind": "sku_prefix",
+    "v": "WFW-"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 299
+  },
+  "stop": false
+ },
+ {
+  "id": "r281",
+  "when": [
+   {
+    "kind": "min_qty",
+    "v": 20
+   },
+   {
+    "kind": "id_suffix",
+    "v": "AWR"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 299
+  },
+  "stop": false
+ },
+ {
+  "id": "r282",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "84T56X6R"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 2500
+  },
+  "stop": false
+ },
+ {
+  "id": "r283",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "SNL-"
+   },
+   {
+    "kind": "min_qty",
+    "v": 10
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 500
+  },
+  "stop": false
+ },
+ {
+  "id": "r284",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "MXF-"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 199
+  },
+  "stop": false
+ },
+ {
+  "id": "r285",
+  "when": [
+   {
+    "kind": "country",
+    "v": [
+     "MX",
+     "BR"
+    ]
+   },
+   {
+    "kind": "monthday",
+    "v": "02-15"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 2500
+  },
+  "stop": false
+ },
+ {
+  "id": "r286",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "CHT-"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r287",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "09-17"
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 50
+  },
+  "stop": false
+ },
+ {
+  "id": "r288",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "M9QX3"
+   },
+   {
+    "kind": "min_qty",
+    "v": 10
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 199
+  },
+  "stop": false
+ },
+ {
+  "id": "r289",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "01-08"
+   },
+   {
+    "kind": "min_qty",
+    "v": 10
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r290",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "BPL-"
+   },
+   {
+    "kind": "min_qty",
+    "v": 10
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 199
+  },
+  "stop": false
+ },
+ {
+  "id": "r291",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "VYA"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 2500
+  },
+  "stop": false
+ },
+ {
+  "id": "r292",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "04-27"
+   },
+   {
+    "kind": "min_qty",
+    "v": 20
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 199
+  },
+  "stop": false
+ },
+ {
+  "id": "r293",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "XAL"
+   },
+   {
+    "kind": "country",
+    "v": [
+     "NL",
+     "MX",
+     "SE"
+    ]
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 250
+  },
+  "stop": false
+ },
+ {
+  "id": "r294",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "WT"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 150
+  },
+  "stop": false
+ },
+ {
+  "id": "r295",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "W3GAVE"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 199
+  },
+  "stop": false
+ },
+ {
+  "id": "r296",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "C2VVM"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r297",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "TAZ-"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 1500
+  },
+  "stop": false
+ },
+ {
+  "id": "r300",
+  "when": [
+   {
+    "kind": "line_count",
+    "v": 2
+   },
+   {
+    "kind": "sku_prefix",
+    "v": "VVS-"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r301",
+  "when": [
+   {
+    "kind": "id_suffix",
+    "v": "FK"
+   },
+   {
+    "kind": "min_qty",
+    "v": 20
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r302",
+  "when": [
+   {
+    "kind": "country",
+    "v": [
+     "KR",
+     "GB"
+    ]
+   },
+   {
+    "kind": "monthday",
+    "v": "08-20"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 299
+  },
+  "stop": false
+ },
+ {
+  "id": "r303",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "03-22"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r304",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "06-18"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 199
+  },
+  "stop": false
+ },
+ {
+  "id": "r305",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "TNNYTVPD"
+   }
+  ],
+  "then": {
+   "kind": "pct",
+   "v": 1500
+  },
+  "stop": false
+ },
+ {
+  "id": "r306",
+  "when": [
+   {
+    "kind": "min_qty",
+    "v": 20
+   },
+   {
+    "kind": "monthday",
+    "v": "10-28"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 299
+  },
+  "stop": false
+ },
+ {
+  "id": "r308",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "DYZ-"
+   },
+   {
+    "kind": "min_subtotal",
+    "v": 100000
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 199
+  },
+  "stop": false
+ },
+ {
+  "id": "r309",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "02-04"
+   }
+  ],
+  "then": {
+   "kind": "ship_add",
+   "v": 199
+  },
+  "stop": false
+ },
+ {
+  "id": "r310",
+  "when": [
+   {
+    "kind": "sku_prefix",
+    "v": "GLA-"
+   }
+  ],
+  "then": {
+   "kind": "fixed",
+   "v": 1000
+  },
+  "stop": false
+ },
+ {
+  "id": "r311",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "EPD9ZGHG"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 495
+  },
+  "stop": false
+ },
+ {
+  "id": "r312",
+  "when": [
+   {
+    "kind": "coupon",
+    "v": "V94Y99DA"
+   },
+   {
+    "kind": "tier",
+    "v": "silver"
+   }
+  ],
+  "then": {
+   "kind": "fee",
+   "v": 150
+  },
+  "stop": false
+ },
+ {
+  "id": "r313",
+  "when": [
+   {
+    "kind": "monthday",
+    "v": "12-06"
+   },
+   {
+    "kind": "min_subtotal",
+    "v": 250000
+   }
+  ],
+  "then": {
+   "kind": "tax_add",
+   "v": 550
+  },
+  "stop": false
+ }
+]

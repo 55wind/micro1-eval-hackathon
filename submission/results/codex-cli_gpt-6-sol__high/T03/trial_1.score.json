@@ -1,0 +1,12 @@
+{
+ "pass": false,
+ "partial": 0.667,
+ "missed": [],
+ "extra": [
+  "ad-dc",
+  "api-4",
+  "billing",
+  "ci-runner",
+  "web-5"
+ ]
+}
